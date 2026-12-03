@@ -1,0 +1,12 @@
+{
+  "data_type": "synthetic classroom simulation",
+  "deployments": 10,
+  "failed_deployments": 2,
+  "observation_days": 14.0,
+  "deployments_per_week": 5.0,
+  "mean_lead_hours": 5.0,
+  "median_lead_hours": 4.5,
+  "change_failure_rate_percent": 20.0,
+  "mean_restore_hours": 3.0,
+  "median_restore_hours": 3.0
+}
