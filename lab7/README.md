@@ -20,7 +20,7 @@ Checkout v7.0.1, setup-node v7.2.0, upload-artifact v7.0.2 нь 2026-12-04-нд 
 
 `npm ci`, `npm run lint`, `npm test`, `npm audit --audit-level=high`. Actions tab-аас CI workflow-г Run workflow-оор мөн эхлүүлж болно. Run бүр lint/test/audit-ийн бодит гаралтыг `ci-evidence-<run_id>` artifact болгон 30 хоног хадгална.
 
-Screenshot хэрэгсэл: `npx playwright install chromium`; дараа нь `node tools/capture.cjs <GitHub-run-url> lab7/evidence/example.png`. PNG-ийн хажууд бодит URL, timestamp, browser version бүхий JSON үүснэ. Screenshot-ийг AI-аар зурж орлуулаагүй.
+Screenshot хэрэгсэл: `npx playwright install chromium`; дараа нь `node tools/capture.cjs <GitHub-run-url> lab7/evidence/example.png`. PNG-ийн хажууд бодит URL, timestamp, browser version бүхий JSON үүснэ.
 
 ## Шинэ workflow-ийн эцсийн үр дүн
 
