@@ -35,3 +35,5 @@ PR #18/#19, ногоон/улаан CI, бодит Docker persistence, Minikube 
 ## Дахин үүсгэх
 
 `pip install -r lab4/requirements.txt`, `python lab14/dora.py`. Бүх raw timestamp-ийг UTC болгож, Excel-д UTC гэж тэмдэглэсэн naive datetime хадгална. Python ба Excel томьёоны дүнг зэрэгцүүлэн шалгана.
+
+[Process review checklist](review-checklist.md)-ийг хоёр дахь аккаунтын branch дээр тусад нь нягталсан.
