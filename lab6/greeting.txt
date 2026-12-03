@@ -1,2 +1,2 @@
-Hello, Social Event
-Work together.
+Welcome to Social Event
+Use feature branches and pull requests; merge after CI and review.
