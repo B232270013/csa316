@@ -1,0 +1,252 @@
+<!doctype html><html lang="mn"><meta charset="utf-8"><title>Social Event — 17 Backlog Item</title>
+    <style>body{margin:32px;background:#f5f7fb;color:#183153;font:15px/1.5 system-ui}header{margin-bottom:24px}h1{font-size:28px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}article{background:white;padding:22px;border:1px solid #d6e1ec;border-radius:12px}h2{font-size:19px;margin:0 0 12px}span{background:#e5edf5;padding:5px 10px;border-radius:6px}pre{font:14px/1.6 system-ui;white-space:pre-wrap;overflow-wrap:anywhere}small{color:#52657b}</style>
+    <header><h1>Social Event — 17 Backlog Item</h1><p>GitHub Projects API export — actual planning cards, not implemented features.</p><p>Source: <a href="https://github.com/users/B232270013/projects/3">https://github.com/users/B232270013/projects/3</a></p><small>Export generated UTC: 2026-12-03T17:57:11.068022+00:00. This is a report view, not a native GitHub/Trello UI screenshot.</small></header><main class="cards"><article><h2>FND-01: Нэвтрэлт ба эрхийн суурь</h2><span>To Do</span><pre>Нэвтрэлт шаардсан SE-* story-уудын суурь. Санал: 5 SP. Нууц үгийн hash, session cookie, logout, серверийн эрх шалгалт.
+
+## Tasks
+- [ ] Нууц үгийн hash, user/session schema ба бүртгэл/нэвтрэлтийн API
+- [ ] Session cookie, нэвтрэлт ба бүлгийн эрх шалгах middleware
+- [ ] Бүртгэл/нэвтрэх UI, гарах ба session дуусах урсгал
+- [ ] Нэвтрэлт, буруу нууц үг, logout ба хориглосон үйлдлийн тест
+
+## Acceptance
+Given бүртгэлгүй хэрэглэгч, When зөв мэдээллээр бүртгүүлээд нэвтрэх, Then хамгаалсан session үүснэ, нууц үг ил текстээр хадгалагдахгүй.
+Given зочин эсвэл өөр бүлгийн хэрэглэгч, When хамгаалсан үйлдэл хийх, Then 401/403 ба өөрчлөлтгүй.
+Given logout хийсэн, When хуучин session ашиглах, Then хандалт татгалзана.
+
+Done: тест, lint, CI, PR review. Planning санал; хэрэгжсэн гэж үзэхгүй.</pre></article><article><h2>SE-01: Бүлэг хайх</h2><span>To Do</span><pre>Зочин: өөрийн сонирхолд нийцсэн бүлгээ олох. Given: идэвхтэй бүлгүүд бүртгэлтэй. When: нэр, ангилал эсвэл түлхүүр үгээр хайхад. Then: нөхцөлд тохирох бүлгүүд харагдана. Сөрөг Given: тохирох бүлэг байхгүй. Then: хоосон үр дүнг ойлгомжтой харуулна.
+
+Эх шаардлага: FR-02, Lab1.docx. Priority: Must. Урьдчилсан SP: 2.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Бүлгийн нэр/ангилал/түлхүүр үгийн хайлтын query
+- [ ] GET /groups ба хайлтын параметрийн validation
+- [ ] Хайлтын form, үр дүн ба хоосон төлөв
+- [ ] Хайлтын тохирсон/тохироогүй ба тусгай тэмдэгтийн тест
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-02: Бүлгийн мэдээлэл харах</h2><span>To Do</span><pre>Зочин: элсэх эсэхээ шийдэх. Given: бүлэг нийтэд нээлттэй мэдээлэлтэй. When: бүлгийн дэлгэрэнгүйг нээхэд. Then: нэр, тайлбар, ангилал, нийтэд харагдах гишүүд, арга хэмжээ харагдана. Сөрөг Given: бүлэг олдохгүй. Then: олдсонгүй гэсэн хариу өгнө.
+
+Эх шаардлага: FR-03, Lab1.docx. Priority: Must. Урьдчилсан SP: 2.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Нийтэд харагдах бүлгийн дэлгэрэнгүй query
+- [ ] GET /groups/:id ба олдоогүй хариу
+- [ ] Нэр, тайлбар, гишүүн, арга хэмжээний дэлгэрэнгүй UI
+- [ ] Зочны хандалт, хувийн өгөгдөл задрахгүй ба 404 тест
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-03: Бүлэг үүсгэх</h2><span>To Do</span><pre>Зохион байгуулагч: хамтын үйл ажиллагаагаа нэг дор удирдах. Given: зохион байгуулагч нэвтэрсэн. When: нэр, тайлбар, ангилал, элсэлтийн төрлөө зөв оруулахад. Then: бүлэг үүсэж тухайн зохион байгуулагчтай холбогдоно. Сөрөг Given: нэр хоосон. Then: бүлэг үүсэхгүй, талбарын алдаа харагдана.
+
+Эх шаардлага: FR-04, Lab1.docx. Priority: Must. Урьдчилсан SP: 5.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Group schema, organizer холбоос ба validation
+- [ ] POST /groups ба зохион байгуулах эрхийн шалгалт
+- [ ] Бүлэг үүсгэх form ба алдааны төлөв
+- [ ] Зөв үүсгэлт, хоосон нэр, нэвтрээгүй хандалтын тест
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-04: Нээлттэй бүлэгт нэгдэх</h2><span>To Do</span><pre>Хэрэглэгч: сонирхол нэгтэй хүмүүстэй холбогдох. Given: нэвтэрсэн хэрэглэгч идэвхтэй нээлттэй бүлгийн гишүүн биш. When: нэгдэх үйлдэл хийхэд. Then: нэг идэвхтэй гишүүнчлэл үүснэ. Сөрөг Given: аль хэдийн идэвхтэй гишүүн. Then: шинэ гишүүнчлэл үүсэхгүй.
+
+Эх шаардлага: FR-06, Lab1.docx. Priority: Must. Урьдчилсан SP: 3.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Membership schema ба user/group uniqueness constraint
+- [ ] Нээлттэй бүлэгт нэгдэх API ба transaction
+- [ ] Нэгдэх товч, амжилт ба давхар нэгдэлтийн төлөв
+- [ ] Давхар/зэрэгцээ хүсэлт, хаалттай бүлэг, нэвтрээгүй тест
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-05: Зөвшөөрөлтэй бүлэгт хүсэлт илгээх</h2><span>To Do</span><pre>Хэрэглэгч: элсэх зөвшөөрөл авах. Given: нэвтэрсэн хэрэглэгч гишүүн биш, идэвхтэй хүсэлтгүй. When: зөвшөөрөлтэй бүлэгт нэгдэхэд. Then: хүлээгдэж буй элсэх хүсэлт үүснэ. Сөрөг Given: хүлээгдэж буй хүсэлттэй. Then: давхар хүсэлт үүсэхгүй.
+
+Эх шаардлага: FR-06, Lab1.docx. Priority: Must. Урьдчилсан SP: 3.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Story-г refinement-аар техникийн task болгон задлах
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-06: Элсэх хүсэлт шийдвэрлэх</h2><span>To Do</span><pre>Зохион байгуулагч: бүлгийн гишүүнчлэлийг хянах. Given: өөрийн бүлэгт хүлээгдэж буй хүсэлт байгаа. When: хүсэлтийг зөвшөөрөхөд. Then: хүсэлт зөвшөөрөгдөж нэг идэвхтэй гишүүнчлэл үүснэ; шийдвэр хүсэлт гаргагчид харагдана. Сөрөг Given: хүсэлтийг татгалзсан. Then: хүсэлт татгалзсан төлөвтэй болж гишүүнчлэл үүсэхгүй.
+
+Эх шаардлага: FR-14, Lab1.docx. Priority: Must. Урьдчилсан SP: 5.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Story-г refinement-аар техникийн task болгон задлах
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-07: Арга хэмжээ үүсгэх</h2><span>To Do</span><pre>Зохион байгуулагч: бүлгийн уулзалтыг төлөвлөх. Given: өөрийн удирддаг идэвхтэй бүлэгтэй. When: нэр, тайлбар, ирээдүйн огноо, цаг, эерэг бүхэл багтаамж оруулахад. Then: арга хэмжээ тухайн бүлэгт үүснэ. Сөрөг Given: бусдын бүлэгт үүсгэхийг оролдсон. Then: эрхийн алдаа өгч арга хэмжээ үүсгэхгүй.
+
+Эх шаардлага: FR-08, Lab1.docx. Priority: Must. Урьдчилсан SP: 5.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Story-г refinement-аар техникийн task болгон задлах
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-08: Арга хэмжээний мэдээлэл харах</h2><span>To Do</span><pre>Зочин: оролцох төлөвлөгөөгөө гаргах. Given: арга хэмжээ нийтэд харагддаг. When: дэлгэрэнгүйг нээхэд. Then: нэр, тайлбар, огноо, цаг, багтаамж, төлөв харагдана. Сөрөг Given: цуцлагдсан арга хэмжээ нээсэн. Then: цуцлагдсан төлөв харагдаж бүртгүүлэх боломжгүй байна.
+
+Эх шаардлага: FR-09, Lab1.docx. Priority: Must. Урьдчилсан SP: 2.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Story-г refinement-аар техникийн task болгон задлах
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-09: Арга хэмжээнд бүртгүүлэх</h2><span>To Do</span><pre>Хэрэглэгч: оролцох байраа баталгаажуулах. Given: нэвтэрсэн, арга хэмжээ эхлээгүй, цуцлагдаагүй, сул байртай, давхар бүртгэлгүй. When: бүртгүүлэхэд. Then: нэг идэвхтэй оролцооны бүртгэл үүсэж сул байр нэгээр буурна. Сөрөг Given: сул байргүй эсвэл идэвхтэй бүртгэлтэй. Then: бүртгэл нэмэгдэхгүй; сүүлийн нэг байрны зэрэгцээ хүсэлтээс зөвхөн нэг нь амжилттай болно.
+
+Эх шаардлага: FR-10, Lab1.docx. Priority: Must. Урьдчилсан SP: 8.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Story-г refinement-аар техникийн task болгон задлах
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-10: Оролцооны бүртгэл цуцлах</h2><span>To Do</span><pre>Хэрэглэгч: өөрчлөгдсөн төлөвлөгөөгөө мэдэгдэх. Given: өөрийн идэвхтэй бүртгэлтэй, арга хэмжээ эхлээгүй. When: гарах үйлдлээ батлахад. Then: бүртгэл цуцлагдаж сул байр нэгээр нэмэгдэнэ. Сөрөг Given: арга хэмжээ эхэлсэн. Then: бүртгэл болон сул байр өөрчлөгдөхгүй.
+
+Эх шаардлага: FR-11, Lab1.docx. Priority: Must. Урьдчилсан SP: 3.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Story-г refinement-аар техникийн task болгон задлах
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-14: Бүлгээс гарах</h2><span>To Do</span><pre>Хэрэглэгч: гишүүнчлэлээ дуусгах. Given: идэвхтэй гишүүн бөгөөд цорын ганц зохион байгуулагч биш. When: гарах үйлдлээ батлахад. Then: гишүүнчлэлийн төлөв гарсан болно. Сөрөг Given: цорын ганц зохион байгуулагч эрхээ шилжүүлээгүй. Then: гарах үйлдлийг татгалзана.
+
+Эх шаардлага: FR-07, Lab1.docx. Priority: Should. Урьдчилсан SP: 3.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Story-г refinement-аар техникийн task болгон задлах
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-15: Бүлгийн гишүүд удирдах</h2><span>To Do</span><pre>Зохион байгуулагч: бүлгийн бүрэлдэхүүнийг зохицуулах. Given: өөрийн бүлгийн гишүүдийн жагсаалт нээлттэй. When: энгийн идэвхтэй гишүүнийг хасахад. Then: сонгосон гишүүний гишүүнчлэл дуусна. Сөрөг Given: бусдын бүлгийн гишүүнийг хасахыг оролдсон. Then: эрхийн алдаа өгч гишүүнчлэл өөрчлөгдөхгүй.
+
+Эх шаардлага: FR-15, Lab1.docx. Priority: Should. Урьдчилсан SP: 3.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Story-г refinement-аар техникийн task болгон задлах
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-16: Профайл засах</h2><span>To Do</span><pre>Хэрэглэгч: өөрийн мэдээллийг зөв харуулах. Given: хэрэглэгч нэвтэрсэн. When: өөрийн нэр, зураг, профайлын мэдээллийг зөв шинэчлэхэд. Then: зөвхөн өөрийн профайл шинэчлэгдэнэ. Сөрөг Given: өөр хэрэглэгчийн профайлыг засахыг оролдсон. Then: эрхийн алдаа өгч профайл өөрчлөгдөхгүй.
+
+Эх шаардлага: FR-01, Lab1.docx. Priority: Should. Урьдчилсан SP: 3.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Story-г refinement-аар техникийн task болгон задлах
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-11: Арга хэмжээ засах</h2><span>To Do</span><pre>Зохион байгуулагч: өөрчлөгдсөн мэдээллийг хүргэх. Given: өөрийн үүсгэсэн арга хэмжээнд 5 хүн бүртгэлтэй. When: нэрийг засаж багтаамжийг 6 болгоход. Then: шинэ мэдээлэл хадгалагдана. Сөрөг Given: багтаамжийг 4 болгосон. Then: өөрчлөлтийг татгалзаж өмнөх багтаамж хадгалагдана.
+
+Эх шаардлага: FR-12, Lab1.docx. Priority: Should. Урьдчилсан SP: 5.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Story-г refinement-аар техникийн task болгон задлах
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-12: Арга хэмжээ цуцлах</h2><span>To Do</span><pre>Зохион байгуулагч: оролцогчдод төлөвлөгөө өөрчлөгдсөнийг мэдээлэх. Given: өөрийн идэвхтэй арга хэмжээнд оролцогчид бүртгэлтэй. When: цуцлах үйлдлээ батлахад. Then: төлөв цуцлагдсан болж оролцогчдод системийн мэдэгдэл бүртгэнэ; шинэ бүртгэл авахгүй. Сөрөг Given: бусдын арга хэмжээг цуцлахыг оролдсон. Then: эрхийн алдаа өгч төлөв өөрчлөгдөхгүй.
+
+Эх шаардлага: FR-13, Lab1.docx. Priority: Should. Урьдчилсан SP: 5.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Story-г refinement-аар техникийн task болгон задлах
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article><article><h2>SE-13: Бүлгийн мэдээлэл засах</h2><span>To Do</span><pre>Зохион байгуулагч: бүлгийн мэдээллийг шинэ байлгах. Given: өөрийн удирддаг бүлэгтэй. When: нэр, тайлбар, ангилал, элсэлтийн төрлийг засахад. Then: бүлгийн мэдээлэл шинэчлэгдэнэ. Сөрөг Given: өөр бүлгийг засахыг оролдсон. Then: эрхийн алдаа өгч мэдээлэл өөрчлөгдөхгүй.
+
+Эх шаардлага: FR-05, Lab1.docx. Priority: Should. Урьдчилсан SP: 3.
+
+Acceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md
+
+## Tasks
+- [ ] Story-г refinement-аар техникийн task болгон задлах
+
+## Done
+- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест
+- [ ] Lint, тест, CI амжилттай
+- [ ] PR review ба баримт шинэчлэх
+
+AI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.</pre></article></main></html>

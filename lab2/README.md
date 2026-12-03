@@ -37,7 +37,7 @@ Social Event төслийн шаардлагын эх нь `Lab1.docx`. Тус �
 3. Refinement-аар GWT болон INVEST-ийг баг хэлэлцэж, story point-ийг Лаб 3 дээр үнэлнэ.
 4. Самбарын бодит URL, харагдах screenshot-ийг тайланд нэмнэ. Онлайн номын сангийн бие даалтыг тусдаа самбарт эсвэл тодорхой ялгасан жагсаалтад байрлуулна.
 
-Trello интеграц одоогоор холбогдоогүй; самбар үүсгэх, картуудыг оруулах, screenshot-той PDF эсвэл бодит самбарын URL өгөх ажил хүлээгдэж байна. Өмнөх README дахь Google Sheets/Docs холбоосыг Trello самбарын нотолгоо гэж тооцоогүй.
+Хэрэглэгч GitHub Projects ашиглахыг хүссэн тул бодит backlog-ийг GitHub дээр байгуулсан. Social Event 17 карт (16 story + FND-01), номын сан 8 карттай. Trello/Jira UI гэж тайлагнаагүй; GitHub API snapshot болон түүнээс гаргасан PDF/report screenshot-ийг өгсөн. Өмнөх Google Sheets/Docs холбоосыг мөн эх материал болгон хадгалсан.
 
 ## Хүлээн авах ба Done нөхцөл
 
@@ -46,3 +46,13 @@ Story нь FR холбоос, хэрэгцээ, эрэмбэ, GWT, INVEST тай
 ## Өмнөх лабораторийн эх
 
 Хэрэглэгчийн хүсэлтээр [F.CSA316 репогийн lab2 / lab2-1 README](../previous-work/README.md), Google Docs/Sheets холбоос болон US-* backlog-ийг импортолсон. Лаб 3-ын үндсэн төлөвлөгөө нь уг эхийн 20 SP хувилбар болсон. SE-* шинэ шаардлагын төлөвлөгөө нь Лаб 3-ын `proposed-group-sprint` дотор санал хэлбэрээр бий. Ushuu70074-ийн Write урилга хүлээн авсан, CLI холболт 2026-12-04-нд баталгаажсан.
+
+## Бодит самбар ба экспорт
+
+- [Social Event — 17 карт](https://github.com/users/B232270013/projects/3), [API snapshot](evidence/social-project.json), [PDF](social-backlog.pdf).
+- [Онлайн номын сан — 8 story](https://github.com/users/B232270013/projects/4), [API snapshot](evidence/library-project.json), [PDF](library-backlog.pdf), [report screenshot](evidence/library-backlog.png).
+- [Экспортын код](export_backlogs.py), [card count/огноо](evidence/export-summary.json). Номын сангийн persona тус бүр 4 story, бүх карт Product Backlog төлөвтэйг код шалгасан.
+
+Эдгээр шинэ Projects нь private; owner B232270013, Ushuu70074-д WRITER collaborator эрх олгосон. PDF ба snapshot нь repo-д нээлттэй тул backlog-ийн агуулгыг тусад нь уншиж болно. Report screenshot нь actual API өгөгдлийн дүрслэл бөгөөд native GitHub/Trello UI screenshot биш. Функцүүд хэрэгжсэн эсвэл Sprint Done болсон гэж дүгнээгүй.
+
+Ushuu70074-ийн process/lab-evidence branch дээр экспорт, Scrum тайлбар, хамгаалалтын бэлтгэлийг тусад нь commit/PR-аар баримтжуулна. Бүх ажил AI-assisted; хоёр хүний бие даасан уулзалт/review хийсэн гэж тэмдэглээгүй.
