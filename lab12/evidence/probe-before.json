@@ -1,0 +1,33 @@
+[
+  {
+    "id": "impossible-calendar-date",
+    "expected": "reject",
+    "accepted": true,
+    "normalized_date": "2030-03-02T10:00:00.000Z",
+    "title_length": 7,
+    "description_length": 0
+  },
+  {
+    "id": "locale-date-instead-of-iso",
+    "expected": "reject",
+    "accepted": true,
+    "normalized_date": "2030-05-31T16:00:00.000Z",
+    "title_length": 7,
+    "description_length": 0
+  },
+  {
+    "id": "description-overflow",
+    "expected": "reject",
+    "accepted": true,
+    "normalized_date": "2030-06-01T00:00:00.000Z",
+    "title_length": 7,
+    "description_length": 1000
+  },
+  {
+    "id": "trim-before-title-limit",
+    "expected": "accept",
+    "accepted": false,
+    "error": "Invalid title",
+    "error_type": "Error"
+  }
+]

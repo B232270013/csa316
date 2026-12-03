@@ -1,0 +1,11 @@
+✔ HTTP: a valid event is created and appears in the list (149.115629ms)
+✔ HTTP: impossible calendar dates return 400 and do not write an event (4.845789ms)
+✔ HTTP: overlong descriptions return 400 rather than a server error (1.570265ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 165.475354

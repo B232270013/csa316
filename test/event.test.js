@@ -1,6 +1,6 @@
 const {test} = require('node:test');
 const assert = require('node:assert/strict');
-const {validateEvent, createEvent} = require('../src/validation');
+const {ValidationError, validateEvent, createEvent} = require('../src/validation');
 const now = Date.parse('2026-01-01T00:00:00Z');
 const future = '2030-06-01T10:00:00Z';
 
@@ -87,4 +87,49 @@ test('normalization does not mutate the submitted object', () => {
   assert.equal(input.title, '  Meeting  ');
   assert.equal(input.date, future);
   assert.notEqual(result, input);
+});
+
+test('calendar: rejects impossible days and non-leap February 29', () => {
+  for (const date of ['2030-02-30T10:00:00Z', '2030-02-29', '2030-04-31', '2030-13-01']) {
+    assert.throws(() => validateEvent({title:'Meeting', date}, now), /Invalid date/);
+  }
+});
+
+test('calendar: accepts a real leap day', () => {
+  assert.equal(validateEvent({title:'Leap day', date:'2032-02-29'}, now).date, '2032-02-29T00:00:00.000Z');
+});
+
+test('date format: rejects locale-dependent date strings', () => {
+  assert.throws(() => validateEvent({title:'Meeting', date:'June 1, 2030'}, now), /Invalid date/);
+});
+
+test('date format: a date-time requires an explicit timezone', () => {
+  assert.throws(() => validateEvent({title:'Meeting', date:'2030-06-01T10:00:00'}, now), /Invalid date/);
+});
+
+test('date format: accepts minute precision with an explicit offset', () => {
+  assert.equal(validateEvent({title:'Meeting', date:'2030-06-01T18:00+08:00'}, now).date, '2030-06-01T10:00:00.000Z');
+});
+
+test('title limit applies after trimming surrounding whitespace', () => {
+  assert.equal(validateEvent({title:' '+ 'x'.repeat(120) +' ', date:future}, now).title.length, 120);
+});
+
+test('description: accepts exactly 1000 characters without data loss', () => {
+  const description = 'x'.repeat(1000);
+  assert.equal(validateEvent({title:'Meeting', description, date:future}, now).description, description);
+});
+
+test('description: rejects 1001 characters instead of truncating', () => {
+  assert.throws(() => validateEvent({title:'Meeting', description:'x'.repeat(1001), date:future}, now), /Invalid description/);
+});
+
+test('description: rejects non-string values instead of silently discarding them', () => {
+  for (const description of [null, 42, [], {}]) {
+    assert.throws(() => validateEvent({title:'Meeting', description, date:future}, now), /Invalid description/);
+  }
+});
+
+test('validation failures have a specific error type for the HTTP boundary', () => {
+  assert.throws(() => validateEvent({title:'', date:future}, now), ValidationError);
 });

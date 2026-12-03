@@ -1,0 +1,16 @@
+{
+  "unit_tests": 26,
+  "http_tests": 3,
+  "total_tests": 29,
+  "passed": 29,
+  "failed": 0,
+  "lint_errors": 0,
+  "probe_cases_fixed": 4,
+  "http_environment": "temporary loopback server, in-memory repository, no DATABASE_URL",
+  "commands": [
+    "node test/event.test.js",
+    "node test/http.test.js",
+    "npm test",
+    "npm run lint"
+  ]
+}

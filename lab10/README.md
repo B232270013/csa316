@@ -32,3 +32,7 @@ node test/event.test.js
 ```
 
 Тестүүд auth/group ownership эсвэл API-ийн интеграцийн бүх асуудлыг батлахгүй. PostgreSQL persistence-ийг Лаб 8-ын бодит Compose туршилтаар тусад нь шалгасан. Calendar-ийн боломжгүй огноо, description-ийн хэт урт утгын одоогийн зан үйлийг Лаб 12-ын AI review-д тусад нь нягтална.
+
+## Дараагийн өргөтгөл
+
+Энэ лабораторийн commit d89b6e7 нь 16 тестийн baseline. Лаб 12-ын review-ийн дараа одоогийн test/event.test.js 26 unit, test/http.test.js 3 HTTP тесттэй болсон; нэмэлт regression-ийг [Лаб 12](../lab12/README.md)-д тайлбарлав.
