@@ -1,0 +1,41 @@
+Name:                   social-event
+Namespace:              default
+CreationTimestamp:      Thu, 03 Dec 2026 17:15:35 +0000
+Labels:                 <none>
+Annotations:            deployment.kubernetes.io/revision: 1
+Selector:               app=social-event
+Replicas:               3 desired | 3 updated | 3 total | 3 available | 0 unavailable
+StrategyType:           RollingUpdate
+MinReadySeconds:        0
+RollingUpdateStrategy:  25% max unavailable, 25% max surge
+Pod Template:
+  Labels:  app=social-event
+  Containers:
+   app:
+    Image:      social-event:1.0
+    Port:       3000/TCP
+    Host Port:  0/TCP
+    Limits:
+      cpu:     500m
+      memory:  256Mi
+    Requests:
+      cpu:         100m
+      memory:      64Mi
+    Liveness:      http-get http://:3000/health delay=10s timeout=1s period=10s successThreshold=1 failureThreshold=3
+    Readiness:     http-get http://:3000/health delay=2s timeout=1s period=5s successThreshold=1 failureThreshold=3
+    Environment:   <none>
+    Mounts:        <none>
+  Volumes:         <none>
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Conditions:
+  Type           Status  Reason
+  ----           ------  ------
+  Progressing    True    NewReplicaSetAvailable
+  Available      True    MinimumReplicasAvailable
+OldReplicaSets:  <none>
+NewReplicaSet:   social-event-54cf5875b8 (3/3 replicas created)
+Events:
+  Type    Reason             Age   From                   Message
+  ----    ------             ----  ----                   -------
+  Normal  ScalingReplicaSet  38s   deployment-controller  Scaled up replica set social-event-54cf5875b8 from 0 to 3

@@ -1,0 +1,32 @@
+LAST SEEN   TYPE      REASON                    OBJECT                               MESSAGE
+79s         Normal    Starting                  node/csa316-lab9-47160025919         
+87s         Normal    Starting                  node/csa316-lab9-47160025919         Starting kubelet.
+87s         Normal    NodeAllocatableEnforced   node/csa316-lab9-47160025919         Updated Node Allocatable limit across pods
+87s         Normal    NodeHasSufficientMemory   node/csa316-lab9-47160025919         Node csa316-lab9-47160025919 status is now: NodeHasSufficientMemory
+87s         Normal    NodeHasNoDiskPressure     node/csa316-lab9-47160025919         Node csa316-lab9-47160025919 status is now: NodeHasNoDiskPressure
+87s         Normal    NodeHasSufficientPID      node/csa316-lab9-47160025919         Node csa316-lab9-47160025919 status is now: NodeHasSufficientPID
+82s         Normal    RegisteredNode            node/csa316-lab9-47160025919         Node csa316-lab9-47160025919 event: Registered Node csa316-lab9-47160025919 in Controller
+68s         Normal    NodeReady                 node/csa316-lab9-47160025919         Node csa316-lab9-47160025919 status is now: NodeReady
+57s         Normal    Scheduled                 pod/social-event-54cf5875b8-qrkcz    Successfully assigned default/social-event-54cf5875b8-qrkcz to csa316-lab9-47160025919
+57s         Normal    Started                   pod/social-event-54cf5875b8-qrkcz    Container started
+57s         Normal    Created                   pod/social-event-54cf5875b8-7bkbd    Container created
+57s         Normal    Started                   pod/social-event-54cf5875b8-7bkbd    Container started
+57s         Warning   FailedToCreateEndpoint    endpoints/social-event               Failed to create endpoint for service default/social-event: endpoints "social-event" already exists
+57s         Normal    ScalingReplicaSet         deployment/social-event              Scaled up replica set social-event-54cf5875b8 from 0 to 3
+57s         Normal    SuccessfulCreate          replicaset/social-event-54cf5875b8   Created pod: social-event-54cf5875b8-7bkbd
+57s         Normal    SuccessfulCreate          replicaset/social-event-54cf5875b8   Created pod: social-event-54cf5875b8-qrkcz
+57s         Normal    SuccessfulCreate          replicaset/social-event-54cf5875b8   Created pod: social-event-54cf5875b8-m4bzm
+57s         Normal    Scheduled                 pod/social-event-54cf5875b8-m4bzm    Successfully assigned default/social-event-54cf5875b8-m4bzm to csa316-lab9-47160025919
+57s         Normal    Pulled                    pod/social-event-54cf5875b8-m4bzm    Container image "social-event:1.0" already present on machine and can be accessed by the pod
+57s         Normal    Created                   pod/social-event-54cf5875b8-m4bzm    Container created
+57s         Normal    Started                   pod/social-event-54cf5875b8-m4bzm    Container started
+57s         Normal    Scheduled                 pod/social-event-54cf5875b8-7bkbd    Successfully assigned default/social-event-54cf5875b8-7bkbd to csa316-lab9-47160025919
+57s         Normal    Pulled                    pod/social-event-54cf5875b8-qrkcz    Container image "social-event:1.0" already present on machine and can be accessed by the pod
+57s         Normal    Created                   pod/social-event-54cf5875b8-qrkcz    Container created
+57s         Normal    Pulled                    pod/social-event-54cf5875b8-7bkbd    Container image "social-event:1.0" already present on machine and can be accessed by the pod
+51s         Normal    Started                   pod/social-event-54cf5875b8-9tfx5    Container started
+51s         Normal    Created                   pod/social-event-54cf5875b8-9tfx5    Container created
+51s         Normal    Pulled                    pod/social-event-54cf5875b8-9tfx5    Container image "social-event:1.0" already present on machine and can be accessed by the pod
+51s         Normal    SuccessfulCreate          replicaset/social-event-54cf5875b8   Created pod: social-event-54cf5875b8-9tfx5
+51s         Normal    Scheduled                 pod/social-event-54cf5875b8-9tfx5    Successfully assigned default/social-event-54cf5875b8-9tfx5 to csa316-lab9-47160025919
+51s         Normal    Killing                   pod/social-event-54cf5875b8-7bkbd    Stopping container app

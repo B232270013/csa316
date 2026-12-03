@@ -1,0 +1,1 @@
+pod "social-event-54cf5875b8-7bkbd" deleted from default namespace

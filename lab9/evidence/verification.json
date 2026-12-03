@@ -1,0 +1,9 @@
+{
+  "run_id": "47160025919",
+  "sha": "c43bb55887969ffa4a9a0f9807283937826f92ef",
+  "replicas_before": 3,
+  "replicas_after": 3,
+  "deleted_uid": "99072f89-3c4a-4897-b372-3a839ca5f772",
+  "replacement_uid": "eb013a69-cb62-4e5c-a887-9a489430f02c",
+  "all_ready": true
+}

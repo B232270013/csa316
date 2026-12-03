@@ -1,0 +1,4 @@
+NAME                            READY   STATUS    RESTARTS   AGE   IP           NODE                      NOMINATED NODE   READINESS GATES
+social-event-54cf5875b8-7bkbd   1/1     Running   0          6s    10.244.0.4   csa316-lab9-47160025919   <none>           <none>
+social-event-54cf5875b8-m4bzm   1/1     Running   0          6s    10.244.0.3   csa316-lab9-47160025919   <none>           <none>
+social-event-54cf5875b8-qrkcz   1/1     Running   0          6s    10.244.0.5   csa316-lab9-47160025919   <none>           <none>
