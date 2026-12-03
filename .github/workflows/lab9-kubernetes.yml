@@ -20,7 +20,13 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci
-      - run: npx playwright install --with-deps chromium
+      - name: Use the runner browser or install the headless shell
+        run: |
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "SCREENSHOT_BROWSER=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            npx playwright install --with-deps --only-shell chromium
+          fi
       - name: Install verified Minikube 1.39.0
         run: |
           curl -fsSL --retry 3 https://storage.googleapis.com/minikube/releases/v1.39.0/minikube-linux-amd64 -o /tmp/minikube
