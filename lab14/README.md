@@ -30,7 +30,7 @@ Lead median 4.5 цаг; restore median 3 цаг. Зааврын дагуу mean-
 
 ## Бодит төслөөс авсан суралцах зүйл
 
-PR #18/#19, ногоон/улаан CI, бодит Docker persistence, Minikube self-healing, Grafana/alert нотолгоо бий. Гэвч CI run count нь production deploy count биш, Лаб 7-ын зориудын assertion нь production incident биш. Иймээс жишгийн 10 deploy, CFR 20%-ийг эдгээр бодит үйлдлээс гаргасан гэж үзэхгүй. Retrospective нь энэ ажлын бодит ажиглалтад тулгуурласан AI-assisted ноорог бөгөөд багийн бодит уулзалтаар батлах үлдсэн.
+PR #18/#19, ногоон/улаан CI, бодит Docker persistence, Minikube self-healing, Grafana/alert нотолгоо бий. Гэвч CI run count нь production deploy count биш, Лаб 7-ын зориудын assertion нь production incident биш. Иймээс жишгийн 10 deploy, CFR 20%-ийг эдгээр бодит үйлдлээс гаргасан гэж үзэхгүй. Retrospective нь энэ ажлын бодит ажиглалтад тулгуурласан ноорог бөгөөд багийн бодит уулзалтаар батлах үлдсэн.
 
 ## Дахин үүсгэх
 
