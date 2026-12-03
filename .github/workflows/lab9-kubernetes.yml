@@ -1,0 +1,38 @@
+name: Lab 9 Kubernetes
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [lab9/deployment.yaml, lab9/service.yaml, lab9/verify.sh, .github/workflows/lab9-kubernetes.yml]
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Install verified Minikube 1.39.0
+        run: |
+          curl -fsSL --retry 3 https://storage.googleapis.com/minikube/releases/v1.39.0/minikube-linux-amd64 -o /tmp/minikube
+          curl -fsSL --retry 3 https://storage.googleapis.com/minikube/releases/v1.39.0/minikube-linux-amd64.sha256 -o /tmp/minikube.sha256
+          echo "$(cat /tmp/minikube.sha256)  /tmp/minikube" | sha256sum --check
+          sudo install /tmp/minikube /usr/local/bin/minikube
+      - name: Three replicas and real self-healing
+        run: bash lab9/verify.sh
+      - name: Upload real Kubernetes evidence
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: lab9-evidence-${{ github.run_id }}
+          path: lab9/evidence/
+          retention-days: 30

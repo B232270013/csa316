@@ -10,12 +10,25 @@ spec:
     metadata:
       labels: {app: social-event}
     spec:
+      automountServiceAccountToken: false
       containers:
         - name: app
           image: social-event:1.0
           imagePullPolicy: Never
           ports: [{containerPort: 3000}]
+          resources:
+            requests: {cpu: 100m, memory: 64Mi}
+            limits: {cpu: 500m, memory: 256Mi}
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 1000
+            allowPrivilegeEscalation: false
+            capabilities: {drop: [ALL]}
           readinessProbe:
             httpGet: {path: /health, port: 3000}
+            initialDelaySeconds: 2
+            periodSeconds: 5
           livenessProbe:
             httpGet: {path: /health, port: 3000}
+            initialDelaySeconds: 10
+            periodSeconds: 10
