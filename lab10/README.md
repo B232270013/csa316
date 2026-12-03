@@ -20,7 +20,7 @@ Mock тестэд calls жагсаалт, repository, input бэлтгэх нь 
 
 [Локал direct test гаралт](evidence/tests-local.txt): 16 test, 16 pass, 0 fail. [Lint](evidence/lint-local.txt) амжилттай. Локал Node v26.13.0-ийн npm test нь файл түвшний summary гаргадаг тул individual тестийн нотолгоог `node test/event.test.js`-ээр мөн авсан.
 
-[CI workflow](../.github/workflows/ci.yml) нь Node.js 24 дээр push/PR бүрд npm ci, lint, npm test, audit ажиллуулна. Энэ шинэ 16 тестийн CI run-ийн URL ба screenshot-ийг push-ийн дараа evidence-д нэмнэ. Өмнөх ногоон/санаатай улаан CI туршилт [Лаб 7](../lab7/README.md)-д, failing test нь main-ээс тусдаа branch-д байгаа.
+[CI workflow](../.github/workflows/ci.yml) нь Node.js 24 дээр push/PR бүрд npm ci, lint, npm test, audit ажиллуулна. [16/16 тест амжилттай CI run 47158930239](https://github.com/B232270013/csa316/actions/runs/47158930239), commit d89b6e7: [бодит screenshot](evidence/ci-success.png), [CI тестийн гаралт](evidence/ci-tests.txt), [capture metadata](evidence/ci-success.png.json). Өмнөх ногоон/санаатай улаан CI туршилт [Лаб 7](../lab7/README.md)-д, failing test нь main-ээс тусдаа branch-д байгаа.
 
 ## Давтан хийх
 

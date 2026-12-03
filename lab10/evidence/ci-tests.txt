@@ -1,0 +1,28 @@
+
+> social-event@1.0.0 test
+> node --test
+
+✔ normal: accepts a future event (1.481124ms)
+✔ normal: trims title and defaults optional description (0.826837ms)
+✔ normal: preserves description and normalizes an explicit timezone (0.200162ms)
+✔ edge: rejects a blank title (0.451349ms)
+✔ edge: rejects a past date (0.22072ms)
+✔ boundary: accepts exactly 120 title characters (0.155559ms)
+✔ boundary: rejects 121 title characters (0.206664ms)
+✔ edge: rejects missing input (0.283117ms)
+✔ edge: rejects non-string titles (0.33886ms)
+✔ edge: rejects an unparseable date (0.26893ms)
+✔ edge: rejects a non-string date (0.183771ms)
+✔ boundary: an event at the current instant is not future (0.149117ms)
+✔ mock: writes exactly one normalized event to the repository (0.354039ms)
+✔ mock: invalid input never reaches the repository (0.413318ms)
+✔ mock: repository failure propagates to the caller (0.317931ms)
+✔ normalization does not mutate the submitted object (0.266806ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 114.489308
