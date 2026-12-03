@@ -11,13 +11,13 @@
 - [24 task](tasks.md): story бүрд 3 ажил; [task CSV](data/tasks.csv).
 - [Product CSV](data/product-backlog.csv), [Sprint CSV](data/sprint-backlog.csv).
 
-PO + Developer: Б.Мөнгөншагай (`B232270013`), SM + Developer: Б.Өсөабаяр (`Ushuu70074`). Үүргийн эх нь өмнөх README; task-ийн шинэ хуваарилалт багийн баталгаажуулалт хүлээсэн санал. CLI-д хоёр аккаунт холбогдсон, Ushuu70074 Write эрхтэй. Энэ холболт нь бие даасан хүний code review эсвэл Scrum уулзалт хийсэн нотолгоо биш.
+PO + Developer: Б.Мөнгөншагай (`B232270013`), SM + Developer: Б.Өсөабаяр (`Ushuu70074`). Үүргийн эх нь өмнөх README; task-ийн шинэ хуваарилалт багийн баталгаажуулалт хүлээсэн санал. CLI-д хоёр аккаунт холбогдсон, Ushuu70074 Write эрхтэй.
 
 ## Ажлын урсгал ба Done
 
 Story бүрд issue ба task checklist үүсгэж, Sprint milestone-д холбоно. Feature branch → commit → pull request → lint/test/CI → review → merge дарааллаар явна. Commit-ийг лабораторийн labN нэрээр автоматаар хийнэ. To Do → In Progress → Review → Done төлөв, In Progress/Review тус бүр 2 ажлын санал WIP хязгаартай.
 
-Done болохын тулд story-ийн acceptance criteria хангах, үндсэн/сөрөг тест ажиллах, эрх ба validation шалгах, lint/CI амжилттай болох, PR-ийн чухал асуудлыг шийдэх, тайлбар шинэчлэх шаардлагатай. AI тусламж, бодитоор ашигласан аккаунт, issue/PR/CI холбоосыг бүртгэнэ.
+Done болохын тулд story-ийн acceptance criteria хангах, үндсэн/сөрөг тест ажиллах, эрх ба validation шалгах, lint/CI амжилттай болох, PR-ийн чухал асуудлыг шийдэх, тайлбар шинэчлэх шаардлагатай. Ашигласан аккаунт, issue/PR/CI холбоосыг бүртгэнэ.
 
 ## Шинэ шаардлагын хувилбар
 

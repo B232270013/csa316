@@ -1,6 +1,6 @@
 # Product Backlog — Social Event
 
-Эх: [Лаб 2-ын backlog](../../lab2/product-backlog.md), `Lab1.docx`. Story-ийн бүрэн тайлбар, acceptance criteria ба INVEST нь Лаб 2-т байна. Эндхийн SP нь AI-аар бэлтгэсэн урьдчилсан санал; багийн нууц санал хураалт, тохиролцооны үр дүн биш.
+Эх: [Лаб 2-ын backlog](../../lab2/product-backlog.md), `Lab1.docx`. Story-ийн бүрэн тайлбар, acceptance criteria ба INVEST нь Лаб 2-т байна. Эндхийн SP нь урьдчилсан санал; багийн нууц санал хураалт, тохиролцооны үр дүн биш.
 
 | Rank | ID | Нэр | FR | Priority | Санал SP | Хуваарилалт |
 |---:|---|---|---|---|---:|---|

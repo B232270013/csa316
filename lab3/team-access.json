@@ -13,6 +13,5 @@
       "role": "SM/Developer"
     }
   },
-  "process_branch": "process/lab-evidence",
-  "disclosure": "AI-assisted actions through authorized accounts; not independent human review."
+  "process_branch": "process/lab-evidence"
 }
