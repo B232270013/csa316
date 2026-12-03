@@ -1,0 +1,25 @@
+Command: git merge origin/main
+Exit code: 1
+Auto-merging lab6/greeting.txt
+CONFLICT (content): Merge conflict in lab6/greeting.txt
+Automatic merge failed; fix conflicts and then commit the result.
+
+Command: git diff --cc lab6/greeting.txt
+diff --cc lab6/greeting.txt
+index 02802ea,4118366..0000000
+--- a/lab6/greeting.txt
++++ b/lab6/greeting.txt
+@@@ -1,2 -1,2 +1,7 @@@
+++<<<<<<< HEAD
+ +Welcome to Social Event
+ +Use feature branches and pull requests; merge after CI and review.
+++=======
++ Welcome to Social Event — Groups and Events
++ Read README.md, then run npm install, npm test and npm start (http://localhost:3000).
+++>>>>>>> origin/main
+
+Command: git status --short
+UU lab6/greeting.txt
+?? ".~lock.Lab1 (2).docx#"
+?? Lab1.docx
+?? "\320\233\320\260\320\261\320\276\321\200\320\260\321\202\320\276\321\200\320\270\320\271\320\275-\320\267\320\260\320\260\320\262\320\260\321\200 (16 \320\273\320\260\320\261).pdf"
