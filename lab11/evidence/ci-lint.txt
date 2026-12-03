@@ -1,0 +1,4 @@
+
+> social-event@1.0.0 lint
+> eslint src test public tools
+

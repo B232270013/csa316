@@ -54,3 +54,7 @@ found 0 vulnerabilities
 ```
 
 Linter өмнө нь ч амжилттай байсан; зохиомол before/after lint алдаа нэмээгүй. Screenshot болон локал audit JSON тусад нь авна.
+
+## Шинэ дүрмийн бодит CI
+
+[Run 47160130627](https://github.com/B232270013/csa316/actions/runs/47160130627), commit c1dc80a, install/lint/16 тест/audit бүгд амжилттай. [CI lint](evidence/ci-lint.txt), [тест](evidence/ci-tests.txt), [audit](evidence/ci-audit.json). Дараагийн Лаб 12-ын regression-ээр тестийн тоо нэмэгдсэн; энэ run нь Лаб 11-ын тухайн үеийн snapshot.
