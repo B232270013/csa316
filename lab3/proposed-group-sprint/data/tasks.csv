@@ -1,0 +1,21 @@
+TaskID,StoryID,Task,ProposedOwner,DependsOn,Status
+FND-01.01,FND-01,"Нууц үгийн hash, user/session schema ба бүртгэл/нэвтрэлтийн API",B232270013,—,Proposed
+FND-01.02,FND-01,"Session cookie, нэвтрэлт ба бүлгийн эрх шалгах middleware",B232270013,FND-01.01,Proposed
+FND-01.03,FND-01,"Бүртгэл/нэвтрэх UI, гарах ба session дуусах урсгал",B232270013,FND-01.01,Proposed
+FND-01.04,FND-01,"Нэвтрэлт, буруу нууц үг, logout ба хориглосон үйлдлийн тест",B232270013,"FND-01.02, FND-01.03",Proposed
+SE-01.01,SE-01,Бүлгийн нэр/ангилал/түлхүүр үгийн хайлтын query,Ushuu70074,—,Proposed
+SE-01.02,SE-01,GET /groups ба хайлтын параметрийн validation,Ushuu70074,SE-01.01,Proposed
+SE-01.03,SE-01,"Хайлтын form, үр дүн ба хоосон төлөв",Ushuu70074,SE-01.02,Proposed
+SE-01.04,SE-01,Хайлтын тохирсон/тохироогүй ба тусгай тэмдэгтийн тест,Ushuu70074,SE-01.03,Proposed
+SE-02.01,SE-02,Нийтэд харагдах бүлгийн дэлгэрэнгүй query,Ushuu70074,—,Proposed
+SE-02.02,SE-02,GET /groups/:id ба олдоогүй хариу,Ushuu70074,SE-02.01,Proposed
+SE-02.03,SE-02,"Нэр, тайлбар, гишүүн, арга хэмжээний дэлгэрэнгүй UI",Ushuu70074,SE-02.02,Proposed
+SE-02.04,SE-02,"Зочны хандалт, хувийн өгөгдөл задрахгүй ба 404 тест",Ushuu70074,SE-02.03,Proposed
+SE-03.01,SE-03,"Group schema, organizer холбоос ба validation",B232270013,FND-01.01,Proposed
+SE-03.02,SE-03,POST /groups ба зохион байгуулах эрхийн шалгалт,B232270013,"SE-03.01, FND-01.02",Proposed
+SE-03.03,SE-03,Бүлэг үүсгэх form ба алдааны төлөв,B232270013,SE-03.02,Proposed
+SE-03.04,SE-03,"Зөв үүсгэлт, хоосон нэр, нэвтрээгүй хандалтын тест",B232270013,SE-03.03,Proposed
+SE-04.01,SE-04,Membership schema ба user/group uniqueness constraint,Ushuu70074,"FND-01.01, SE-03.01",Proposed
+SE-04.02,SE-04,Нээлттэй бүлэгт нэгдэх API ба transaction,Ushuu70074,"SE-04.01, FND-01.02",Proposed
+SE-04.03,SE-04,"Нэгдэх товч, амжилт ба давхар нэгдэлтийн төлөв",Ushuu70074,"SE-04.02, SE-02.03",Proposed
+SE-04.04,SE-04,"Давхар/зэрэгцээ хүсэлт, хаалттай бүлэг, нэвтрээгүй тест",Ushuu70074,SE-04.03,Proposed

@@ -1,0 +1,25 @@
+TaskID,StoryID,Task,ProposedOwner,Status
+US-01.01,US-01,"User schema, бүртгэл ба нууц үгийн hash",B232270013,Proposed
+US-01.02,US-01,Бүртгэл/profile UI ба validation,B232270013,Proposed
+US-01.03,US-01,"Бүртгэл, давхардал, профайлын эрхийн тест",B232270013,Proposed
+US-02.01,US-02,Username/phone хайлтын API,Ushuu70074,Proposed
+US-02.02,US-02,Найзын хүсэлт илгээх UI ба давхардлын хамгаалалт,Ushuu70074,Proposed
+US-02.03,US-02,"Хайлт, давхар/өөртөө хүсэлт илгээх тест",Ushuu70074,Proposed
+US-03.01,US-03,Event schema ба create API,B232270013,Proposed
+US-03.02,US-03,Гарчиг/тайлбар/огнооны form validation,B232270013,Proposed
+US-03.03,US-03,"Зөв ба буруу огноо, эрхийн тест",B232270013,Proposed
+US-04.01,US-04,"Урих эрх, сонгосон найз/бүлгийн query",Ushuu70074,Proposed
+US-04.02,US-04,Invitation үүсгэх ба урьсан жагсаалтын UI,Ushuu70074,Proposed
+US-04.03,US-04,"Давхар урилга, зөвшөөрөлгүй урилгын тест",Ushuu70074,Proposed
+US-05.01,US-05,Going/Maybe/Not going хадгалах API,B232270013,Proposed
+US-05.02,US-05,RSVP сонголт ба төлөв шинэчлэх UI,B232270013,Proposed
+US-05.03,US-05,"Буруу төлөв, урилгагүй оролцогч, давхар хүсэлтийн тест",B232270013,Proposed
+US-10.01,US-10,Upcoming query ба цагийн бүсийн дүрэм,B232270013,Proposed
+US-10.02,US-10,Жагсаалт ба хоосон үр дүнгийн UI,B232270013,Proposed
+US-10.03,US-10,Өнгөрсөн/ирээдүйн огноо ба харагдах эрхийн тест,B232270013,Proposed
+US-08.01,US-08,Comment schema ба оролцогчийн эрхтэй API,Ushuu70074,Proposed
+US-08.02,US-08,Comment form ба текстийг аюулгүй харуулах UI,Ushuu70074,Proposed
+US-08.03,US-08,"Хоосон/хэт урт текст, script, эрхийн тест",Ushuu70074,Proposed
+US-09.01,US-09,"Сануулах хугацаа, timezone ба notification өгөгдөл",Ushuu70074,Proposed
+US-09.02,US-09,Хугацаат ажил ба давхар илгээлтийн хамгаалалт,Ushuu70074,Proposed
+US-09.03,US-09,Fake clock ашигласан цаг/давталт/цуцлагдсан ивентийн тест,Ushuu70074,Proposed

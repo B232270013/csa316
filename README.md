@@ -28,3 +28,7 @@ Event create/list, validation, PostgreSQL эсвэл in-memory demo, responsive 
 
 ## Evidence status
 GitHub commit бодит. Screenshot, багийн PR review, багшийн feedback, Docker/Kubernetes/Grafana run, DORA production data болон хамгаалалтыг хийгдсэн гэж үзэхгүй. Lab 4/14 өгөгдөл симуляци. Lab 5 UML шинэчилсэн санал. CI run болон dependency audit-г Actions дээр шалгана.
+
+## Өмнөх лаборатори 1–3
+
+[B232270013/F.CSA316-оос импортолсон эх материал](previous-work/README.md): анхны README-үүд, Лаб 2-ын Docs/Sheets холбоос, Лаб 3-ын 20 SP төлөвлөгөө ба Planning Poker зураг. Шинэ бүлгийн шаардлагын 17 SP төлөвлөгөө [тусдаа санал](lab3/proposed-group-sprint/README.md) хэлбэрээр хадгалагдсан.

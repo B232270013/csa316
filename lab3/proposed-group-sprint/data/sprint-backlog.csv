@@ -1,0 +1,6 @@
+Sprint,CapacitySP,StoryID,Title,ProposedSP,ProposedOwner,Status
+Sprint 1,20,FND-01,Нэвтрэлт ба эрхийн суурь,5,B232270013,Proposed
+Sprint 1,20,SE-01,Бүлэг хайх,2,Ushuu70074,Proposed
+Sprint 1,20,SE-02,Бүлгийн мэдээлэл харах,2,Ushuu70074,Proposed
+Sprint 1,20,SE-03,Бүлэг үүсгэх,5,B232270013,Proposed
+Sprint 1,20,SE-04,Нээлттэй бүлэгт нэгдэх,3,Ushuu70074,Proposed

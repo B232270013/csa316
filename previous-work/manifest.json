@@ -1,0 +1,42 @@
+{
+  "repository": "https://github.com/B232270013/F.CSA316",
+  "branch": "master",
+  "commit": "25c6d93d5344accf8ff7d51286c054939013d4a7",
+  "imported_on": "2026-12-04",
+  "files": {
+    "README.md": "3becfbea78fa1c8dd4af008058fa2f530e5cea2d",
+    "lab3/planning-poker.md": "100b94b0e82f024aceb966f031cd06a46866b6f6",
+    "lab3/product-backlog.md": "2964116f0e11b7029754d69f925c72755d777a13",
+    "lab3/sprint-backlog.md": "2bfae002d3fc480fc3c8abeb1bbcc00115a9252e",
+    "lab3/sprint-goal.md": "62a3ee905232008e174e48ba6a914ddaa663522c",
+    "lab3/data/product-backlog.csv": "526813b10daff75e17820da01a777f7d42948e44",
+    "lab3/data/sprint-backlog.csv": "2ee572e42511e543ac9652c2b8b549c1013e7d3c",
+    "lab3/planitpoker.png": "ae0997911ee2dd988fc640085afb15fbd3fa1d12"
+  },
+  "history": [
+    {
+      "path": "history/lab1-first-README.md",
+      "commit": "aa83e89080685e30fec4dba477d3c13144f2d21a",
+      "source_path": "README.md",
+      "blob_sha": "12af6bac4a3d92467c18a24ea8d8e4780ad6f30e"
+    },
+    {
+      "path": "history/lab1-first-1-README.md",
+      "commit": "18bd709a62d2bc42ae07ea28c9065f2e28c1ca39",
+      "source_path": "README.md",
+      "blob_sha": "08bc785527652918036321550a7d436ea26a0d48"
+    },
+    {
+      "path": "history/lab2-README.md",
+      "commit": "d2090f64906bed9782ae3afaab789cb1852cbb17",
+      "source_path": "README.md",
+      "blob_sha": "1f8170aa9ef3372c14168dd3e8d72a48cc9b1687"
+    },
+    {
+      "path": "history/lab2-1-README.md",
+      "commit": "71d7afc9e87420614205c984303eebd4ab4dd351",
+      "source_path": "README.md",
+      "blob_sha": "4f82caece6c6f5ea67a1034b551c929608915e1b"
+    }
+  ]
+}
