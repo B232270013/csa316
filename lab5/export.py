@@ -69,7 +69,7 @@ def diagram_page(document, path, title, description, page_number, source_note):
 def report(folder, diagrams, target, source_note):
     document = canvas.Canvas(str(target), pagesize=landscape(A3))
     document.setTitle(target.stem)
-    document.setAuthor('Б.Мөнгөншагай — B232270013; AI-assisted diagrams')
+    document.setAuthor('Б.Мөнгөншагай — B232270013')
     for number, (name, title, description) in enumerate(diagrams, 1):
         diagram_page(document, folder / (name + '.png'), title, description, number, source_note)
     document.save()

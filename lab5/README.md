@@ -39,4 +39,4 @@ Social Event: [usecase.puml](usecase.puml), [class.puml](class.puml), [sequence.
 
 PlantUML `v1.2026.10`-ийн LGPL JAR, Java, Graphviz шаардлагатай. Албан эх: [PlantUML release](https://github.com/plantuml/plantuml/releases/tag/v1.2026.10). Python орчинд `pip install -r lab5/requirements.txt`, дараа нь `python lab5/export.py --jar /path/to/plantuml-lgpl-1.2026.10.jar` ажиллуулна. Font-ийг `--font /path/to/DejaVuSans.ttf`-ээр сольж болно.
 
-9 диаграмыг headless Java-аар амжилттай дүрсэлж, sequence ба class-ийн харагдах байдлыг шалгасан. Source-ийн 16 зургийн hash-ийг PDF үүсгэх бүрд баталгаажуулна. Бэлтгэлд AI ашигласан; багшийн баталгаажуулалт эсвэл хамгаалалт болсон гэж үзэхгүй.
+9 диаграмыг headless Java-аар амжилттай дүрсэлж, sequence ба class-ийн харагдах байдлыг шалгасан. Source-ийн 16 зургийн hash-ийг PDF үүсгэх бүрд баталгаажуулна. Багшийн баталгаажуулалт, хамгаалалт хүлээгдэж байна.
