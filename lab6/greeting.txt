@@ -1,2 +1,3 @@
-Welcome to Social Event
+Welcome to Social Event — Groups and Events
+Read README.md, then run npm install, npm test and npm start (http://localhost:3000).
 Use feature branches and pull requests; merge after CI and review.
