@@ -1,0 +1,1 @@
+{"status":"success","data":{"alerts":[{"labels":{"alertname":"AppDown","instance":"app:3000","job":"social-event","severity":"warning"},"annotations":{"summary":"Social Event app unreachable"},"state":"firing","activeAt":"2026-12-03T17:30:35.201121616Z","value":"0e+00"}]}}

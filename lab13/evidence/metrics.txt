@@ -1,0 +1,20 @@
+# HELP http_requests_total HTTP requests
+# TYPE http_requests_total counter
+http_requests_total 156
+
+# HELP http_request_duration_seconds HTTP duration
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_bucket{le="0.005"} 156
+http_request_duration_seconds_bucket{le="0.01"} 156
+http_request_duration_seconds_bucket{le="0.025"} 156
+http_request_duration_seconds_bucket{le="0.05"} 156
+http_request_duration_seconds_bucket{le="0.1"} 156
+http_request_duration_seconds_bucket{le="0.25"} 156
+http_request_duration_seconds_bucket{le="0.5"} 156
+http_request_duration_seconds_bucket{le="1"} 156
+http_request_duration_seconds_bucket{le="2.5"} 156
+http_request_duration_seconds_bucket{le="5"} 156
+http_request_duration_seconds_bucket{le="10"} 156
+http_request_duration_seconds_bucket{le="+Inf"} 156
+http_request_duration_seconds_sum 0.15907632600000002
+http_request_duration_seconds_count 156

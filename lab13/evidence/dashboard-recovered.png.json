@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:3001/d/social-event/social-event-monitoring?orgId=1&from=now-5m&to=now&refresh=5s&kiosk&timezone=browser",
+  "title": "Social Event Monitoring - Dashboards - Grafana",
+  "captured_at": "2026-12-03T17:31:20.733Z",
+  "browser": "158.0.8127.88",
+  "http_status": 200
+}
