@@ -1,0 +1,41 @@
+
+> social-event@1.0.0 test
+> node --test
+
+✔ normal: accepts a future event (1.693561ms)
+✔ normal: trims title and defaults optional description (0.65064ms)
+✔ normal: preserves description and normalizes an explicit timezone (0.129225ms)
+✔ edge: rejects a blank title (0.277578ms)
+✔ edge: rejects a past date (0.157317ms)
+✔ boundary: accepts exactly 120 title characters (0.089495ms)
+✔ boundary: rejects 121 title characters (0.09315ms)
+✔ edge: rejects missing input (0.119269ms)
+✔ edge: rejects non-string titles (0.163887ms)
+✔ edge: rejects an unparseable date (0.192891ms)
+✔ edge: rejects a non-string date (0.143596ms)
+✔ boundary: an event at the current instant is not future (3.272588ms)
+✔ mock: writes exactly one normalized event to the repository (0.197257ms)
+✔ mock: invalid input never reaches the repository (0.188634ms)
+✔ mock: repository failure propagates to the caller (0.105099ms)
+✔ normalization does not mutate the submitted object (0.129775ms)
+✔ calendar: rejects impossible days and non-leap February 29 (0.153541ms)
+✔ calendar: accepts a real leap day (0.111768ms)
+✔ date format: rejects locale-dependent date strings (0.052919ms)
+✔ date format: a date-time requires an explicit timezone (0.029104ms)
+✔ date format: accepts minute precision with an explicit offset (0.027471ms)
+✔ title limit applies after trimming surrounding whitespace (0.034833ms)
+✔ description: accepts exactly 1000 characters without data loss (0.031267ms)
+✔ description: rejects 1001 characters instead of truncating (0.035383ms)
+✔ description: rejects non-string values instead of silently discarding them (0.063936ms)
+✔ validation failures have a specific error type for the HTTP boundary (0.029474ms)
+✔ HTTP: a valid event is created and appears in the list (145.78176ms)
+✔ HTTP: impossible calendar dates return 400 and do not write an event (9.370287ms)
+✔ HTTP: overlong descriptions return 400 rather than a server error (3.555254ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 254.565632

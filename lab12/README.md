@@ -22,7 +22,7 @@
 
 [Validation](../src/validation.js), [Express mapping](../src/server.js), [26 unit test](../test/event.test.js), [3 HTTP test](../test/http.test.js), [review probe](review-probe.cjs). Optional server HOST/PORT нь тестэд loopback ба ephemeral port ашиглах боломж олгоно; deployment-ийн default 0.0.0.0:3000 хэвээр. HTTP тестийн child process-д DATABASE_URL дамжуулахгүй тул хувийн/production DB ашиглахгүй, зөвхөн өөрийн subprocess-ийг цэвэрлэнэ.
 
-[Локал HTTP гаралт](evidence/http-tests-local.txt), [нийт үр дүн](evidence/local-verification.json): 26 unit + 3 HTTP = 29 pass, 0 fail; lint 0. Sandbox loopback bind хориглосон эхний оролдлогыг шалгалтын эрхтэй орчинд дахин ажиллуулж бодит HTTP үр дүнг авсан. CI Node.js 24 дээр мөн ажиллуулна; run дуусмагц artifact-ийг холбоно.
+[Локал HTTP гаралт](evidence/http-tests-local.txt), [нийт үр дүн](evidence/local-verification.json): 26 unit + 3 HTTP = 29 pass, 0 fail; lint 0. Sandbox loopback bind хориглосон эхний оролдлогыг шалгалтын эрхтэй орчинд дахин ажиллуулж бодит HTTP үр дүнг авсан. CI Node.js 24 дээр [run 47161999601](https://github.com/B232270013/csa316/actions/runs/47161999601), commit 0b39eb9, мөн 29/29 pass болсон. [CI тестийн гаралт](evidence/ci-tests.txt), [audit JSON](evidence/ci-audit.json).
 
 ## Оролтын гэрээ
 
