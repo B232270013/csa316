@@ -1,0 +1,77 @@
+[
+    {
+        "Id": "sha256:85297df66226ae3813da58a1fbe9518d5dd0a9d44d97a7ee146b085a38a7b967",
+        "RepoTags": [
+            "social-event:1.0"
+        ],
+        "RepoDigests": [
+            "social-event@sha256:85297df66226ae3813da58a1fbe9518d5dd0a9d44d97a7ee146b085a38a7b967"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-03T17:01:22.234954425Z",
+        "Config": {
+            "User": "node",
+            "ExposedPorts": {
+                "3000/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NODE_VERSION=24.23.0",
+                "YARN_VERSION=1.22.22",
+                "NODE_ENV=production"
+            ],
+            "Entrypoint": [
+                "docker-entrypoint.sh"
+            ],
+            "Cmd": [
+                "node",
+                "src/server.js"
+            ],
+            "WorkingDir": "/app",
+            "ArgsEscaped": true,
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "node -e \"fetch('http://127.0.0.1:3000/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))\""
+                ],
+                "Interval": 5000000000,
+                "Timeout": 3000000000,
+                "StartPeriod": 10000000000,
+                "Retries": 10
+            }
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 67554942,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064",
+                "sha256:9ccf77f00194a097d4f4e848d326e5bf9ebb2e59a7324c5d99ea71abb43580bc",
+                "sha256:f443a5f00d8fcb47fbd101ee489bc81d711b308d99e8690d22e27d8d8fa011c8",
+                "sha256:5f084cdff9ab117f4727cbb296f4603d7c450681ad3febbe8a35585c6d9a0491",
+                "sha256:b7a8d4aa963ecc8b9270e7c68e6e0d3f446eff2dcf4ee4a04c5799309b1e7c00",
+                "sha256:12f3474d634598a1a69de52572bfe31c66bb0a875f3e4b32f725c71d7649d8aa",
+                "sha256:d469cd0191cf683f92c8acef30c15d94f4d7b16debee3bd2f4ec6eb1e4139b7e",
+                "sha256:88c6fc5e6ea3ede62227631b2cc1ee8412a81ee9580d9a052192e0f818381854",
+                "sha256:bbe952ce6275fc12755259593db327c21f6352b78e9e165956e0dc50d9a1fd9b"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-03T17:01:22.811583268Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:85297df66226ae3813da58a1fbe9518d5dd0a9d44d97a7ee146b085a38a7b967",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "w7nfmq5bm36l9qear2es0hhvi",
+                    "CreatedAt": "2026-12-03T17:01:23.192984614Z"
+                }
+            ]
+        }
+    }
+]

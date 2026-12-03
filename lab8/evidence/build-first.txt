@@ -1,0 +1,81 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 466B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:24-alpine
+#2 ...
+
+#3 [auth] library/node:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:24-alpine
+#2 DONE 0.9s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 143B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 82.63kB done
+#5 DONE 0.0s
+
+#6 [1/6] FROM docker.io/library/node:24-alpine@sha256:da569d43a16b0fb87cfd57abdbf55e8bf7175a19683ebca4328bbddb68061a4c
+#6 resolve docker.io/library/node:24-alpine@sha256:da569d43a16b0fb87cfd57abdbf55e8bf7175a19683ebca4328bbddb68061a4c 0.0s done
+#6 sha256:fbecf08b9a44e63796d7aace925e947b0bb0faab3a3d6999305a1e584c63f024 442B / 442B 0.1s done
+#6 sha256:5b2f1fd9e405956ee00f7ae3d16b16eed8a4ccf7a995545f3c18391a3c79855b 1.26MB / 1.26MB 0.2s done
+#6 sha256:4a0011987d99284c0f307d045c20270fc4a5bc8c8ae7ddf79edcd27c9319faaf 0B / 57.63MB 0.2s
+#6 sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17 0B / 3.85MB 0.2s
+#6 sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17 3.85MB / 3.85MB 0.3s done
+#6 extracting sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17
+#6 extracting sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17 0.1s done
+#6 sha256:4a0011987d99284c0f307d045c20270fc4a5bc8c8ae7ddf79edcd27c9319faaf 57.63MB / 57.63MB 0.5s done
+#6 extracting sha256:4a0011987d99284c0f307d045c20270fc4a5bc8c8ae7ddf79edcd27c9319faaf
+#6 extracting sha256:4a0011987d99284c0f307d045c20270fc4a5bc8c8ae7ddf79edcd27c9319faaf 1.0s done
+#6 DONE 1.6s
+
+#6 [1/6] FROM docker.io/library/node:24-alpine@sha256:da569d43a16b0fb87cfd57abdbf55e8bf7175a19683ebca4328bbddb68061a4c
+#6 extracting sha256:5b2f1fd9e405956ee00f7ae3d16b16eed8a4ccf7a995545f3c18391a3c79855b 0.0s done
+#6 extracting sha256:fbecf08b9a44e63796d7aace925e947b0bb0faab3a3d6999305a1e584c63f024 done
+#6 DONE 1.6s
+
+#7 [2/6] WORKDIR /app
+#7 DONE 2.5s
+
+#8 [3/6] COPY package.json package-lock.json ./
+#8 DONE 0.0s
+
+#9 [4/6] RUN npm ci --omit=dev
+#9 1.435 npm warn deprecated prom-client@15.1.3: prom-client has been replaced by @prometheus-io/client
+#9 1.605 
+#9 1.605 added 91 packages, and audited 92 packages in 1s
+#9 1.605 
+#9 1.605 18 packages are looking for funding
+#9 1.605   run `npm fund` for details
+#9 1.606 
+#9 1.606 found 0 vulnerabilities
+#9 1.608 npm notice
+#9 1.608 npm notice New major version of npm available! 11.21.3 -> 12.2.3
+#9 1.608 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#9 1.608 npm notice To update run: npm install -g npm@12.2.3
+#9 1.608 npm notice
+#9 DONE 1.7s
+
+#10 [5/6] COPY --chown=node:node src ./src
+#10 DONE 0.1s
+
+#11 [6/6] COPY --chown=node:node public ./public
+#11 DONE 0.0s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 0.5s done
+#12 exporting manifest sha256:19609dcd2258fd829bb7651eb223a8c7146d38e226b502d0bf7e44f92f05b338 done
+#12 exporting config sha256:3bdc706f4fd0a3a68d4c07139053c4d3dae75ff25662f52ba91316c2711c3a0d done
+#12 exporting attestation manifest sha256:3a4468ff5b78bac3d6c9b1588837ab0a2d5cd0cf90c16038b0a1062f7a6e5d16 done
+#12 exporting manifest list sha256:85297df66226ae3813da58a1fbe9518d5dd0a9d44d97a7ee146b085a38a7b967 done
+#12 naming to docker.io/library/social-event:1.0 done
+#12 unpacking to docker.io/library/social-event:1.0
+#12 unpacking to docker.io/library/social-event:1.0 0.4s done
+#12 DONE 1.0s

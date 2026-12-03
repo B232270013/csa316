@@ -14,6 +14,10 @@
 
 ## Бодит ажиллуулах орчин ба нотолгоо
 
-Энэ компьютерт Docker байхгүй тул [Lab 8 Docker workflow](../.github/workflows/lab8-docker.yml)-оор GitHub-ийн Ubuntu runner дээр бодит Docker/Compose ажиллуулна. Энэ нь хэрэглэгчийн компьютер дээр ажилласан гэсэн үг биш. Workflow дуусмагц run URL, image/build output, screenshot, persistence JSON-ийг evidence-д татаж нэмнэ.
+Энэ компьютерт Docker байхгүй тул [Lab 8 Docker workflow](../.github/workflows/lab8-docker.yml)-оор GitHub-ийн Ubuntu runner дээр бодит Docker/Compose ажиллуулна. Энэ нь хэрэглэгчийн компьютер дээр ажилласан гэсэн үг биш. [Бодит run 47157394867](https://github.com/B232270013/csa316/actions/runs/47157394867), commit ed9b04c, амжилттай. Artifact-ийг татаж evidence-д нэмсэн.
 
 Workflow-ийн artifact: `lab8-evidence-<run_id>`. `app-standalone.png`, `app-postgres.png` нь бодит браузер screenshot. `cache-output.png` нь бодит build log-ийн HTML тайлангийн screenshot бөгөөд terminal UI screenshot гэж үзэхгүй; эх log болон SHA256 нь хамт хадгалагдана.
+
+## Баталгаажсан үр дүн
+
+[verification.json](evidence/verification.json): dependency layer cached=true, standalone health=ok, PostgreSQL persistence=true. [Standalone app](evidence/app-standalone.png), [PostgreSQL app](evidence/app-postgres.png), [бодит cache output-ийн дүрслэл](evidence/cache-output.png), [эх build log](evidence/build-second.txt). App restart-ийн өмнөх [үүсгэсэн event](evidence/created-event.json) болон [дараах жагсаалт](evidence/events-after-restart.json)-д ижил ID байна. Run нь GitHub Ubuntu runner дээр гүйцэтгэсэн, энэ локал компьютерт Docker суулгасан гэж үзэхгүй.

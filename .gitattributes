@@ -3,3 +3,5 @@
 *.jpg binary
 *.xlsx binary
 *.docx binary
+# Preserve whitespace in captured command output; it is evidence, not source code.
+lab*/evidence/*.txt -whitespace
