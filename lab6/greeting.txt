@@ -1,2 +1,2 @@
-Welcome
-Start the app.
+Welcome to Social Event — Groups and Events
+Read README.md, then run npm install, npm test and npm start (http://localhost:3000).
