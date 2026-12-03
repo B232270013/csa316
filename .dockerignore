@@ -1,3 +1,13 @@
 node_modules
 .git
 .env
+coverage
+lab*/
+previous-work/
+tools/
+test/
+.github/
+*.pdf
+*.docx
+*.log
+.~lock.*

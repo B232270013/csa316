@@ -1,2 +1,19 @@
-# Docker
-`docker build -t social-event:1.0 .` ; `docker run --rm -p 3000:3000 social-event:1.0` ; localhost:3000. `docker compose up --build` нь PostgreSQL-тай ажиллуулна. Кодод жижиг өөрчлөлт хийж дахин build хийн CACHED мөрийг шалгана. Screenshot: app.png, caching.png. Бодит ажиллуулалт хүлээгдэж байна. Compose нууц үг зөвхөн локал демод.
+# Лаборатори 8 — Docker image, cache, Compose
+
+## Хэрэгжүүлэлт
+
+[Dockerfile](../Dockerfile): Node.js 24 Alpine → package.json/lockfile → npm ci --omit=dev → src/public → node хэрэглэгч → /health healthcheck → server. Dependency-г эхэлж хуулдаг тул UI-ийн өөрчлөлт npm ci layer-ийг дахин ажиллуулахгүй. [dockerignore](../.dockerignore) нь .git/.env/node_modules болон лабораторийн зураг/PDF-үүдийг build context-оос хасна.
+
+[Compose](../docker-compose.yml) нь app + PostgreSQL 16, DB healthcheck, persistent volume-той. Аппын host port зөвхөн 127.0.0.1:3000 дээр нээлттэй. PostgreSQL demo credentials нь локал/CI дадлагын утга; үйлдвэрлэлийн deployment-ийн secret тохиргоо биш.
+
+## Давтан шалгах
+
+`docker build -t social-event:1.0 .`, `docker run --rm -p 127.0.0.1:3000:3000 social-event:1.0`, http://localhost:3000. DB-тай: `docker compose up --build --wait`.
+
+[verify.sh](verify.sh) нь түр build context-д UI comment нэмж дахин build хийнэ; repository-ийн эх кодыг өөрчлөхгүй. npm ci layer-ийн ижил BuildKit step CACHED болсныг шалгана. Standalone container дээр event үүсгэж screenshot, дараа нь тусдаа Compose project дээр PostgreSQL-д event үүсгэн, app restart-ийн дараа ижил ID хадгалагдсаныг батална. Cleanup нь зөвхөн энэ туршилтын unique project/container/volume-ийг устгана.
+
+## Бодит ажиллуулах орчин ба нотолгоо
+
+Энэ компьютерт Docker байхгүй тул [Lab 8 Docker workflow](../.github/workflows/lab8-docker.yml)-оор GitHub-ийн Ubuntu runner дээр бодит Docker/Compose ажиллуулна. Энэ нь хэрэглэгчийн компьютер дээр ажилласан гэсэн үг биш. Workflow дуусмагц run URL, image/build output, screenshot, persistence JSON-ийг evidence-д татаж нэмнэ.
+
+Workflow-ийн artifact: `lab8-evidence-<run_id>`. `app-standalone.png`, `app-postgres.png` нь бодит браузер screenshot. `cache-output.png` нь бодит build log-ийн HTML тайлангийн screenshot бөгөөд terminal UI screenshot гэж үзэхгүй; эх log болон SHA256 нь хамт хадгалагдана.
