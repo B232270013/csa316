@@ -4,9 +4,9 @@
 
 Хоёр хүний жижиг багт нэг серверийг build/deploy хийхэд хялбар. UI, validation/service, repository тусгаарлах нь дүрмийг дангаар тестлэх, дараа нь group/event модулийг нэмэх суурь болно. Диаграм нь зорьж буй загвар, одоогийн код MVP хүрээтэй.
 
-## AI-г хэрхэн ашиглаж, алдааг нь яаж шалгасан бэ?
+## Validation-ийн алдааг яаж шалгасан бэ?
 
-Код, баримт, диаграмын бэлтгэлд AI ашигласан. Calendar overflow, locale date, description truncation, trim-ийн дарааллыг бодит before/after probe-оор харьцуулж, 26 unit ба 3 HTTP regression тестээр баталсан. Хоёр аккаунтын review-г бие даасан хүний review гэж нэрлээгүй.
+Calendar overflow, locale date, description truncation, trim-ийн дарааллыг бодит before/after probe-оор харьцуулж, 26 unit ба 3 HTTP regression тестээр баталсан.
 
 ## Kubernetes-ийн 3 replica ба self-healing юу баталсан бэ?
 

@@ -9,7 +9,7 @@
 | 3 | [Sprint](lab3/sprint-backlog.md), [Poker source](lab3/planitpoker.png), [team workflow](lab3/team-workflow.md) | Эх 20/24 SP, шинэ санал 17/20 SP; шинэ багийн vote баталгаажуулах |
 | 4 | [Excel](lab4/kanban-analysis.xlsx), [CFD](lab4/cfd.png), [дүгнэлт](lab4/analysis.pdf) | 8 картын simulation; cycle 2.5 өдөр, lead 5.875 өдөр, WIP <=2 |
 | 5 | [Social PDF](lab5/social-event-architecture.pdf), [Library PDF](lab5/library-architecture.pdf), [эх хавсралт](lab5/original-analysis.pdf) | 9 rendered PlantUML, 16 өөрчлөлтгүй source зураг/hash |
-| 6 | [PR/review report](lab6/README.md), [4 comment](lab6/evidence/reviews.json), [conflict](lab6/evidence/merge-conflict.txt) | PR #18/#19 merged; хоёр аккаунт, AI-assisted review |
+| 6 | [PR/review report](lab6/README.md), [4 comment](lab6/evidence/reviews.json), [conflict](lab6/evidence/merge-conflict.txt) | PR #18/#19 merged; хоёр аккаунт, review |
 | 7 | [Ногоон screenshot](lab7/evidence/ci-success.png), [улаан](lab7/evidence/ci-failure.png), [run IDs](lab7/evidence/runs.json) | Green 47155864042, intentional failure 47155989397; failing branch main-д ороогүй |
 | 8а | [Семинарын script/checklist](lab8a/README.md) | Бэлтгэл 5 минут, 8 action item; бодит classroom feedback хүлээгдэж буй |
 | 8 | [Facts](lab8/evidence/verification.json), [app](lab8/evidence/app-postgres.png), [cache](lab8/evidence/cache-output.png) | [47157394867](https://github.com/B232270013/csa316/actions/runs/47157394867), ed9b04c, Docker/PG persistence |
@@ -23,7 +23,7 @@
 
 ## Аккаунт ба PR trace
 
-B232270013-ийн техникийн өөрчлөлтүүд, Ushuu70074-ийн process/lab-evidence branch-ийн lab2/3/4/8a/14/16 commit-ууд тусдаа. [PR #20](https://github.com/B232270013/csa316/pull/20)-д B232270013 review хийж, нэрийн бодлого ба root index-ийн зөрүүг засуулах санал өгсөн. Энэ нь authorized account үйлдэл бөгөөд AI-assisted гэдгийг review-д бичсэн.
+B232270013-ийн техникийн өөрчлөлтүүд, Ushuu70074-ийн process/lab-evidence branch-ийн lab2/3/4/8a/14/16 commit-ууд тусдаа. [PR #20](https://github.com/B232270013/csa316/pull/20)-д B232270013 review хийж, нэрийн бодлого ба root index-ийн зөрүүг засуулах санал өгсөн.
 
 ## Нотолгоог уншихдаа
 

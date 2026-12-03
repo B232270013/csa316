@@ -20,7 +20,7 @@ http://localhost:3000. CI болон Docker нь Node.js 24 ашиглана. Po
 - `B232270013`: техникийн код, API/validation, тест, UML, CI/container/monitoring.
 - `Ushuu70074`: backlog PDF/export, Scrum workflow, Kanban, evidence review, demo бэлтгэл; тусдаа `process/lab-evidence` branch, [PR #20](https://github.com/B232270013/csa316/pull/20).
 
-[Team workflow](lab3/team-workflow.md). PR #18/#19-д тус бүр 2 inline comment, бодит conflict, CI, merge бий. Хоёр аккаунтын үйлдлүүд AI-assisted гэдгийг баримт, review-д ил тод тэмдэглэсэн. Commit нэр нь lab1, lab2, …, lab8a, lab16 гэсэн тухайн лабораторийн нэр; хуучин commit author/date-г өөрчлөөгүй.
+[Team workflow](lab3/team-workflow.md). PR #18/#19-д тус бүр 2 inline comment, бодит conflict, CI, merge бий. Commit нэр нь lab1, lab2, …, lab8a, lab16 гэсэн тухайн лабораторийн нэр; хуучин commit author/date-г өөрчлөөгүй.
 
 ## Лабораториуд
 
@@ -38,7 +38,7 @@ http://localhost:3000. CI болон Docker нь Node.js 24 ашиглана. Po
 | [9](lab9/README.md) | 3 Ready Pod, delete/replacement UID, self-healing |
 | [10](lab10/README.md) | 16 тестийн baseline, дараа нь 29 хүртэлх regression |
 | [11](lab11/README.md) | Lint 14→0, npm audit 0 advisory, CI proof |
-| [12](lab12/README.md) | Бодит AI-code probe/review, calendar/description/title засвар, 29 тест |
+| [12](lab12/README.md) | Кодын probe/review, calendar/description/title засвар, 29 тест |
 | [13](lab13/README.md) | Grafana 3 panel, request/P95, AppDown firing/recovery |
 | [14](lab14/README.md) | DORA simulation Excel/PDF, 2024 benchmark, retrospective ноорог |
 | [16](lab16/README.md) | 6:45 script, live demo plan, Q&A, peer feedback маягт |

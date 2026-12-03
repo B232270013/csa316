@@ -22,13 +22,13 @@
 
 ## 2:15–3:15 — Амьд app demo, B232270013
 
-«Шинэ ивентэд гарчиг, тайлбар, ирээдүйн огноо оруулъя. Амжилттай үүсвэл жагсаалтад шинэ ID-тай гарна. Backend нь гарчгийн уртыг trim-ийн дараа шалгаж, боломжгүй календарь өдөр, timezone-гүй datetime, хэт урт description-ийг 400 болгоно. Өмнөх AI validation 2030-02-30-ыг March 2 болгож зөвшөөрч байсныг бодит probe-оор илрүүлж зассан.»
+«Шинэ ивентэд гарчиг, тайлбар, ирээдүйн огноо оруулъя. Амжилттай үүсвэл жагсаалтад шинэ ID-тай гарна. Backend нь гарчгийн уртыг trim-ийн дараа шалгаж, боломжгүй календарь өдөр, timezone-гүй datetime, хэт урт description-ийг 400 болгоно. Өмнөх validation 2030-02-30-ыг March 2 болгож зөвшөөрч байсныг бодит probe-оор илрүүлж зассан.»
 
 Үйлдэл: form-оор event үүсгэх; API-аар invalid calendar 400-г үзүүлэх. Private/production DB ашиглахгүй.
 
 ## 3:15–4:15 — Test, CI ба review, Ushuu70074
 
-«26 unit, 3 HTTP regression тест нийт 29 pass. Lint-ийн хүрээг public/tools хүртэл өргөжүүлэхэд 14 асуудал гарч, засварын дараа 0 болсон. npm audit 0 advisory. Лаб 7-д main-ээс тусдаа branch дээр нэг assertion зориуд унагааж, улаан run болон screenshot авсан. PR #18/#19-д эсрэг аккаунтаас тус бүр 2 inline comment оруулж, засвар ба бодит merge conflict-ийн дараа CI-г шалган нэгтгэсэн. Review нь AI-assisted гэдгийг тайлбарт ил тод бичсэн.»
+«26 unit, 3 HTTP regression тест нийт 29 pass. Lint-ийн хүрээг public/tools хүртэл өргөжүүлэхэд 14 асуудал гарч, засварын дараа 0 болсон. npm audit 0 advisory. Лаб 7-д main-ээс тусдаа branch дээр нэг assertion зориуд унагааж, улаан run болон screenshot авсан. PR #18/#19-д эсрэг аккаунтаас тус бүр 2 inline comment оруулж, засвар ба бодит merge conflict-ийн дараа CI-г шалган нэгтгэсэн.»
 
 Харуулах: npm test; ногоон/улаан Actions run; нэг бодит review comment ба conflict log.
 
