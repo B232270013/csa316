@@ -1,0 +1,17 @@
+
+> social-event@1.0.0 test
+> node --test
+
+✔ valid event (0.841064ms)
+✔ normalizes title and date (0.628149ms)
+✔ empty title (0.303749ms)
+✔ past date (0.158604ms)
+✔ mock repository (0.166777ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 76.179554

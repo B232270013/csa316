@@ -1,0 +1,39 @@
+
+> social-event@1.0.0 test
+> node --test
+
+✔ valid event (0.896692ms)
+✔ normalizes title and date (0.73467ms)
+✔ empty title (0.315673ms)
+✔ past date (0.174101ms)
+✔ mock repository (0.208452ms)
+✖ Lab 7: intentional CI failure demonstration (1.168018ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 5
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 86.558224
+
+✖ failing tests:
+
+test at test/intentional-ci-failure.test.js:5:1
+✖ Lab 7: intentional CI failure demonstration (1.168018ms)
+  AssertionError [ERR_ASSERTION]: Deliberate assertion failure for the Lab 7 red-run evidence
+
+  1 !== 2
+
+      at TestContext.<anonymous> (/home/runner/work/csa316/csa316/test/intentional-ci-failure.test.js:6:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 2,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

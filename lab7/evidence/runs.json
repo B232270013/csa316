@@ -1,0 +1,16 @@
+{
+  "success": {
+    "run_id": 47155864042,
+    "sha": "c7f8cba1f3652462b5c26e73bae352c2c5b6d20d",
+    "url": "https://github.com/B232270013/csa316/actions/runs/47155864042",
+    "conclusion": "success"
+  },
+  "intentional_failure": {
+    "run_id": 47155989397,
+    "sha": "1d943ccde978b6d70958d6583762abbc117ebd8f",
+    "branch": "lab7/intentional-failure",
+    "url": "https://github.com/B232270013/csa316/actions/runs/47155989397",
+    "conclusion": "failure",
+    "failed_step": "Unit tests"
+  }
+}
