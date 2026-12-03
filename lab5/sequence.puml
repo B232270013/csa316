@@ -1,13 +1,32 @@
 @startuml
-actor User
-participant Web
-participant API
-database PostgreSQL
-User -> Web: Create event
-Web -> API: POST /events
-API -> API: Validate
-API -> PostgreSQL: INSERT
-PostgreSQL --> API: event
-API --> Web: 201
-Web --> User: Event created
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 160
+skinparam backgroundColor white
+skinparam roundcorner 6
+actor "Хэрэглэгч" as User
+boundary "Web UI" as UI
+control "MembershipService" as Service
+database "PostgreSQL" as DB
+User -> UI: Бүлэгт нэгдэх
+UI -> Service: join(groupId, authenticatedUser)
+Service -> Service: Session, group status шалгах
+Service -> DB: BEGIN; group lock; membership/request шалгах
+alt Идэвхтэй гишүүн эсвэл pending хүсэлттэй
+ Service -> DB: ROLLBACK
+ Service --> UI: Давхардал; шинэ бичлэг үүсэхгүй
+else Нээлттэй бүлэг
+ Service -> DB: INSERT active membership (unique)
+ Service -> DB: COMMIT
+ Service --> UI: 201 active membership
+else Зөвшөөрөлтэй бүлэг
+ Service -> DB: INSERT pending join request (unique)
+ Service -> DB: COMMIT
+ Service --> UI: 202 pending request
+end
+UI --> User: Гишүүнчлэл/хүсэлтийн төлөв
+note over Service,DB
+Зэрэгцээ хүсэлтийг transaction ба uniqueness хамгаална.
+Нэвтрээгүй бол өгөгдөл өөрчлөхөөс өмнө 401.
+end note
 @enduml

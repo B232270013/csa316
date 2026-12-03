@@ -1,6 +1,32 @@
 @startuml
-[Web / Mobile browser] --> [Express API]
-[Express API] --> [Business logic]
-[Business logic] --> [Repository]
-[Repository] --> database PostgreSQL
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 160
+skinparam backgroundColor white
+skinparam roundcorner 6
+left to right direction
+node "Client" {
+ [Browser UI] as UI
+}
+node "Application — Express modular monolith" {
+ [Routes / Session / Validation] as API
+ [Group / Membership Service] as Groups
+ [Event / Registration Service] as Events
+ [Repository / Transactions] as Repo
+}
+database "PostgreSQL" as DB
+UI --> API : HTTPS JSON (deployment)
+API --> Groups
+API --> Events
+Groups --> Repo
+Events --> Repo
+Repo --> DB : parameterized SQL
+[Prometheus] --> API : GET /metrics
+[Grafana] --> [Prometheus]
+note bottom of API
+Нэг сервер: жижиг багт ажиллуулахад хялбар.
+Service давхаргад бизнесийн дүрэм ба эрх.
+Repository-д transaction, constraint, backup.
+UI нь өгөгдлийн сантай шууд холбогдохгүй.
+end note
 @enduml

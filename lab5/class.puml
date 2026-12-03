@@ -1,24 +1,70 @@
 @startuml
-class User { 
- id: UUID
- name: String
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 160
+skinparam backgroundColor white
+skinparam roundcorner 6
+hide empty members
+class User {
+ +id: UUID
+ +name: String
+ +email: String
+ -passwordHash: String
+ +updateProfile()
+}
+class Group {
+ +id: UUID
+ +name: String
+ +category: String
+ +admissionType: OPEN | APPROVAL
+ +status: ACTIVE | CANCELLED
+ +updateDetails()
+}
+class Membership {
+ +userId: UUID
+ +groupId: UUID
+ +role: MEMBER | ORGANIZER
+ +status: ACTIVE | LEFT
+ +leave()
+}
+class JoinRequest {
+ +id: UUID
+ +status: PENDING | APPROVED | REJECTED
+ +decide()
 }
 class Event {
- id: UUID
- title: String
- date: Date
- cancel()
+ +id: UUID
+ +title: String
+ +startsAt: DateTime
+ +capacity: Integer
+ +status: ACTIVE | CANCELLED
+ +updateDetails()
+ +cancel()
 }
-class Invitation {
- status: String
- respond()
+class Registration {
+ +userId: UUID
+ +eventId: UUID
+ +status: ACTIVE | CANCELLED
+ +withdraw()
 }
-class Comment {
- text: String
-}
-User "1" -- "*" Event : owns
-User "1" -- "*" Invitation
-Event "1" -- "*" Invitation
-Event "1" -- "*" Comment
-User "1" -- "*" Comment
+User "1" -- "0..*" Membership
+Group "1" -- "0..*" Membership
+User "1" -- "0..*" JoinRequest
+Group "1" -- "0..*" JoinRequest
+Group "1" -- "0..*" Event
+User "1" -- "0..*" Event : creates >
+User "1" -- "0..*" Registration
+Event "1" -- "0..*" Registration
+note bottom of Membership
+Нэг user/group-д нэг идэвхтэй гишүүнчлэл.
+Цорын ганц organizer эрхээ шилжүүлэхээс өмнө гарахгүй.
+end note
+note bottom of Registration
+Нэг user/event-д нэг идэвхтэй бүртгэл.
+Идэвхтэй бүртгэл <= capacity.
+end note
+note bottom of JoinRequest
+Нэг user/group-д нэг pending хүсэлт.
+Зөвшөөрөх ба membership үүсгэх нь нэг transaction.
+end note
 @enduml

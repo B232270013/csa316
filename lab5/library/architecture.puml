@@ -1,0 +1,28 @@
+@startuml
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 160
+skinparam backgroundColor white
+skinparam roundcorner 6
+left to right direction
+[Reader / Librarian browser] as UI
+package "Express server" {
+ [Routes / Auth / Validation] as API
+ [Catalog Service] as Catalog
+ [Reservation / Loan Service] as Circulation
+ [Repository / Transaction] as Repo
+}
+database "PostgreSQL" as DB
+UI --> API : HTTPS JSON
+API --> Catalog
+API --> Circulation
+Catalog --> Repo
+Circulation --> Repo
+Repo --> DB : SQL + constraints
+note bottom of Repo
+Layered modular monolith:
+Presentation → Business → Data.
+Нэг copy-ийн төлөв, reservation ба loan-ийг
+transaction-аар хамт өөрчилнө.
+end note
+@enduml

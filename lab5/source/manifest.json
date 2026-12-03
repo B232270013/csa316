@@ -1,0 +1,66 @@
+{
+  "usecase": {
+    "source": "word/media/image14.png",
+    "sha256": "233c01d789cd9b368f731a65e093478de44a30ed08f3c69f14c1f3ca1ebcdf04"
+  },
+  "class": {
+    "source": "word/media/image15.png",
+    "sha256": "757e52771b173c2bd985701db7578f3f0f60d510d47206b27827be92fdc2bb4a"
+  },
+  "er": {
+    "source": "word/media/image16.png",
+    "sha256": "5a9d1aaabfa654fea523e01629a27d059c01c74fac7641f27d9be3d2440e9123"
+  },
+  "sequence-join-group": {
+    "source": "word/media/image10.png",
+    "sha256": "c3f4d9079e62d2a3d42fd4290a66638fa339e374813c588c6728afda21fac798"
+  },
+  "sequence-leave-group": {
+    "source": "word/media/image6.png",
+    "sha256": "da09e071822c282e2b60793f9d243e346e0cb0c3edecfce76ee44a5d77811283"
+  },
+  "sequence-register-event": {
+    "source": "word/media/image7.png",
+    "sha256": "64d8353c5f90f709cd9e1899d5cbb062f018fe72237fa492a5bede50ecf0e2dd"
+  },
+  "sequence-leave-event": {
+    "source": "word/media/image8.png",
+    "sha256": "47c69757c9829a6c44d94bdfbf154947d75656451423574f5c7cc164442e8596"
+  },
+  "sequence-create-group": {
+    "source": "word/media/image4.png",
+    "sha256": "bda1e65a98c2cd7edc78bf888781afb65694e5bb9b206a2d56790ba5b6de6d7b"
+  },
+  "sequence-cancel-group": {
+    "source": "word/media/image5.png",
+    "sha256": "86b7b2d4b0082cf69f56739521057fd9cd6dbca1a48f89e19ec22c6b9a4e4a90"
+  },
+  "sequence-decide-request": {
+    "source": "word/media/image2.png",
+    "sha256": "10861d97efcaa00329943b5586a350b6ca7e55fc7e4067d4d9eeb2ee0c3b5ed6"
+  },
+  "sequence-create-event": {
+    "source": "word/media/image12.png",
+    "sha256": "06de9cb977ea7c5eb76cf9641d9081c902cd921aa26b1c525349df1e5ef9b082"
+  },
+  "sequence-cancel-event": {
+    "source": "word/media/image13.png",
+    "sha256": "e4f7cd2b9ecbda2e12f1c899d4a206d18097fda0060c67d8caf13439717a6743"
+  },
+  "activity-join-group": {
+    "source": "word/media/image11.png",
+    "sha256": "8712b393d45f8ad13514f65a06b2a5a45973991ddd49b859cfd7c904172a13b7"
+  },
+  "activity-manage-group": {
+    "source": "word/media/image17.png",
+    "sha256": "2101f3258769b2745d96a8477366c8f91a9d8e85742393cb4690996ee892afd5"
+  },
+  "activity-manage-event": {
+    "source": "word/media/image9.png",
+    "sha256": "7838a7b9f56c00976d090b991abbf38a66e434f0c6fb38abf50eb232d8563818"
+  },
+  "activity-register-event": {
+    "source": "word/media/image3.png",
+    "sha256": "115b2bc41cc96926af89bf4bf67993b381d5e03856a61a435fa268d1d790a392"
+  }
+}

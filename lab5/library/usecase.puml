@@ -1,0 +1,28 @@
+@startuml
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 160
+skinparam backgroundColor white
+skinparam roundcorner 6
+left to right direction
+actor "Уншигч" as Reader
+actor "Номын санч" as Librarian
+rectangle "Онлайн номын сан" {
+ usecase "Ном бүртгэх (LIB-01)" as AddBook
+ usecase "Бодит хувь бүртгэх (LIB-02)" as AddCopy
+ usecase "Ном хайх (LIB-03)" as Search
+ usecase "Номын мэдээлэл харах (LIB-04)" as Detail
+ usecase "Ном захиалах (LIB-05)" as Reserve
+ usecase "Олголт бүртгэх (LIB-06)" as Checkout
+ usecase "Буцаалт бүртгэх (LIB-07)" as Return
+ usecase "Өөрийн зээлэлт харах (LIB-08)" as Loans
+}
+Reader -- Search
+Reader -- Detail
+Reader -- Reserve
+Reader -- Loans
+Librarian -- AddBook
+Librarian -- AddCopy
+Librarian -- Checkout
+Librarian -- Return
+@enduml

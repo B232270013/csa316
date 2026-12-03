@@ -1,0 +1,50 @@
+@startuml
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 160
+skinparam backgroundColor white
+skinparam roundcorner 6
+class User {
+ +id: UUID
+ +name: String
+ +role: READER | LIBRARIAN
+ +viewLoans()
+}
+class Book {
+ +id: UUID
+ +isbn: String {unique}
+ +title: String
+ +author: String
+ +updateCatalog()
+}
+class Copy {
+ +id: UUID
+ +barcode: String {unique}
+ +status: AVAILABLE | RESERVED | LOANED
+ +reserve()
+ +checkIn()
+}
+class Reservation {
+ +id: UUID
+ +status: ACTIVE | FULFILLED | CANCELLED
+ +expiresAt: DateTime
+ +fulfil()
+ +cancel()
+}
+class Loan {
+ +id: UUID
+ +dueAt: DateTime
+ +returnedAt: DateTime [0..1]
+ +checkIn()
+}
+Book "1" -- "0..*" Copy
+User "1" -- "0..*" Reservation : reader >
+Copy "1" -- "0..*" Reservation
+User "1" -- "0..*" Loan : reader >
+Copy "1" -- "0..*" Loan
+Reservation "0..1" -- "0..1" Loan : fulfilled by >
+note bottom of Copy
+Нэг хувьд нэг идэвхтэй reservation эсвэл loan.
+Checkout/check-in нь нэг transaction-д өөрчлөгдөнө.
+end note
+@enduml

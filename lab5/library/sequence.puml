@@ -1,0 +1,25 @@
+@startuml
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 160
+skinparam backgroundColor white
+skinparam roundcorner 6
+actor "Уншигч" as Reader
+boundary "Web UI" as UI
+control "LibraryService" as Service
+database "PostgreSQL" as DB
+Reader -> UI: Ном захиалах (LIB-05)
+UI -> Service: reserve(bookId, authenticatedReader)
+Service -> Service: Нэвтрэлт/reader эрх шалгах
+Service -> DB: BEGIN; lock available copy
+Service -> DB: Ижил reader/book идэвхтэй захиалга шалгах
+alt Сул хувьгүй эсвэл давхар захиалгатай
+ Service -> DB: ROLLBACK
+ Service --> UI: 409, тайлбар
+else Сул хувьтай
+ Service -> DB: INSERT reservation; copy = RESERVED
+ Service -> DB: COMMIT
+ Service --> UI: 201 reservation
+end
+UI --> Reader: Захиалгын үр дүн
+@enduml

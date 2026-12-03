@@ -1,22 +1,46 @@
 @startuml
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 160
+skinparam backgroundColor white
+skinparam roundcorner 6
 left to right direction
-actor User
-actor Organizer
+actor "Зочин" as Guest
+actor "Хэрэглэгч" as User
+actor "Зохион байгуулагч" as Organizer
+User --|> Guest
 Organizer --|> User
-rectangle System {
-usecase Register
-usecase Search
-usecase RSVP
-usecase Comment
-usecase CreateEvent
-usecase Invite
-usecase Cancel
+rectangle "Social Event" {
+ usecase "Бүлэг хайх (FR-02)" as Search
+ usecase "Бүлгийн мэдээлэл харах (FR-03)" as GroupView
+ usecase "Профайл засах (FR-01)" as Profile
+ usecase "Бүлэг үүсгэх/засах (FR-04/05)" as GroupManage
+ usecase "Бүлэгт нэгдэх (FR-06)" as Join
+ usecase "Бүлгээс гарах (FR-07)" as Leave
+ usecase "Арга хэмжээ үүсгэх/засах (FR-08/12)" as EventManage
+ usecase "Арга хэмжээ харах (FR-09)" as EventView
+ usecase "Арга хэмжээнд бүртгүүлэх (FR-10)" as Register
+ usecase "Бүртгэл цуцлах (FR-11)" as Withdraw
+ usecase "Арга хэмжээ цуцлах (FR-13)" as Cancel
+ usecase "Элсэх хүсэлт шийдвэрлэх (FR-14)" as Decide
+ usecase "Гишүүд удирдах (FR-15)" as Members
 }
+Guest -- Search
+Guest -- GroupView
+Guest -- EventView
+User -- Profile
+User -- Join
+User -- Leave
 User -- Register
-User -- Search
-User -- RSVP
-User -- Comment
-Organizer -- CreateEvent
-Organizer -- Invite
+User -- Withdraw
+Organizer -- GroupManage
+Organizer -- EventManage
 Organizer -- Cancel
+Organizer -- Decide
+Organizer -- Members
+note bottom of Join
+Нээлттэй: шууд гишүүнчлэл
+Зөвшөөрөлтэй: pending хүсэлт
+Өөрчлөх үйлдэл бүр нэвтрэлт ба эрх шалгана.
+end note
 @enduml

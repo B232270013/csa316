@@ -1,0 +1,30 @@
+@startuml
+skinparam defaultFontName DejaVu Sans
+skinparam shadowing false
+skinparam dpi 160
+skinparam backgroundColor white
+skinparam roundcorner 6
+actor "Хэрэглэгч" as User
+boundary "Web UI" as UI
+control "RegistrationService" as Service
+database "PostgreSQL" as DB
+User -> UI: Арга хэмжээнд бүртгүүлэх
+UI -> Service: register(eventId, authenticatedUser)
+Service -> Service: Session шалгах
+Service -> DB: BEGIN; SELECT event FOR UPDATE
+DB --> Service: status, startsAt, capacity
+Service -> DB: Өөрийн идэвхтэй бүртгэл ба нийт active count
+alt Эхэлсэн / цуцлагдсан / дүүрсэн / давхардсан
+ Service -> DB: ROLLBACK
+ Service --> UI: 409 / тайлбар
+else Бүртгэх боломжтой
+ Service -> DB: INSERT active registration
+ Service -> DB: COMMIT
+ Service --> UI: 201; шинэ сул байр
+end
+UI --> User: Үр дүн
+note over Service,DB
+Нэг event-ийн бүх бүртгэл/цуцлалт/багтаамж өөрчлөлт
+ижил event lock-ийг ашиглаж capacity invariant хадгална.
+end note
+@enduml
