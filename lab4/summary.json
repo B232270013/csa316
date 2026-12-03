@@ -1,0 +1,16 @@
+{
+  "data_type": "simulation",
+  "cards": 8,
+  "average_cycle_days": 2.5,
+  "average_lead_days": 5.875,
+  "average_review_residence_days": 1.25,
+  "slowest_cycle_days": 3,
+  "slowest_cards": [
+    "US-04",
+    "US-05",
+    "US-08",
+    "US-09"
+  ],
+  "max_in_progress": 2,
+  "max_review": 2
+}

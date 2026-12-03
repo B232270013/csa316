@@ -1,0 +1,172 @@
+{
+  "project_url": "https://github.com/users/B232270013/projects/3",
+  "project_number": 3,
+  "project_id": "PVT_kwHOCNIYmc4Buc1-",
+  "milestone_url": "https://github.com/B232270013/csa316/milestone/1",
+  "legacy_project_url": "https://github.com/users/B232270013/projects/2",
+  "issues": [
+    {
+      "story_id": "FND-01",
+      "proposed_sp": 5,
+      "number": 1,
+      "url": "https://github.com/B232270013/csa316/issues/1",
+      "assignees": [
+        "B232270013"
+      ],
+      "milestone": 1,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-01",
+      "proposed_sp": 2,
+      "number": 2,
+      "url": "https://github.com/B232270013/csa316/issues/2",
+      "assignees": [
+        "Ushuu70074"
+      ],
+      "milestone": 1,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-02",
+      "proposed_sp": 2,
+      "number": 3,
+      "url": "https://github.com/B232270013/csa316/issues/3",
+      "assignees": [
+        "Ushuu70074"
+      ],
+      "milestone": 1,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-03",
+      "proposed_sp": 5,
+      "number": 4,
+      "url": "https://github.com/B232270013/csa316/issues/4",
+      "assignees": [
+        "B232270013"
+      ],
+      "milestone": 1,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-04",
+      "proposed_sp": 3,
+      "number": 5,
+      "url": "https://github.com/B232270013/csa316/issues/5",
+      "assignees": [
+        "Ushuu70074"
+      ],
+      "milestone": 1,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-05",
+      "proposed_sp": 3,
+      "number": 6,
+      "url": "https://github.com/B232270013/csa316/issues/6",
+      "assignees": [],
+      "milestone": null,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-06",
+      "proposed_sp": 5,
+      "number": 7,
+      "url": "https://github.com/B232270013/csa316/issues/7",
+      "assignees": [],
+      "milestone": null,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-07",
+      "proposed_sp": 5,
+      "number": 8,
+      "url": "https://github.com/B232270013/csa316/issues/8",
+      "assignees": [],
+      "milestone": null,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-08",
+      "proposed_sp": 2,
+      "number": 9,
+      "url": "https://github.com/B232270013/csa316/issues/9",
+      "assignees": [],
+      "milestone": null,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-09",
+      "proposed_sp": 8,
+      "number": 10,
+      "url": "https://github.com/B232270013/csa316/issues/10",
+      "assignees": [],
+      "milestone": null,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-10",
+      "proposed_sp": 3,
+      "number": 11,
+      "url": "https://github.com/B232270013/csa316/issues/11",
+      "assignees": [],
+      "milestone": null,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-11",
+      "proposed_sp": 5,
+      "number": 12,
+      "url": "https://github.com/B232270013/csa316/issues/12",
+      "assignees": [],
+      "milestone": null,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-12",
+      "proposed_sp": 5,
+      "number": 13,
+      "url": "https://github.com/B232270013/csa316/issues/13",
+      "assignees": [],
+      "milestone": null,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-13",
+      "proposed_sp": 3,
+      "number": 14,
+      "url": "https://github.com/B232270013/csa316/issues/14",
+      "assignees": [],
+      "milestone": null,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-14",
+      "proposed_sp": 3,
+      "number": 15,
+      "url": "https://github.com/B232270013/csa316/issues/15",
+      "assignees": [],
+      "milestone": null,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-15",
+      "proposed_sp": 3,
+      "number": 16,
+      "url": "https://github.com/B232270013/csa316/issues/16",
+      "assignees": [],
+      "milestone": null,
+      "status": "To Do"
+    },
+    {
+      "story_id": "SE-16",
+      "proposed_sp": 3,
+      "number": 17,
+      "url": "https://github.com/B232270013/csa316/issues/17",
+      "assignees": [],
+      "milestone": null,
+      "status": "To Do"
+    }
+  ]
+}
