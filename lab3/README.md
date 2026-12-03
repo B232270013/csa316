@@ -15,7 +15,7 @@ PO + Developer: Б.Мөнгөншагай (`B232270013`), SM + Developer: Б.Ө�
 
 ## Ажлын урсгал ба Done
 
-Story бүрд issue ба task checklist үүсгэж, Sprint milestone-д холбоно. Feature branch → commit → pull request → lint/test/CI → review → merge дарааллаар явна. Commit-ийн нэрийг хэрэглэгчээс авна. To Do → In Progress → Review → Done төлөв, In Progress/Review тус бүр 2 ажлын санал WIP хязгаартай.
+Story бүрд issue ба task checklist үүсгэж, Sprint milestone-д холбоно. Feature branch → commit → pull request → lint/test/CI → review → merge дарааллаар явна. Commit-ийг лабораторийн labN нэрээр автоматаар хийнэ. To Do → In Progress → Review → Done төлөв, In Progress/Review тус бүр 2 ажлын санал WIP хязгаартай.
 
 Done болохын тулд story-ийн acceptance criteria хангах, үндсэн/сөрөг тест ажиллах, эрх ба validation шалгах, lint/CI амжилттай болох, PR-ийн чухал асуудлыг шийдэх, тайлбар шинэчлэх шаардлагатай. AI тусламж, бодитоор ашигласан аккаунт, issue/PR/CI холбоосыг бүртгэнэ.
 
