@@ -1,0 +1,24 @@
+✔ normal: accepts a future event (1.464271ms)
+✔ normal: trims title and defaults optional description (0.617909ms)
+✔ normal: preserves description and normalizes an explicit timezone (0.914547ms)
+✔ edge: rejects a blank title (0.347048ms)
+✔ edge: rejects a past date (0.125714ms)
+✔ boundary: accepts exactly 120 title characters (0.091005ms)
+✔ boundary: rejects 121 title characters (0.111248ms)
+✔ edge: rejects missing input (0.115972ms)
+✔ edge: rejects non-string titles (0.151545ms)
+✔ edge: rejects an unparseable date (0.197559ms)
+✔ edge: rejects a non-string date (0.127343ms)
+✔ boundary: an event at the current instant is not future (0.090022ms)
+✔ mock: writes exactly one normalized event to the repository (0.158626ms)
+✔ mock: invalid input never reaches the repository (0.159614ms)
+✔ mock: repository failure propagates to the caller (0.112393ms)
+✔ normalization does not mutate the submitted object (0.105681ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16.384756

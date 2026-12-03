@@ -1,0 +1,323 @@
+[
+  {
+    "filePath": "/home/sha/Documents/F.CSA316/lab/csa316/public/app.js",
+    "messages": [
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'if' condition.",
+        "line": 1,
+        "column": 195,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfterCondition",
+        "endLine": 1,
+        "endColumn": 222,
+        "fix": {
+          "range": [
+            194,
+            221
+          ],
+          "text": "{throw Error('Load failed');}"
+        }
+      },
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'if' condition.",
+        "line": 1,
+        "column": 728,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfterCondition",
+        "endLine": 1,
+        "endColumn": 752,
+        "fix": {
+          "range": [
+            727,
+            751
+          ],
+          "text": "{throw Error(body.error);}"
+        }
+      }
+    ],
+    "suppressedMessages": [],
+    "errorCount": 2,
+    "fatalErrorCount": 0,
+    "warningCount": 0,
+    "fixableErrorCount": 2,
+    "fixableWarningCount": 0,
+    "source": "const form=document.querySelector('#event');const list=document.querySelector('#list');const msg=document.querySelector('#message');async function load(){const r=await fetch('/events');if(!r.ok)throw Error('Load failed');list.replaceChildren();for(const e of await r.json()){const a=document.createElement('article');a.textContent=e.title+' — '+new Date(e.date).toLocaleString()+' — '+e.description;list.append(a);}}form.addEventListener('submit',async(e)=>{e.preventDefault();try{const data=Object.fromEntries(new FormData(form));data.date=new Date(data.date).toISOString();const r=await fetch('/events',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const body=await r.json();if(!r.ok)throw Error(body.error);form.reset();msg.textContent='Амжилттай';await load();}catch(err){msg.textContent=err.message;}});load().catch(e=>{msg.textContent=e.message;});\n",
+    "usedDeprecatedRules": []
+  },
+  {
+    "filePath": "/home/sha/Documents/F.CSA316/lab/csa316/src/server.js",
+    "messages": [
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'else'.",
+        "line": 9,
+        "column": 217,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfter",
+        "endLine": 9,
+        "endColumn": 235,
+        "fix": {
+          "range": [
+            555,
+            573
+          ],
+          "text": "{events.push(item);}"
+        }
+      },
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'if' condition.",
+        "line": 13,
+        "column": 51,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfterCondition",
+        "endLine": 13,
+        "endColumn": 65,
+        "fix": {
+          "range": [
+            964,
+            978
+          ],
+          "text": "{return next();}"
+        }
+      },
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'if' condition.",
+        "line": 18,
+        "column": 170,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfterCondition",
+        "endLine": 18,
+        "endColumn": 217,
+        "fix": {
+          "range": [
+            1552,
+            1599
+          ],
+          "text": "{return res.status(400).json({error:e.message});}"
+        }
+      },
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'if' condition.",
+        "line": 19,
+        "column": 49,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfterCondition",
+        "endLine": 19,
+        "endColumn": 66,
+        "fix": {
+          "range": [
+            1660,
+            1677
+          ],
+          "text": "{return next(err);}"
+        }
+      },
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'if' condition.",
+        "line": 20,
+        "column": 32,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfterCondition",
+        "endLine": 20,
+        "endColumn": 178,
+        "fix": {
+          "range": [
+            1780,
+            1926
+          ],
+          "text": "{await pool.query('CREATE TABLE IF NOT EXISTS events(id uuid PRIMARY KEY,title varchar(120) NOT NULL,description text,date timestamptz NOT NULL)');}"
+        }
+      }
+    ],
+    "suppressedMessages": [],
+    "errorCount": 5,
+    "fatalErrorCount": 0,
+    "warningCount": 0,
+    "fixableErrorCount": 5,
+    "fixableWarningCount": 0,
+    "source": "const express = require('express');\nconst {Pool} = require('pg');\nconst {randomUUID} = require('node:crypto');\nconst prom = require('prom-client');\nconst {createEvent} = require('./validation');\nconst app = express();\nconst pool = process.env.DATABASE_URL ? new Pool({connectionString:process.env.DATABASE_URL}) : null;\nconst events = [];\nconst repo = {async create(e) {const item={id:randomUUID(),...e}; if(pool){await pool.query('INSERT INTO events(id,title,description,date) VALUES($1,$2,$3,$4)',[item.id,item.title,item.description,item.date]);} else events.push(item); return item;}, async list(){return pool ? (await pool.query('SELECT * FROM events ORDER BY date')).rows : events;}};\nconst requests = new prom.Counter({name:'http_requests_total',help:'HTTP requests'});\nconst duration = new prom.Histogram({name:'http_request_duration_seconds',help:'HTTP duration'});\napp.use(express.json({limit:'16kb'}));\napp.use((req,res,next)=>{if(req.path==='/metrics')return next(); const end=duration.startTimer();res.on('finish',()=>{requests.inc();end();});next();});\napp.use(express.static('public'));\napp.get('/health', (req,res)=>res.json({status:'ok'}));\napp.get('/metrics',async(req,res)=>{res.set('Content-Type',prom.register.contentType);res.send(await prom.register.metrics());});\napp.get('/events',async(req,res,next)=>{try{res.json(await repo.list());}catch(e){next(e);}});\napp.post('/events',async(req,res,next)=>{try{res.status(201).json(await createEvent(repo,req.body));}catch(e){if(e.message==='Invalid title'||e.message==='Invalid date')return res.status(400).json({error:e.message});next(e);}});\napp.use((err,req,res,next)=>{if(res.headersSent)return next(err);res.status(err.status===400?400:500).json({error:'Request failed'});});\nasync function start(){if(pool)await pool.query('CREATE TABLE IF NOT EXISTS events(id uuid PRIMARY KEY,title varchar(120) NOT NULL,description text,date timestamptz NOT NULL)');app.listen(3000,'0.0.0.0');}\nstart().catch(e=>{console.error(e);process.exit(1);});\n",
+    "usedDeprecatedRules": []
+  },
+  {
+    "filePath": "/home/sha/Documents/F.CSA316/lab/csa316/src/validation.js",
+    "messages": [
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'if' condition.",
+        "line": 2,
+        "column": 100,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfterCondition",
+        "endLine": 2,
+        "endColumn": 133,
+        "fix": {
+          "range": [
+            149,
+            182
+          ],
+          "text": "{throw new Error('Invalid title');}"
+        }
+      },
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'if' condition.",
+        "line": 3,
+        "column": 115,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfterCondition",
+        "endLine": 3,
+        "endColumn": 147,
+        "fix": {
+          "range": [
+            297,
+            329
+          ],
+          "text": "{throw new Error('Invalid date');}"
+        }
+      }
+    ],
+    "suppressedMessages": [],
+    "errorCount": 2,
+    "fatalErrorCount": 0,
+    "warningCount": 0,
+    "fixableErrorCount": 2,
+    "fixableWarningCount": 0,
+    "source": "function validateEvent(input, now = Date.now()) {\n if (!input || typeof input.title !== 'string' || !input.title.trim() || input.title.length > 120) throw new Error('Invalid title');\n if (typeof input.date !== 'string' || !Number.isFinite(Date.parse(input.date)) || Date.parse(input.date) <= now) throw new Error('Invalid date');\n return {title: input.title.trim(), description: typeof input.description === 'string' ? input.description.slice(0, 1000) : '', date: new Date(input.date).toISOString()};\n}\nasync function createEvent(repo, input, now) { return repo.create(validateEvent(input, now)); }\nmodule.exports = {validateEvent, createEvent};\n",
+    "usedDeprecatedRules": []
+  },
+  {
+    "filePath": "/home/sha/Documents/F.CSA316/lab/csa316/test/event.test.js",
+    "messages": [],
+    "suppressedMessages": [],
+    "errorCount": 0,
+    "fatalErrorCount": 0,
+    "warningCount": 0,
+    "fixableErrorCount": 0,
+    "fixableWarningCount": 0,
+    "usedDeprecatedRules": []
+  },
+  {
+    "filePath": "/home/sha/Documents/F.CSA316/lab/csa316/tools/capture.cjs",
+    "messages": [
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'if' condition.",
+        "line": 11,
+        "column": 64,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfterCondition",
+        "endLine": 11,
+        "endColumn": 114,
+        "fix": {
+          "range": [
+            454,
+            504
+          ],
+          "text": "{throw new Error('File must be in this workspace');}"
+        }
+      },
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'if' condition.",
+        "line": 16,
+        "column": 38,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfterCondition",
+        "endLine": 16,
+        "endColumn": 90,
+        "fix": {
+          "range": [
+            725,
+            777
+          ],
+          "text": "{throw new Error('Output must be in this workspace');}"
+        }
+      },
+      {
+        "ruleId": "no-undef",
+        "severity": 2,
+        "message": "'document' is not defined.",
+        "line": 26,
+        "column": 31,
+        "nodeType": "Identifier",
+        "messageId": "undef",
+        "endLine": 26,
+        "endColumn": 39
+      }
+    ],
+    "suppressedMessages": [],
+    "errorCount": 3,
+    "fatalErrorCount": 0,
+    "warningCount": 0,
+    "fixableErrorCount": 2,
+    "fixableWarningCount": 0,
+    "source": "// Capture real browser pages; keep the source URL and timestamp beside the PNG.\nconst {chromium} = require('playwright');\nconst fs = require('node:fs/promises');\nconst path = require('node:path');\nconst {fileURLToPath} = require('node:url');\n\nasync function capture(url, output) {\n  const parsed = new URL(url);\n  const root = process.cwd() + path.sep;\n  if (parsed.protocol === 'file:') {\n    if (!path.resolve(fileURLToPath(parsed)).startsWith(root)) throw new Error('File must be in this workspace');\n  } else if (!['github.com', 'localhost', '127.0.0.1'].includes(parsed.hostname)) {\n    throw new Error('Unexpected screenshot host');\n  }\n  const destination = path.resolve(output);\n  if (!destination.startsWith(root)) throw new Error('Output must be in this workspace');\n  await fs.mkdir(path.dirname(destination), {recursive:true});\n  const browser = await chromium.launch({headless:true,\n    ...(process.env.SCREENSHOT_BROWSER ? {executablePath:process.env.SCREENSHOT_BROWSER} : {})});\n  try {\n    const page = await browser.newPage({viewport:{width:1440,height:1000},deviceScaleFactor:1});\n    const response = await page.goto(url, {waitUntil:'domcontentloaded',timeout:60000});\n    if (parsed.protocol !== 'file:' && (!response || response.status() >= 400)) {\n      throw new Error('HTTP '+response?.status());\n    }\n    await page.evaluate(() => document.fonts.ready);\n    await page.waitForTimeout(2000);\n    await page.screenshot({path:destination,fullPage:true});\n    const metadata = {url:page.url(),title:await page.title(),captured_at:new Date().toISOString(),\n      browser:browser.version(),http_status:response?.status() ?? null};\n    await fs.writeFile(destination+'.json', JSON.stringify(metadata,null,2)+'\\n');\n    console.log(JSON.stringify(metadata));\n  } finally {\n    await browser.close();\n  }\n}\n\nif (require.main === module) {\n  capture(...process.argv.slice(2)).catch(error => {console.error(error);process.exitCode=1;});\n}\nmodule.exports = {capture};\n",
+    "usedDeprecatedRules": []
+  },
+  {
+    "filePath": "/home/sha/Documents/F.CSA316/lab/csa316/tools/evidence-html.cjs",
+    "messages": [
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'if' condition.",
+        "line": 10,
+        "column": 47,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfterCondition",
+        "endLine": 10,
+        "endColumn": 106,
+        "fix": {
+          "range": [
+            569,
+            628
+          ],
+          "text": "{throw new Error('Evidence files must be in the workspace');}"
+        }
+      },
+      {
+        "ruleId": "curly",
+        "severity": 2,
+        "message": "Expected { after 'if' condition.",
+        "line": 13,
+        "column": 22,
+        "nodeType": "IfStatement",
+        "messageId": "missingCurlyAfterCondition",
+        "endLine": 13,
+        "endColumn": 66,
+        "fix": {
+          "range": [
+            697,
+            741
+          ],
+          "text": "{throw new Error('Captured output is empty');}"
+        }
+      }
+    ],
+    "suppressedMessages": [],
+    "errorCount": 2,
+    "fatalErrorCount": 0,
+    "warningCount": 0,
+    "fixableErrorCount": 2,
+    "fixableWarningCount": 0,
+    "source": "// Render captured command output as a labelled report, without inventing UI evidence.\nconst fs = require('node:fs/promises');\nconst path = require('node:path');\nconst {createHash} = require('node:crypto');\nconst escape = value => value.replace(/[&<>\"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[char]));\n(async () => {\n  const [source, destination, title='Captured command output'] = process.argv.slice(2);\n  const root = process.cwd()+path.sep;\n  for (const file of [source,destination]) {\n    if (!path.resolve(file).startsWith(root)) throw new Error('Evidence files must be in the workspace');\n  }\n  const bytes = await fs.readFile(source);\n  if (!bytes.length) throw new Error('Captured output is empty');\n  const digest = createHash('sha256').update(bytes).digest('hex');\n  const content = `<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><title>${escape(title)}</title>\n  <style>body{margin:36px;background:#f5f7fb;color:#183153;font:16px system-ui}h1{font-size:28px}p{line-height:1.6}pre{padding:24px;background:#102136;color:#e5edf5;font:14px/1.5 monospace;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:12px}footer{font:12px monospace;overflow-wrap:anywhere}</style>\n  <h1>${escape(title)}</h1><p>Source: ${escape(source)}. Rendered from actual captured output; this is a report view.</p>\n  <pre>${escape(bytes.toString('utf8'))}</pre><footer>SHA256 ${digest}</footer></html>`;\n  await fs.mkdir(path.dirname(destination),{recursive:true});\n  await fs.writeFile(destination,content);\n})().catch(error => {console.error(error);process.exitCode=1;});\n",
+    "usedDeprecatedRules": []
+  }
+]

@@ -1,1 +1,24 @@
-export default [{files:['src/**/*.js','test/**/*.js'],languageOptions:{ecmaVersion:2022,sourceType:'commonjs',globals:{require:'readonly',module:'readonly',process:'readonly',console:'readonly'}},rules:{'no-unused-vars':['error',{args:'none'}],'no-undef':'error','eqeqeq':'error','no-var':'error'}}];
+const rules = {
+  'no-unused-vars': ['error', {args:'none'}],
+  'no-undef': 'error',
+  eqeqeq: 'error',
+  'no-var': 'error',
+  curly: ['error', 'all'],
+};
+
+export default [
+  {
+    files: ['src/**/*.js', 'test/**/*.js', 'tools/**/*.cjs'],
+    languageOptions: {ecmaVersion:2024, sourceType:'commonjs', globals:{
+      require:'readonly', module:'readonly', process:'readonly', console:'readonly', URL:'readonly',
+    }},
+    rules,
+  },
+  {
+    files: ['public/**/*.js'],
+    languageOptions: {ecmaVersion:2024, sourceType:'script', globals:{
+      document:'readonly', fetch:'readonly', FormData:'readonly',
+    }},
+    rules,
+  },
+];

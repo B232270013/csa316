@@ -7,10 +7,10 @@ const escape = value => value.replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt
   const [source, destination, title='Captured command output'] = process.argv.slice(2);
   const root = process.cwd()+path.sep;
   for (const file of [source,destination]) {
-    if (!path.resolve(file).startsWith(root)) throw new Error('Evidence files must be in the workspace');
+    if (!path.resolve(file).startsWith(root)) {throw new Error('Evidence files must be in the workspace');}
   }
   const bytes = await fs.readFile(source);
-  if (!bytes.length) throw new Error('Captured output is empty');
+  if (!bytes.length) {throw new Error('Captured output is empty');}
   const digest = createHash('sha256').update(bytes).digest('hex');
   const content = `<!doctype html><html lang="en"><meta charset="utf-8"><title>${escape(title)}</title>
   <style>body{margin:36px;background:#f5f7fb;color:#183153;font:16px system-ui}h1{font-size:28px}p{line-height:1.6}pre{padding:24px;background:#102136;color:#e5edf5;font:14px/1.5 monospace;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:12px}footer{font:12px monospace;overflow-wrap:anywhere}</style>

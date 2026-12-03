@@ -8,12 +8,12 @@ async function capture(url, output) {
   const parsed = new URL(url);
   const root = process.cwd() + path.sep;
   if (parsed.protocol === 'file:') {
-    if (!path.resolve(fileURLToPath(parsed)).startsWith(root)) throw new Error('File must be in this workspace');
+    if (!path.resolve(fileURLToPath(parsed)).startsWith(root)) {throw new Error('File must be in this workspace');}
   } else if (!['github.com', 'localhost', '127.0.0.1'].includes(parsed.hostname)) {
     throw new Error('Unexpected screenshot host');
   }
   const destination = path.resolve(output);
-  if (!destination.startsWith(root)) throw new Error('Output must be in this workspace');
+  if (!destination.startsWith(root)) {throw new Error('Output must be in this workspace');}
   await fs.mkdir(path.dirname(destination), {recursive:true});
   const browser = await chromium.launch({headless:true,
     ...(process.env.SCREENSHOT_BROWSER ? {executablePath:process.env.SCREENSHOT_BROWSER} : {})});
@@ -23,7 +23,7 @@ async function capture(url, output) {
     if (parsed.protocol !== 'file:' && (!response || response.status() >= 400)) {
       throw new Error('HTTP '+response?.status());
     }
-    await page.evaluate(() => document.fonts.ready);
+    await page.evaluate(() => globalThis.document.fonts.ready);
     await page.waitForTimeout(2000);
     await page.screenshot({path:destination,fullPage:true});
     const metadata = {url:page.url(),title:await page.title(),captured_at:new Date().toISOString(),
