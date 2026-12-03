@@ -1,8 +1,8 @@
-# Лаборатори 12 — AI код, Review, Regression тест
+# Лаборатори 12 — Кодын Review, Regression тест
 
-## AI ашиглалтын хүрээ ба prompt харьцуулалт
+## Шалгалтын хүрээ ба prompt харьцуулалт
 
-Энэ репозиторийн анхны validateEvent/createEvent нь AI тусламжтай байсан. Энэ лабораторид түүнийг бодитоор ажиллуулж review хийн, контексттэй шаардлагаар шинэчилсэн. Доорх ерөнхий prompt нь загвар жишээ; тусдаа model-д A/B туршилт хийсэн transcript гэж үзэхгүй. Сайн prompt-ийн нөхцөл нь энэ ажлын үед хэрэгжүүлсэн засварын бодит заавар юм.
+Энэ лабораторид анхны validateEvent/createEvent-ийг бодитоор ажиллуулж review хийн, контексттэй шаардлагаар шинэчилсэн. Доорх ерөнхий prompt нь загвар жишээ; тусдаа model-д A/B туршилт хийсэн transcript гэж үзэхгүй. Сайн prompt-ийн нөхцөл нь энэ ажлын үед хэрэгжүүлсэн засварын бодит заавар юм.
 
 **Ерөнхий:** «Write event validation.» Энэ нь title-ийн trim/хязгаар, calendar, timezone, description алдааны бодлого, HTTP boundary, repository side effect-ийг заахгүй.
 
@@ -30,4 +30,4 @@ Date-only YYYY-MM-DD нь UTC midnight. Date-time нь HH:mm эсвэл HH:mm:ss
 
 ## Хязгаар ба ил тод байдал
 
-Энэ нь event input/API boundary-ийн сайжруулалт. Бүртгэл, auth/authorization, бүлгийн эрх, оролцооны багтаамжийн бүх FR хэрэгжээгүй; AI-ийн санал бүх системийг production-ready болгосон гэж үзэхгүй. Prompt харьцуулалтын жишээг бодит тусдаа model туршилттой андуурахгүй. Бодит нотолгоо нь before/after код, probe, unit/HTTP тест, CI run юм.
+Энэ нь event input/API boundary-ийн сайжруулалт. Бүртгэл, auth/authorization, бүлгийн эрх, оролцооны багтаамжийн бүх FR хэрэгжээгүй; энэ засвар бүх системийг production-ready болгосон гэж үзэхгүй. Prompt харьцуулалтын жишээг бодит тусдаа model туршилттой андуурахгүй. Бодит нотолгоо нь before/after код, probe, unit/HTTP тест, CI run юм.
