@@ -1,6 +1,9 @@
-# 5–7 минутын хамгаалалтын script
-0:00–1:00 асуудал/шийдэл; 1:00–2:00 UML ба layered client-server; 2:00–3:00 event create/list demo; 3:00–4:30 CI, Docker, 3 replica self-healing; 4:30–5:30 AI review, тест; 5:30–6:30 monitoring, DORA жишиг ба дүгнэлт.
-## Демо
-npm test → docker compose up → event үүсгэх → Actions run → minikube pods → Grafana dashboard. Бодит ажиллуулах, амжилтыг баталгаажуулах шаардлагатай.
-## Асуулт
-Яагаад layered? Жижиг багт тусгаарласан логик. AI? Validation ба кодын ноорог, review ба тестээр баталгаажуулна. Kubernetes? Replica/self-healing демо, shared DB шаардлагатай.
+# Лаборатори 16 — Хамгаалалт, demo бэлтгэл
+
+[6 минут 45 секундийн ярих script](presentation.md), [амьд demo-ийн дараалал](demo-plan.md), [бэлэн 4 асуулт/хариулт](questions.md), [peer evaluation ба feedback маягт](peer-evaluation.md).
+
+Бэлтгэлийг Ushuu70074-ийн process/lab-evidence branch дээр тусдаа lab16 commit болгон хийсэн. B232270013-ийн техникийн хэрэгжүүлэлт, CI/container нотолгоог process талаас нэгтгэв. Хоёр аккаунтын үйлдлүүд AI-assisted бөгөөд бие даасан хүний review/танилцуулга болсон гэж тайлагнахгүй.
+
+Demo-ийн бэлэн нотолгоо: 29 unit/HTTP тест, 0 audit advisory, бодит PR #18/#19 ба conflict, Docker cache/persistence, 3 Ready Pod ба шинэ UID, Grafana 3 panel ба AppDown firing/recovery. Нийт 16 лабораторийн тайлан, код, PDF, Excel, JSON/log/screenshot-ийг root README/EVIDENCE-ээр чиглүүлнэ.
+
+Ангид 5–7 минут танилцуулах, багш/ангийнхны асуулт, peer evaluation, бодит feedback авах нь хүний оролцоотой үлдсэн алхмууд. Функцийн scope нь event create/list MVP; бүх auth/group/registration FR хэрэгжсэн гэж demo хийхгүй. Багшийн rubric нь заавал Trello/draw.io эсвэл 3–4 гишүүн шаардвал ашигласан GitHub Projects/PlantUML болон 2 хүний хувилбарыг тайлбарлан баталгаажуулна.
