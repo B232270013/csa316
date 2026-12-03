@@ -1,0 +1,99 @@
+<!doctype html><html lang="mn"><meta charset="utf-8"><title>Онлайн номын сан — 8 User Story</title>
+    <style>body{margin:32px;background:#f5f7fb;color:#183153;font:15px/1.5 system-ui}header{margin-bottom:24px}h1{font-size:28px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}article{background:white;padding:22px;border:1px solid #d6e1ec;border-radius:12px}h2{font-size:19px;margin:0 0 12px}span{background:#e5edf5;padding:5px 10px;border-radius:6px}pre{font:14px/1.6 system-ui;white-space:pre-wrap;overflow-wrap:anywhere}small{color:#52657b}</style>
+    <header><h1>Онлайн номын сан — 8 User Story</h1><p>GitHub Projects API export — actual planning cards, not implemented features.</p><p>Source: <a href="https://github.com/users/B232270013/projects/4">https://github.com/users/B232270013/projects/4</a></p><small>Export generated UTC: 2026-12-03T17:57:11.051950+00:00. This is a report view, not a native GitHub/Trello UI screenshot.</small></header><main class="cards"><article><h2>LIB-01: Ном бүртгэх</h2><span>Product Backlog</span><pre>Persona: Номын санч
+
+Би номын нэр, зохиогч, ISBN-ийг бүртгэхийг хүснэ, учир нь уншигчид каталогоос номоо олох хэрэгтэй.
+
+Priority: Must
+
+Given: Номын санч нэвтэрсэн, ISBN давхцаагүй
+When: Зөв мэдээллээр ном нэмэхэд
+Then: Каталогт нэг ном нэмэгдэнэ; давхардсан ISBN-тай бол нэмэхгүй
+
+INVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md
+
+Planning backlog; implementation not complete.</pre></article><article><h2>LIB-02: Бодит хувь бүртгэх</h2><span>Product Backlog</span><pre>Persona: Номын санч
+
+Би номын бодит хувийг бүртгэхийг хүснэ, учир нь зээлэх боломжтой тоог зөв мэдэх хэрэгтэй.
+
+Priority: Must
+
+Given: Каталогт ном байгаа
+When: Давхцаагүй barcode-тай хувь нэмэхэд
+Then: Тухайн номд available төлөвтэй нэг хувь нэмэгдэнэ
+
+INVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md
+
+Planning backlog; implementation not complete.</pre></article><article><h2>LIB-03: Ном хайх</h2><span>Product Backlog</span><pre>Persona: Уншигч
+
+Би нэр, зохиогчоор ном хайхыг хүснэ, учир нь хэрэгтэй номоо хурдан олох хэрэгтэй.
+
+Priority: Must
+
+Given: Каталогт номууд байгаа
+When: Түлхүүр үгээр хайхад
+Then: Тохирох номууд харагдана; олдохгүй бол хоосон үр дүнг тайлбарлана
+
+INVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md
+
+Planning backlog; implementation not complete.</pre></article><article><h2>LIB-04: Номын дэлгэрэнгүй харах</h2><span>Product Backlog</span><pre>Persona: Уншигч
+
+Би номын дэлгэрэнгүй, сул хувийн тоог харахыг хүснэ, учир нь авах боломжоо мэдэх хэрэгтэй.
+
+Priority: Must
+
+Given: Номын 3 хувийн 1 нь зээлэгдсэн
+When: Дэлгэрэнгүйг нээхэд
+Then: Нэр, зохиогч, ISBN, сул хувийн тоо 2 гэж харагдана
+
+INVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md
+
+Planning backlog; implementation not complete.</pre></article><article><h2>LIB-05: Ном захиалах</h2><span>Product Backlog</span><pre>Persona: Уншигч
+
+Би боломжтой номыг захиалахыг хүснэ, учир нь авах хүртлээ нэг хувийг хадгалуулах хэрэгтэй.
+
+Priority: Must
+
+Given: Нэвтэрсэн, сул хувьтай, давхар идэвхтэй захиалгагүй
+When: Захиалах үед
+Then: Нэг хувь reserved болж сул тоо буурна; ижил хүсэлт давтагдвал нэмэлт захиалга үүсэхгүй
+
+INVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md
+
+Planning backlog; implementation not complete.</pre></article><article><h2>LIB-06: Олголт бүртгэх</h2><span>Product Backlog</span><pre>Persona: Номын санч
+
+Би уншигчид ном олгосныг бүртгэхийг хүснэ, учир нь хэнд ямар хувь байгааг хянах хэрэгтэй.
+
+Priority: Must
+
+Given: Уншигчийн захиалсан хувь reserved төлөвтэй
+When: Ном олгохыг батлахад
+Then: Нэг loan үүсэж буцаах хугацаа хадгалагдан, хувь loaned болно
+
+INVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md
+
+Planning backlog; implementation not complete.</pre></article><article><h2>LIB-07: Буцаалт бүртгэх</h2><span>Product Backlog</span><pre>Persona: Номын санч
+
+Би ном буцаалтыг бүртгэхийг хүснэ, учир нь дараагийн уншигчид номыг олгох хэрэгтэй.
+
+Priority: Must
+
+Given: Тухайн хувьд идэвхтэй loan байгаа
+When: Буцаалтыг батлахад
+Then: Loan хаагдаж хувь available болно; дахин батлахад сул тоо давхар нэмэгдэхгүй
+
+INVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md
+
+Planning backlog; implementation not complete.</pre></article><article><h2>LIB-08: Өөрийн зээлэлт харах</h2><span>Product Backlog</span><pre>Persona: Уншигч
+
+Би өөрийн зээлсэн ном, буцаах хугацааг харахыг хүснэ, учир нь хугацаандаа буцаах хэрэгтэй.
+
+Priority: Should
+
+Given: Нэвтэрсэн уншигчид идэвхтэй loan байгаа
+When: Миний зээлэлт хэсгийг нээхэд
+Then: Зөвхөн өөрийн ном, буцаах хугацаа, хугацаа хэтэрсэн эсэх харагдана
+
+INVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md
+
+Planning backlog; implementation not complete.</pre></article></main></html>

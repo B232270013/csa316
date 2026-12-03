@@ -1,0 +1,95 @@
+{
+  "source_url": "https://github.com/users/B232270013/projects/4",
+  "snapshot_kind": "GitHub Projects API export",
+  "items": [
+    {
+      "content": {
+        "body": "Persona: Номын санч\n\nБи номын нэр, зохиогч, ISBN-ийг бүртгэхийг хүснэ, учир нь уншигчид каталогоос номоо олох хэрэгтэй.\n\nPriority: Must\n\nGiven: Номын санч нэвтэрсэн, ISBN давхцаагүй\nWhen: Зөв мэдээллээр ном нэмэхэд\nThen: Каталогт нэг ном нэмэгдэнэ; давхардсан ISBN-тай бол нэмэхгүй\n\nINVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md\n\nPlanning backlog; implementation not complete.",
+        "id": "DI_lAHOCNIYmc4BudoMzgL-Y4s",
+        "title": "LIB-01: Ном бүртгэх",
+        "type": "DraftIssue"
+      },
+      "id": "PVTI_lAHOCNIYmc4BudoMzhOMbAg",
+      "status": "Product Backlog",
+      "title": "LIB-01: Ном бүртгэх"
+    },
+    {
+      "content": {
+        "body": "Persona: Номын санч\n\nБи номын бодит хувийг бүртгэхийг хүснэ, учир нь зээлэх боломжтой тоог зөв мэдэх хэрэгтэй.\n\nPriority: Must\n\nGiven: Каталогт ном байгаа\nWhen: Давхцаагүй barcode-тай хувь нэмэхэд\nThen: Тухайн номд available төлөвтэй нэг хувь нэмэгдэнэ\n\nINVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md\n\nPlanning backlog; implementation not complete.",
+        "id": "DI_lAHOCNIYmc4BudoMzgL-Y5c",
+        "title": "LIB-02: Бодит хувь бүртгэх",
+        "type": "DraftIssue"
+      },
+      "id": "PVTI_lAHOCNIYmc4BudoMzhOMbY0",
+      "status": "Product Backlog",
+      "title": "LIB-02: Бодит хувь бүртгэх"
+    },
+    {
+      "content": {
+        "body": "Persona: Уншигч\n\nБи нэр, зохиогчоор ном хайхыг хүснэ, учир нь хэрэгтэй номоо хурдан олох хэрэгтэй.\n\nPriority: Must\n\nGiven: Каталогт номууд байгаа\nWhen: Түлхүүр үгээр хайхад\nThen: Тохирох номууд харагдана; олдохгүй бол хоосон үр дүнг тайлбарлана\n\nINVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md\n\nPlanning backlog; implementation not complete.",
+        "id": "DI_lAHOCNIYmc4BudoMzgL-Y6w",
+        "title": "LIB-03: Ном хайх",
+        "type": "DraftIssue"
+      },
+      "id": "PVTI_lAHOCNIYmc4BudoMzhOMb1s",
+      "status": "Product Backlog",
+      "title": "LIB-03: Ном хайх"
+    },
+    {
+      "content": {
+        "body": "Persona: Уншигч\n\nБи номын дэлгэрэнгүй, сул хувийн тоог харахыг хүснэ, учир нь авах боломжоо мэдэх хэрэгтэй.\n\nPriority: Must\n\nGiven: Номын 3 хувийн 1 нь зээлэгдсэн\nWhen: Дэлгэрэнгүйг нээхэд\nThen: Нэр, зохиогч, ISBN, сул хувийн тоо 2 гэж харагдана\n\nINVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md\n\nPlanning backlog; implementation not complete.",
+        "id": "DI_lAHOCNIYmc4BudoMzgL-Y7E",
+        "title": "LIB-04: Номын дэлгэрэнгүй харах",
+        "type": "DraftIssue"
+      },
+      "id": "PVTI_lAHOCNIYmc4BudoMzhOMb7w",
+      "status": "Product Backlog",
+      "title": "LIB-04: Номын дэлгэрэнгүй харах"
+    },
+    {
+      "content": {
+        "body": "Persona: Уншигч\n\nБи боломжтой номыг захиалахыг хүснэ, учир нь авах хүртлээ нэг хувийг хадгалуулах хэрэгтэй.\n\nPriority: Must\n\nGiven: Нэвтэрсэн, сул хувьтай, давхар идэвхтэй захиалгагүй\nWhen: Захиалах үед\nThen: Нэг хувь reserved болж сул тоо буурна; ижил хүсэлт давтагдвал нэмэлт захиалга үүсэхгүй\n\nINVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md\n\nPlanning backlog; implementation not complete.",
+        "id": "DI_lAHOCNIYmc4BudoMzgL-Y7w",
+        "title": "LIB-05: Ном захиалах",
+        "type": "DraftIssue"
+      },
+      "id": "PVTI_lAHOCNIYmc4BudoMzhOMcII",
+      "status": "Product Backlog",
+      "title": "LIB-05: Ном захиалах"
+    },
+    {
+      "content": {
+        "body": "Persona: Номын санч\n\nБи уншигчид ном олгосныг бүртгэхийг хүснэ, учир нь хэнд ямар хувь байгааг хянах хэрэгтэй.\n\nPriority: Must\n\nGiven: Уншигчийн захиалсан хувь reserved төлөвтэй\nWhen: Ном олгохыг батлахад\nThen: Нэг loan үүсэж буцаах хугацаа хадгалагдан, хувь loaned болно\n\nINVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md\n\nPlanning backlog; implementation not complete.",
+        "id": "DI_lAHOCNIYmc4BudoMzgL-Y78",
+        "title": "LIB-06: Олголт бүртгэх",
+        "type": "DraftIssue"
+      },
+      "id": "PVTI_lAHOCNIYmc4BudoMzhOMcNg",
+      "status": "Product Backlog",
+      "title": "LIB-06: Олголт бүртгэх"
+    },
+    {
+      "content": {
+        "body": "Persona: Номын санч\n\nБи ном буцаалтыг бүртгэхийг хүснэ, учир нь дараагийн уншигчид номыг олгох хэрэгтэй.\n\nPriority: Must\n\nGiven: Тухайн хувьд идэвхтэй loan байгаа\nWhen: Буцаалтыг батлахад\nThen: Loan хаагдаж хувь available болно; дахин батлахад сул тоо давхар нэмэгдэхгүй\n\nINVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md\n\nPlanning backlog; implementation not complete.",
+        "id": "DI_lAHOCNIYmc4BudoMzgL-Y8Q",
+        "title": "LIB-07: Буцаалт бүртгэх",
+        "type": "DraftIssue"
+      },
+      "id": "PVTI_lAHOCNIYmc4BudoMzhOMcSM",
+      "status": "Product Backlog",
+      "title": "LIB-07: Буцаалт бүртгэх"
+    },
+    {
+      "content": {
+        "body": "Persona: Уншигч\n\nБи өөрийн зээлсэн ном, буцаах хугацааг харахыг хүснэ, учир нь хугацаандаа буцаах хэрэгтэй.\n\nPriority: Should\n\nGiven: Нэвтэрсэн уншигчид идэвхтэй loan байгаа\nWhen: Миний зээлэлт хэсгийг нээхэд\nThen: Зөвхөн өөрийн ном, буцаах хугацаа, хугацаа хэтэрсэн эсэх харагдана\n\nINVEST: https://github.com/B232270013/csa316/blob/main/lab2/library-homework.md\n\nPlanning backlog; implementation not complete.",
+        "id": "DI_lAHOCNIYmc4BudoMzgL-Y8c",
+        "title": "LIB-08: Өөрийн зээлэлт харах",
+        "type": "DraftIssue"
+      },
+      "id": "PVTI_lAHOCNIYmc4BudoMzhOMcWM",
+      "status": "Product Backlog",
+      "title": "LIB-08: Өөрийн зээлэлт харах"
+    }
+  ],
+  "totalCount": 8
+}

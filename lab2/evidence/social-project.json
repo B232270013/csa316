@@ -1,0 +1,302 @@
+{
+  "source_url": "https://github.com/users/B232270013/projects/3",
+  "snapshot_kind": "GitHub Projects API export",
+  "items": [
+    {
+      "assignees": [
+        "B232270013"
+      ],
+      "content": {
+        "body": "Нэвтрэлт шаардсан SE-* story-уудын суурь. Санал: 5 SP. Нууц үгийн hash, session cookie, logout, серверийн эрх шалгалт.\n\n## Tasks\n- [ ] Нууц үгийн hash, user/session schema ба бүртгэл/нэвтрэлтийн API\n- [ ] Session cookie, нэвтрэлт ба бүлгийн эрх шалгах middleware\n- [ ] Бүртгэл/нэвтрэх UI, гарах ба session дуусах урсгал\n- [ ] Нэвтрэлт, буруу нууц үг, logout ба хориглосон үйлдлийн тест\n\n## Acceptance\nGiven бүртгэлгүй хэрэглэгч, When зөв мэдээллээр бүртгүүлээд нэвтрэх, Then хамгаалсан session үүснэ, нууц үг ил текстээр хадгалагдахгүй.\nGiven зочин эсвэл өөр бүлгийн хэрэглэгч, When хамгаалсан үйлдэл хийх, Then 401/403 ба өөрчлөлтгүй.\nGiven logout хийсэн, When хуучин session ашиглах, Then хандалт татгалзана.\n\nDone: тест, lint, CI, PR review. Planning санал; хэрэгжсэн гэж үзэхгүй.",
+        "number": 1,
+        "repository": "B232270013/csa316",
+        "title": "FND-01: Нэвтрэлт ба эрхийн суурь",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/1"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK3rQ",
+      "milestone": {
+        "description": "Lab1.docx болон SE-* шинэ backlog-ийн санал: FND-01, SE-01, SE-02, SE-03, SE-04; нийт 17 SP, capacity 20 SP. Огноо, SP, owner багийн refinement-аар баталгаажна. Эх US-* Sprint 1 нь previous-work болон өмнөх Projects самбарт хадгалагдсан.",
+        "dueOn": "",
+        "title": "Sprint 2 — Бүлгийн MVP (санал)"
+      },
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 5,
+      "title": "FND-01: Нэвтрэлт ба эрхийн суурь"
+    },
+    {
+      "assignees": [
+        "Ushuu70074"
+      ],
+      "content": {
+        "body": "Зочин: өөрийн сонирхолд нийцсэн бүлгээ олох. Given: идэвхтэй бүлгүүд бүртгэлтэй. When: нэр, ангилал эсвэл түлхүүр үгээр хайхад. Then: нөхцөлд тохирох бүлгүүд харагдана. Сөрөг Given: тохирох бүлэг байхгүй. Then: хоосон үр дүнг ойлгомжтой харуулна.\n\nЭх шаардлага: FR-02, Lab1.docx. Priority: Must. Урьдчилсан SP: 2.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Бүлгийн нэр/ангилал/түлхүүр үгийн хайлтын query\n- [ ] GET /groups ба хайлтын параметрийн validation\n- [ ] Хайлтын form, үр дүн ба хоосон төлөв\n- [ ] Хайлтын тохирсон/тохироогүй ба тусгай тэмдэгтийн тест\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 2,
+        "repository": "B232270013/csa316",
+        "title": "SE-01: Бүлэг хайх",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/2"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK3r4",
+      "milestone": {
+        "description": "Lab1.docx болон SE-* шинэ backlog-ийн санал: FND-01, SE-01, SE-02, SE-03, SE-04; нийт 17 SP, capacity 20 SP. Огноо, SP, owner багийн refinement-аар баталгаажна. Эх US-* Sprint 1 нь previous-work болон өмнөх Projects самбарт хадгалагдсан.",
+        "dueOn": "",
+        "title": "Sprint 2 — Бүлгийн MVP (санал)"
+      },
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 2,
+      "title": "SE-01: Бүлэг хайх"
+    },
+    {
+      "assignees": [
+        "Ushuu70074"
+      ],
+      "content": {
+        "body": "Зочин: элсэх эсэхээ шийдэх. Given: бүлэг нийтэд нээлттэй мэдээлэлтэй. When: бүлгийн дэлгэрэнгүйг нээхэд. Then: нэр, тайлбар, ангилал, нийтэд харагдах гишүүд, арга хэмжээ харагдана. Сөрөг Given: бүлэг олдохгүй. Then: олдсонгүй гэсэн хариу өгнө.\n\nЭх шаардлага: FR-03, Lab1.docx. Priority: Must. Урьдчилсан SP: 2.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Нийтэд харагдах бүлгийн дэлгэрэнгүй query\n- [ ] GET /groups/:id ба олдоогүй хариу\n- [ ] Нэр, тайлбар, гишүүн, арга хэмжээний дэлгэрэнгүй UI\n- [ ] Зочны хандалт, хувийн өгөгдөл задрахгүй ба 404 тест\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 3,
+        "repository": "B232270013/csa316",
+        "title": "SE-02: Бүлгийн мэдээлэл харах",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/3"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK3sg",
+      "milestone": {
+        "description": "Lab1.docx болон SE-* шинэ backlog-ийн санал: FND-01, SE-01, SE-02, SE-03, SE-04; нийт 17 SP, capacity 20 SP. Огноо, SP, owner багийн refinement-аар баталгаажна. Эх US-* Sprint 1 нь previous-work болон өмнөх Projects самбарт хадгалагдсан.",
+        "dueOn": "",
+        "title": "Sprint 2 — Бүлгийн MVP (санал)"
+      },
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 2,
+      "title": "SE-02: Бүлгийн мэдээлэл харах"
+    },
+    {
+      "assignees": [
+        "B232270013"
+      ],
+      "content": {
+        "body": "Зохион байгуулагч: хамтын үйл ажиллагаагаа нэг дор удирдах. Given: зохион байгуулагч нэвтэрсэн. When: нэр, тайлбар, ангилал, элсэлтийн төрлөө зөв оруулахад. Then: бүлэг үүсэж тухайн зохион байгуулагчтай холбогдоно. Сөрөг Given: нэр хоосон. Then: бүлэг үүсэхгүй, талбарын алдаа харагдана.\n\nЭх шаардлага: FR-04, Lab1.docx. Priority: Must. Урьдчилсан SP: 5.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Group schema, organizer холбоос ба validation\n- [ ] POST /groups ба зохион байгуулах эрхийн шалгалт\n- [ ] Бүлэг үүсгэх form ба алдааны төлөв\n- [ ] Зөв үүсгэлт, хоосон нэр, нэвтрээгүй хандалтын тест\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 4,
+        "repository": "B232270013/csa316",
+        "title": "SE-03: Бүлэг үүсгэх",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/4"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK3s0",
+      "milestone": {
+        "description": "Lab1.docx болон SE-* шинэ backlog-ийн санал: FND-01, SE-01, SE-02, SE-03, SE-04; нийт 17 SP, capacity 20 SP. Огноо, SP, owner багийн refinement-аар баталгаажна. Эх US-* Sprint 1 нь previous-work болон өмнөх Projects самбарт хадгалагдсан.",
+        "dueOn": "",
+        "title": "Sprint 2 — Бүлгийн MVP (санал)"
+      },
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 5,
+      "title": "SE-03: Бүлэг үүсгэх"
+    },
+    {
+      "assignees": [
+        "Ushuu70074"
+      ],
+      "content": {
+        "body": "Хэрэглэгч: сонирхол нэгтэй хүмүүстэй холбогдох. Given: нэвтэрсэн хэрэглэгч идэвхтэй нээлттэй бүлгийн гишүүн биш. When: нэгдэх үйлдэл хийхэд. Then: нэг идэвхтэй гишүүнчлэл үүснэ. Сөрөг Given: аль хэдийн идэвхтэй гишүүн. Then: шинэ гишүүнчлэл үүсэхгүй.\n\nЭх шаардлага: FR-06, Lab1.docx. Priority: Must. Урьдчилсан SP: 3.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Membership schema ба user/group uniqueness constraint\n- [ ] Нээлттэй бүлэгт нэгдэх API ба transaction\n- [ ] Нэгдэх товч, амжилт ба давхар нэгдэлтийн төлөв\n- [ ] Давхар/зэрэгцээ хүсэлт, хаалттай бүлэг, нэвтрээгүй тест\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 5,
+        "repository": "B232270013/csa316",
+        "title": "SE-04: Нээлттэй бүлэгт нэгдэх",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/5"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK3tg",
+      "milestone": {
+        "description": "Lab1.docx болон SE-* шинэ backlog-ийн санал: FND-01, SE-01, SE-02, SE-03, SE-04; нийт 17 SP, capacity 20 SP. Огноо, SP, owner багийн refinement-аар баталгаажна. Эх US-* Sprint 1 нь previous-work болон өмнөх Projects самбарт хадгалагдсан.",
+        "dueOn": "",
+        "title": "Sprint 2 — Бүлгийн MVP (санал)"
+      },
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 3,
+      "title": "SE-04: Нээлттэй бүлэгт нэгдэх"
+    },
+    {
+      "content": {
+        "body": "Хэрэглэгч: элсэх зөвшөөрөл авах. Given: нэвтэрсэн хэрэглэгч гишүүн биш, идэвхтэй хүсэлтгүй. When: зөвшөөрөлтэй бүлэгт нэгдэхэд. Then: хүлээгдэж буй элсэх хүсэлт үүснэ. Сөрөг Given: хүлээгдэж буй хүсэлттэй. Then: давхар хүсэлт үүсэхгүй.\n\nЭх шаардлага: FR-06, Lab1.docx. Priority: Must. Урьдчилсан SP: 3.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Story-г refinement-аар техникийн task болгон задлах\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 6,
+        "repository": "B232270013/csa316",
+        "title": "SE-05: Зөвшөөрөлтэй бүлэгт хүсэлт илгээх",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/6"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK3uM",
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 3,
+      "title": "SE-05: Зөвшөөрөлтэй бүлэгт хүсэлт илгээх"
+    },
+    {
+      "content": {
+        "body": "Зохион байгуулагч: бүлгийн гишүүнчлэлийг хянах. Given: өөрийн бүлэгт хүлээгдэж буй хүсэлт байгаа. When: хүсэлтийг зөвшөөрөхөд. Then: хүсэлт зөвшөөрөгдөж нэг идэвхтэй гишүүнчлэл үүснэ; шийдвэр хүсэлт гаргагчид харагдана. Сөрөг Given: хүсэлтийг татгалзсан. Then: хүсэлт татгалзсан төлөвтэй болж гишүүнчлэл үүсэхгүй.\n\nЭх шаардлага: FR-14, Lab1.docx. Priority: Must. Урьдчилсан SP: 5.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Story-г refinement-аар техникийн task болгон задлах\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 7,
+        "repository": "B232270013/csa316",
+        "title": "SE-06: Элсэх хүсэлт шийдвэрлэх",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/7"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK3uk",
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 5,
+      "title": "SE-06: Элсэх хүсэлт шийдвэрлэх"
+    },
+    {
+      "content": {
+        "body": "Зохион байгуулагч: бүлгийн уулзалтыг төлөвлөх. Given: өөрийн удирддаг идэвхтэй бүлэгтэй. When: нэр, тайлбар, ирээдүйн огноо, цаг, эерэг бүхэл багтаамж оруулахад. Then: арга хэмжээ тухайн бүлэгт үүснэ. Сөрөг Given: бусдын бүлэгт үүсгэхийг оролдсон. Then: эрхийн алдаа өгч арга хэмжээ үүсгэхгүй.\n\nЭх шаардлага: FR-08, Lab1.docx. Priority: Must. Урьдчилсан SP: 5.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Story-г refinement-аар техникийн task болгон задлах\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 8,
+        "repository": "B232270013/csa316",
+        "title": "SE-07: Арга хэмжээ үүсгэх",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/8"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK3vM",
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 5,
+      "title": "SE-07: Арга хэмжээ үүсгэх"
+    },
+    {
+      "content": {
+        "body": "Зочин: оролцох төлөвлөгөөгөө гаргах. Given: арга хэмжээ нийтэд харагддаг. When: дэлгэрэнгүйг нээхэд. Then: нэр, тайлбар, огноо, цаг, багтаамж, төлөв харагдана. Сөрөг Given: цуцлагдсан арга хэмжээ нээсэн. Then: цуцлагдсан төлөв харагдаж бүртгүүлэх боломжгүй байна.\n\nЭх шаардлага: FR-09, Lab1.docx. Priority: Must. Урьдчилсан SP: 2.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Story-г refinement-аар техникийн task болгон задлах\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 9,
+        "repository": "B232270013/csa316",
+        "title": "SE-08: Арга хэмжээний мэдээлэл харах",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/9"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK3wU",
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 2,
+      "title": "SE-08: Арга хэмжээний мэдээлэл харах"
+    },
+    {
+      "content": {
+        "body": "Хэрэглэгч: оролцох байраа баталгаажуулах. Given: нэвтэрсэн, арга хэмжээ эхлээгүй, цуцлагдаагүй, сул байртай, давхар бүртгэлгүй. When: бүртгүүлэхэд. Then: нэг идэвхтэй оролцооны бүртгэл үүсэж сул байр нэгээр буурна. Сөрөг Given: сул байргүй эсвэл идэвхтэй бүртгэлтэй. Then: бүртгэл нэмэгдэхгүй; сүүлийн нэг байрны зэрэгцээ хүсэлтээс зөвхөн нэг нь амжилттай болно.\n\nЭх шаардлага: FR-10, Lab1.docx. Priority: Must. Урьдчилсан SP: 8.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Story-г refinement-аар техникийн task болгон задлах\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 10,
+        "repository": "B232270013/csa316",
+        "title": "SE-09: Арга хэмжээнд бүртгүүлэх",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/10"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK308",
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 8,
+      "title": "SE-09: Арга хэмжээнд бүртгүүлэх"
+    },
+    {
+      "content": {
+        "body": "Хэрэглэгч: өөрчлөгдсөн төлөвлөгөөгөө мэдэгдэх. Given: өөрийн идэвхтэй бүртгэлтэй, арга хэмжээ эхлээгүй. When: гарах үйлдлээ батлахад. Then: бүртгэл цуцлагдаж сул байр нэгээр нэмэгдэнэ. Сөрөг Given: арга хэмжээ эхэлсэн. Then: бүртгэл болон сул байр өөрчлөгдөхгүй.\n\nЭх шаардлага: FR-11, Lab1.docx. Priority: Must. Урьдчилсан SP: 3.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Story-г refinement-аар техникийн task болгон задлах\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 11,
+        "repository": "B232270013/csa316",
+        "title": "SE-10: Оролцооны бүртгэл цуцлах",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/11"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK32E",
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 3,
+      "title": "SE-10: Оролцооны бүртгэл цуцлах"
+    },
+    {
+      "content": {
+        "body": "Хэрэглэгч: гишүүнчлэлээ дуусгах. Given: идэвхтэй гишүүн бөгөөд цорын ганц зохион байгуулагч биш. When: гарах үйлдлээ батлахад. Then: гишүүнчлэлийн төлөв гарсан болно. Сөрөг Given: цорын ганц зохион байгуулагч эрхээ шилжүүлээгүй. Then: гарах үйлдлийг татгалзана.\n\nЭх шаардлага: FR-07, Lab1.docx. Priority: Should. Урьдчилсан SP: 3.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Story-г refinement-аар техникийн task болгон задлах\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 15,
+        "repository": "B232270013/csa316",
+        "title": "SE-14: Бүлгээс гарах",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/15"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK5Oo",
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 3,
+      "title": "SE-14: Бүлгээс гарах"
+    },
+    {
+      "content": {
+        "body": "Зохион байгуулагч: бүлгийн бүрэлдэхүүнийг зохицуулах. Given: өөрийн бүлгийн гишүүдийн жагсаалт нээлттэй. When: энгийн идэвхтэй гишүүнийг хасахад. Then: сонгосон гишүүний гишүүнчлэл дуусна. Сөрөг Given: бусдын бүлгийн гишүүнийг хасахыг оролдсон. Then: эрхийн алдаа өгч гишүүнчлэл өөрчлөгдөхгүй.\n\nЭх шаардлага: FR-15, Lab1.docx. Priority: Should. Урьдчилсан SP: 3.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Story-г refinement-аар техникийн task болгон задлах\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 16,
+        "repository": "B232270013/csa316",
+        "title": "SE-15: Бүлгийн гишүүд удирдах",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/16"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK5VA",
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 3,
+      "title": "SE-15: Бүлгийн гишүүд удирдах"
+    },
+    {
+      "content": {
+        "body": "Хэрэглэгч: өөрийн мэдээллийг зөв харуулах. Given: хэрэглэгч нэвтэрсэн. When: өөрийн нэр, зураг, профайлын мэдээллийг зөв шинэчлэхэд. Then: зөвхөн өөрийн профайл шинэчлэгдэнэ. Сөрөг Given: өөр хэрэглэгчийн профайлыг засахыг оролдсон. Then: эрхийн алдаа өгч профайл өөрчлөгдөхгүй.\n\nЭх шаардлага: FR-01, Lab1.docx. Priority: Should. Урьдчилсан SP: 3.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Story-г refinement-аар техникийн task болгон задлах\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 17,
+        "repository": "B232270013/csa316",
+        "title": "SE-16: Профайл засах",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/17"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOK5zA",
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 3,
+      "title": "SE-16: Профайл засах"
+    },
+    {
+      "content": {
+        "body": "Зохион байгуулагч: өөрчлөгдсөн мэдээллийг хүргэх. Given: өөрийн үүсгэсэн арга хэмжээнд 5 хүн бүртгэлтэй. When: нэрийг засаж багтаамжийг 6 болгоход. Then: шинэ мэдээлэл хадгалагдана. Сөрөг Given: багтаамжийг 4 болгосон. Then: өөрчлөлтийг татгалзаж өмнөх багтаамж хадгалагдана.\n\nЭх шаардлага: FR-12, Lab1.docx. Priority: Should. Урьдчилсан SP: 5.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Story-г refinement-аар техникийн task болгон задлах\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 12,
+        "repository": "B232270013/csa316",
+        "title": "SE-11: Арга хэмжээ засах",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/12"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOLBic",
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 5,
+      "title": "SE-11: Арга хэмжээ засах"
+    },
+    {
+      "content": {
+        "body": "Зохион байгуулагч: оролцогчдод төлөвлөгөө өөрчлөгдсөнийг мэдээлэх. Given: өөрийн идэвхтэй арга хэмжээнд оролцогчид бүртгэлтэй. When: цуцлах үйлдлээ батлахад. Then: төлөв цуцлагдсан болж оролцогчдод системийн мэдэгдэл бүртгэнэ; шинэ бүртгэл авахгүй. Сөрөг Given: бусдын арга хэмжээг цуцлахыг оролдсон. Then: эрхийн алдаа өгч төлөв өөрчлөгдөхгүй.\n\nЭх шаардлага: FR-13, Lab1.docx. Priority: Should. Урьдчилсан SP: 5.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Story-г refinement-аар техникийн task болгон задлах\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 13,
+        "repository": "B232270013/csa316",
+        "title": "SE-12: Арга хэмжээ цуцлах",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/13"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOLBk4",
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 5,
+      "title": "SE-12: Арга хэмжээ цуцлах"
+    },
+    {
+      "content": {
+        "body": "Зохион байгуулагч: бүлгийн мэдээллийг шинэ байлгах. Given: өөрийн удирддаг бүлэгтэй. When: нэр, тайлбар, ангилал, элсэлтийн төрлийг засахад. Then: бүлгийн мэдээлэл шинэчлэгдэнэ. Сөрөг Given: өөр бүлгийг засахыг оролдсон. Then: эрхийн алдаа өгч мэдээлэл өөрчлөгдөхгүй.\n\nЭх шаардлага: FR-05, Lab1.docx. Priority: Should. Урьдчилсан SP: 3.\n\nAcceptance criteria: https://github.com/B232270013/csa316/blob/main/lab2/acceptance.md\n\n## Tasks\n- [ ] Story-г refinement-аар техникийн task болгон задлах\n\n## Done\n- [ ] Эерэг/сөрөг GWT, validation, эрхийн тест\n- [ ] Lint, тест, CI амжилттай\n- [ ] PR review ба баримт шинэчлэх\n\nAI тусламжтай planning; оноо нь санал. Энэ issue нь функц хэрэгжсэн эсвэл багийн санал хураалт болсон гэсэн нотолгоо биш.",
+        "number": 14,
+        "repository": "B232270013/csa316",
+        "title": "SE-13: Бүлгийн мэдээлэл засах",
+        "type": "Issue",
+        "url": "https://github.com/B232270013/csa316/issues/14"
+      },
+      "id": "PVTI_lAHOCNIYmc4Buc1-zhOLBxw",
+      "repository": "https://github.com/B232270013/csa316",
+      "status": "To Do",
+      "story Points (proposed)": 3,
+      "title": "SE-13: Бүлгийн мэдээлэл засах"
+    }
+  ],
+  "totalCount": 17
+}
