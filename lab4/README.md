@@ -38,3 +38,5 @@ WIP хязгааргүй үед илүү хурдан болохыг нэг си
 ## Дахин ажиллуулах
 
 Python virtual environment-д `pip install -r lab4/requirements.txt` суулгаад `python lab4/cfd.py` ажиллуулна. Скрипт өгөгдөл, огнооны дараалал, Cycle/Lead утга, WIP-ийг шалгаад Excel/PDF/CFD/JSON-ийг дахин үүсгэнэ. PDF-ийн монгол бичвэрт `/usr/share/fonts/TTF/DejaVuSans.ttf` ашиглана. График болон PDF нь симуляциас тооцсон тайлан; Trello/GitHub UI-ийн screenshot биш.
+
+[Хоёр аккаунтын Kanban бодлого](kanban-policy.md)-д ownership, WIP, Done болон бодит/симуляцийн огнооны ялгааг тодруулав.
