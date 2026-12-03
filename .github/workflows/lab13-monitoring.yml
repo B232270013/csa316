@@ -1,0 +1,38 @@
+name: Lab 13 Monitoring
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [docker-compose.monitoring.yml, lab13/prometheus.yml, lab13/alerts.yml, lab13/dashboard.json, lab13/datasource.yml, lab13/dashboard-provider.yml, lab13/docker-compose.demo.yml, lab13/verify.sh, .github/workflows/lab13-monitoring.yml]
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - name: Use the runner browser or install the headless shell
+        run: |
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "SCREENSHOT_BROWSER=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          else
+            npx playwright install --with-deps --only-shell chromium
+          fi
+      - name: Metrics, dashboard, alert firing and recovery
+        run: bash lab13/verify.sh
+      - name: Upload real monitoring evidence
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: lab13-evidence-${{ github.run_id }}
+          path: lab13/evidence/
+          retention-days: 30
