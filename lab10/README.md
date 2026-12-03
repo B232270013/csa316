@@ -31,7 +31,7 @@ npm test
 node test/event.test.js
 ```
 
-Тестүүд auth/group ownership эсвэл API-ийн интеграцийн бүх асуудлыг батлахгүй. PostgreSQL persistence-ийг Лаб 8-ын бодит Compose туршилтаар тусад нь шалгасан. Calendar-ийн боломжгүй огноо, description-ийн хэт урт утгын одоогийн зан үйлийг Лаб 12-ын AI review-д тусад нь нягтална.
+Тестүүд auth/group ownership эсвэл API-ийн интеграцийн бүх асуудлыг батлахгүй. PostgreSQL persistence-ийг Лаб 8-ын бодит Compose туршилтаар тусад нь шалгасан. Calendar-ийн боломжгүй огноо, description-ийн хэт урт утгын одоогийн зан үйлийг Лаб 12-ын кодын review-д тусад нь нягтална.
 
 ## Дараагийн өргөтгөл
 
