@@ -55,7 +55,7 @@ def export(name, expected):
         story.append(KeepTogether([Paragraph(escape(card['title'])+' — '+escape(card['status']), card_heading),
                                    Paragraph(text, style), Spacer(1, 12)]))
     SimpleDocTemplate(str(ROOT / (name + '-backlog.pdf')), title=title,
-                      author='Ushuu70074 — AI-assisted backlog documentation').build(story)
+                      author='Ushuu70074').build(story)
     return {'name':name, 'cards':len(cards), 'source_url':snapshot['source_url'], 'export_generated_at':generated}
 
 

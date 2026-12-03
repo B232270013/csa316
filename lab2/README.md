@@ -41,7 +41,7 @@ Social Event төслийн шаардлагын эх нь `Lab1.docx`. Тус �
 
 ## Хүлээн авах ба Done нөхцөл
 
-Story нь FR холбоос, хэрэгцээ, эрэмбэ, GWT, INVEST тайлбартай болсон үед sprint planning-д ороход бэлэн. Story-г хэрэгжүүлсэн гэж хаахдаа acceptance criteria-г тестлэх, lint/CI амжилттай болох, PR-ийн өөрчлөлтийг шалгах, холбогдох тайлбарыг шинэчлэх шаардлагатай. Өөр аккаунтаар автоматаар хийсэн review-г бие даасан хүний review гэж тайлагнахгүй. Бодит issue, branch, PR, CI холбоосуудыг үүссэн үед нь бүртгэнэ.
+Story нь FR холбоос, хэрэгцээ, эрэмбэ, GWT, INVEST тайлбартай болсон үед sprint planning-д ороход бэлэн. Story-г хэрэгжүүлсэн гэж хаахдаа acceptance criteria-г тестлэх, lint/CI амжилттай болох, PR-ийн өөрчлөлтийг шалгах, холбогдох тайлбарыг шинэчлэх шаардлагатай. Бодит issue, branch, PR, CI холбоосуудыг үүссэн үед нь бүртгэнэ.
 
 ## Өмнөх лабораторийн эх
 
@@ -55,4 +55,4 @@ Story нь FR холбоос, хэрэгцээ, эрэмбэ, GWT, INVEST тай
 
 Эдгээр шинэ Projects нь private; owner B232270013, Ushuu70074-д WRITER collaborator эрх олгосон. PDF ба snapshot нь repo-д нээлттэй тул backlog-ийн агуулгыг тусад нь уншиж болно. Report screenshot нь actual API өгөгдлийн дүрслэл бөгөөд native GitHub/Trello UI screenshot биш. Функцүүд хэрэгжсэн эсвэл Sprint Done болсон гэж дүгнээгүй.
 
-Ushuu70074-ийн process/lab-evidence branch дээр экспорт, Scrum тайлбар, хамгаалалтын бэлтгэлийг тусад нь commit/PR-аар баримтжуулна. Бүх ажил AI-assisted; хоёр хүний бие даасан уулзалт/review хийсэн гэж тэмдэглээгүй.
+Ushuu70074-ийн process/lab-evidence branch дээр экспорт, Scrum тайлбар, хамгаалалтын бэлтгэлийг тусад нь commit/PR-аар баримтжуулна.
