@@ -1,0 +1,42 @@
+{
+  "18": [
+    {
+      "body": "Системийн нэрийг README болон нөгөө branch-тай нийцүүлэн `Welcome to Social Event` гэж нэг мөр болгоё. Merge хийхдээ нөгөө branch-ийн бүлэг/арга хэмжээний тайлбарыг алдахгүй хадгалаарай.",
+      "html_url": "https://github.com/B232270013/csa316/pull/18#discussion_r4787999656",
+      "id": 4787999656,
+      "line": null,
+      "original_line": 1,
+      "path": "lab6/greeting.txt",
+      "user": "B232270013"
+    },
+    {
+      "body": "`Work together.` нь хийх алхмыг тайлбарлахгүй байна. Feature branch → pull request → CI ба review амжилттай болсны дараа merge гэсэн тодорхой дарааллыг энэ мөрд оруулъя.",
+      "html_url": "https://github.com/B232270013/csa316/pull/18#discussion_r4787999678",
+      "id": 4787999678,
+      "line": null,
+      "original_line": 2,
+      "path": "lab6/greeting.txt",
+      "user": "B232270013"
+    }
+  ],
+  "19": [
+    {
+      "body": "`Welcome` дангаараа ямар систем болохыг хэлэхгүй байна. README болон Lab1.docx-тай нийцүүлж `Welcome to Social Event — Groups and Events` гэж нэр, хүрээг нь тодруулъя.",
+      "html_url": "https://github.com/B232270013/csa316/pull/19#discussion_r4788000175",
+      "id": 4788000175,
+      "line": null,
+      "original_line": 1,
+      "path": "lab6/greeting.txt",
+      "user": "Ushuu70074"
+    },
+    {
+      "body": "`Start the app.`-ын оронд README.md-ийг зааж, `npm install`, `npm test`, `npm start` дараалал болон http://localhost:3000 хаягийг нэмбэл шинэ орчинд давтан ажиллуулахад ойлгомжтой болно.",
+      "html_url": "https://github.com/B232270013/csa316/pull/19#discussion_r4788000184",
+      "id": 4788000184,
+      "line": null,
+      "original_line": 2,
+      "path": "lab6/greeting.txt",
+      "user": "Ushuu70074"
+    }
+  ]
+}
