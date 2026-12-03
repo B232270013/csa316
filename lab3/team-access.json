@@ -1,0 +1,18 @@
+{
+  "repository": "B232270013/csa316",
+  "accounts": {
+    "B232270013": {
+      "role": "owner, PO/Developer"
+    },
+    "Ushuu70074": {
+      "repository_permission": "write",
+      "project_roles": {
+        "3": "WRITER",
+        "4": "WRITER"
+      },
+      "role": "SM/Developer"
+    }
+  },
+  "process_branch": "process/lab-evidence",
+  "disclosure": "AI-assisted actions through authorized accounts; not independent human review."
+}
