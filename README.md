@@ -4,12 +4,13 @@
 
 ## Ажиллаж буй app
 
-Event үүсгэх/жагсаах MVP, calendar/ISO/timezone/title/description validation, PostgreSQL эсвэл in-memory repository. 26 unit + 3 HTTP = **29 тест**. Auth, бүлэг, гишүүнчлэл, оролцооны бүрэн FR нь backlog/архитектурын дараагийн хүрээ.
+Event үүсгэх/жагсаах MVP, calendar/ISO/timezone/title/description validation, PostgreSQL эсвэл in-memory repository. 26 unit + 5 HTTP = **31 тест**. Auth, бүлэг, гишүүнчлэл, оролцооны бүрэн FR нь backlog/архитектурын дараагийн хүрээ.
 
 ```bash
 npm ci
 npm run lint
 npm test
+npm run labs:check
 DATABASE_URL='' HOST=127.0.0.1 PORT=3000 npm start
 ```
 
@@ -44,6 +45,8 @@ http://localhost:3000. CI болон Docker нь Node.js 24 ашиглана. Po
 | [16](lab16/README.md) | 6:45 script, live demo plan, Q&A, peer feedback маягт |
 
 Зааврын дугаарлалтаар 8а орсон, 15 дугаар байхгүй; нийт 16 ажил.
+
+[Нэгдсэн шалгалт ба үлдсэн ажил](audit/README.md). `npm run labs:check` нь 16 лабораторийн материал, хадгалсан нотолгоо, тооцоолол, эх зургийн hash болон дотоод холбоосыг офлайн шалгана. Шинэ 413/400 HTTP regression-ийг локал шалгасан; өмнөх 29 тесттэй CI run-ууд тухайн үеийн snapshot хэвээр.
 
 ## Backlog ба эх материал
 

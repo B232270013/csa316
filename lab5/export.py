@@ -5,7 +5,7 @@ import json
 import subprocess
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageFont
 from reportlab.lib.pagesizes import A3, landscape
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
@@ -78,12 +78,13 @@ def report(folder, diagrams, target, source_note):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--jar', type=Path, required=True, help='PlantUML 1.2026.10 JAR')
-    parser.add_argument('--font', type=Path, default=Path('/usr/share/fonts/TTF/DejaVuSans.ttf'))
+    parser.add_argument('--font', type=Path, help='Override the automatically located DejaVu Sans font')
     args = parser.parse_args()
     sources = sorted(ROOT.glob('*.puml')) + sorted((ROOT / 'library').glob('*.puml'))
     subprocess.run(['java', '-Djava.awt.headless=true', '-jar', str(args.jar.resolve()),
                     '-failfast2', '-tpng', *map(str, sources)], check=True)
-    pdfmetrics.registerFont(TTFont('LabSans', str(args.font)))
+    font = str(args.font) if args.font else ImageFont.truetype('DejaVuSans.ttf', 12).path
+    pdfmetrics.registerFont(TTFont('LabSans', font))
     report(ROOT, SOCIAL, ROOT / 'social-event-architecture.pdf', 'Lab 5 | Lab1.docx-оос уялдуулсан шинэ UML загвар, хэрэгжүүлэлтийн төлөвлөгөө')
     report(ROOT / 'library', LIBRARY, ROOT / 'library-architecture.pdf', 'Lab 5 бие даалт | Онлайн номын сан | LIB-01–08')
     manifest = json.loads((ROOT / 'source/manifest.json').read_text())

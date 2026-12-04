@@ -5,7 +5,8 @@
   "scripts": {
     "start": "node src/server.js",
     "test": "node --test",
-    "lint": "eslint src test public tools"
+    "lint": "eslint src test public tools",
+    "labs:check": "python3 tools/check_labs.py"
   },
   "dependencies": {
     "express": "4.22.3",

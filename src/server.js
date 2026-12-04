@@ -16,6 +16,6 @@ app.get('/health', (req,res)=>res.json({status:'ok'}));
 app.get('/metrics',async(req,res)=>{res.set('Content-Type',prom.register.contentType);res.send(await prom.register.metrics());});
 app.get('/events',async(req,res,next)=>{try{res.json(await repo.list());}catch(e){next(e);}});
 app.post('/events',async(req,res,next)=>{try{res.status(201).json(await createEvent(repo,req.body));}catch(e){if(e instanceof ValidationError){return res.status(400).json({error:e.message});}next(e);}});
-app.use((err,req,res,next)=>{if(res.headersSent){return next(err);}res.status(err.status===400?400:500).json({error:'Request failed'});});
+app.use((err,req,res,next)=>{if(res.headersSent){return next(err);}const status = Number.isInteger(err.status) && err.status >= 400 && err.status < 500 ? err.status : 500;res.status(status).json({error:'Request failed'});});
 async function start(){if(pool){await pool.query('CREATE TABLE IF NOT EXISTS events(id uuid PRIMARY KEY,title varchar(120) NOT NULL,description text,date timestamptz NOT NULL)');}const server=app.listen(Number(process.env.PORT ?? 3000),process.env.HOST || '0.0.0.0',()=>{console.log(JSON.stringify({event:'listening',port:server.address().port}));});}
 start().catch(e=>{console.error(e);process.exit(1);});

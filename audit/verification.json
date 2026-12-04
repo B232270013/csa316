@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-04T00:44:07.325774+00:00",
+  "scope": "offline files and saved evidence; no live GitHub/container verification",
+  "checks": [
+    "lab1: deliverables present",
+    "lab2: deliverables present",
+    "lab3: deliverables present",
+    "lab4: deliverables present",
+    "lab5: deliverables present",
+    "lab6: deliverables present",
+    "lab7: deliverables present",
+    "lab8a: deliverables present",
+    "lab8: deliverables present",
+    "lab9: deliverables present",
+    "lab10: deliverables present",
+    "lab11: deliverables present",
+    "lab12: deliverables present",
+    "lab13: deliverables present",
+    "lab14: deliverables present",
+    "lab16: deliverables present",
+    "267 files: JSON, archive integrity, file signatures and maintained Markdown links checked",
+    "lab4: all saved metrics match recalculation",
+    "lab14: all saved metrics match recalculation",
+    "lab5: 16 original diagram hashes verified",
+    "previous-work: imported Git blob hashes verified",
+    "lab3: points, capacity, tasks and owners checked",
+    "lab3/proposed-group-sprint: points, capacity, tasks and owners checked",
+    "lab2/6/8/9/13: saved board, review, cache/persistence, pod replacement and alert evidence checked"
+  ]
+}

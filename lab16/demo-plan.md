@@ -2,7 +2,7 @@
 
 ## Танилцуулахаас 15 минутын өмнө
 
-1. Main-ийн сүүлийн төлөвийг авч, `npm ci`, `npm run lint`, `npm test` ажиллуулна. Expected: 29 pass, 0 fail. Local bind sandbox-той agent орчноос гадна энгийн терминал/CI дээр HTTP тест ажиллана.
+1. Main-ийн сүүлийн төлөвийг авч, `npm ci`, `npm run lint`, `npm test`, `npm run labs:check` ажиллуулна. Expected: 31 pass, 0 fail. Local bind sandbox-той agent орчноос гадна энгийн терминал/CI дээр HTTP тест ажиллана.
 2. Source/тайлангийн scope-г шалгана: event create/list MVP; auth/group UI байхгүй.
 3. Тусдаа терминалд `DATABASE_URL='' HOST=127.0.0.1 PORT=3000 npm start` ажиллуулж http://localhost:3000 нээнэ. Энэ нь зөвхөн in-memory demo; өөрийн production DATABASE_URL-ийг ашиглахгүй.
 4. [Ногоон 29 тестийн CI](https://github.com/B232270013/csa316/actions/runs/47161999601), [санаатай улаан CI](https://github.com/B232270013/csa316/actions/runs/47155989397), [PR #18](https://github.com/B232270013/csa316/pull/18), [PR #19](https://github.com/B232270013/csa316/pull/19) tab-уудыг бэлдэнэ.

@@ -54,6 +54,7 @@ def export(rows, daily, summary, output):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
+    from matplotlib import font_manager
     from openpyxl import Workbook
     from openpyxl.chart import AreaChart, Reference
     from openpyxl.styles import Font, PatternFill
@@ -127,7 +128,7 @@ def export(rows, daily, summary, output):
     svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines()) + '\n')
     plt.close(fig)
 
-    pdfmetrics.registerFont(TTFont('LabSans', '/usr/share/fonts/TTF/DejaVuSans.ttf'))
+    pdfmetrics.registerFont(TTFont('LabSans', font_manager.findfont('DejaVu Sans')))
     style = ParagraphStyle('body', fontName='LabSans', fontSize=9, leading=14)
     heading = ParagraphStyle('heading', parent=style, fontSize=15, leading=20, spaceAfter=12)
     body = [Paragraph('Лаборатори 4 — Cycle/Lead Time шинжилгээ', heading),

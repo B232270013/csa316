@@ -65,3 +65,20 @@ test('HTTP: overlong descriptions return 400 rather than a server error', async 
   assert.equal(response.status, 400);
   assert.equal((await response.json()).error, 'Invalid description');
 });
+
+test('HTTP: oversized JSON returns 413 and does not write an event', async () => {
+  const before = await (await request('/events')).json();
+  const response = await post({title:'Oversized body', date:'2030-06-01T10:00:00Z', description:'x'.repeat(17000)});
+  assert.equal(response.status, 413);
+  assert.deepEqual(await response.json(), {error:'Request failed'});
+  assert.deepEqual(await (await request('/events')).json(), before);
+});
+
+test('HTTP: malformed JSON returns 400 and the server remains available', async () => {
+  const response = await request('/events', {
+    method:'POST', headers:{'Content-Type':'application/json'}, body:'{"title":',
+  });
+  assert.equal(response.status, 400);
+  assert.deepEqual(await response.json(), {error:'Request failed'});
+  assert.equal((await request('/health')).status, 200);
+});

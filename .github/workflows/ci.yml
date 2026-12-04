@@ -29,6 +29,8 @@ jobs:
           npm run lint 2>&1 | tee .evidence/lint.txt
       - name: Unit tests
         run: npm test 2>&1 | tee .evidence/tests.txt
+      - name: Lab deliverables and saved evidence
+        run: npm run labs:check 2>&1 | tee .evidence/labs.txt
       - name: Dependency audit
         run: npm audit --audit-level=high --json > .evidence/audit.json
       - name: Upload actual CI evidence
