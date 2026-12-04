@@ -1,1 +1,94 @@
-<!doctype html><html lang="mn"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Social & Event</title><style>body{font:16px system-ui;max-width:680px;margin:40px auto;padding:16px;background:#f5f7fa;color:#17223b}form,article{background:white;padding:20px;border-radius:12px;margin:12px 0}input,textarea,button{display:block;box-sizing:border-box;width:100%;padding:10px;margin:10px 0}button{background:#294fba;color:white;border:0;border-radius:8px}</style><h1>Social & Event</h1><form id="event"><h2>Шинэ ивент</h2><label>Гарчиг<input name="title" required maxlength="120"></label><label>Тайлбар<textarea name="description" maxlength="1000"></textarea></label><label>Огноо<input name="date" type="datetime-local" required></label><button>Үүсгэх</button><p id="message" role="status"></p></form><h2>Ивентүүд</h2><section id="list"></section><script src="/app.js"></script></html>
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14261f">
+  <meta name="description" content="Сонирхлоо хуваалцах хүмүүстэй танилц. Улаанбаатарын арга хэмжээг олж, хадгалж, хамтдаа шинэ дурсамж бүтээгээрэй.">
+  <title>Social Event — Хамтдаа бүтээх дурсамж</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true"><defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 4.2 4.2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 11h18m-13 4h.01M12 15h.01M16 15h.01"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4V4Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 9l11-2"/><ellipse cx="6" cy="18" rx="3" ry="3"/><ellipse cx="17" cy="16" rx="3" ry="3"/></symbol>
+    <symbol id="i-outdoor" viewBox="0 0 24 24"><path d="m2 20 7-14 5 8 3-5 5 11H2Zm4-8 3 2 3-3"/></symbol>
+    <symbol id="i-technology" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="13" rx="2"/><path d="M2 20h20M9 8l-2 2 2 2m6-4 2 2-2 2"/></symbol>
+    <symbol id="i-art" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18h1a3 3 0 0 0 2-5c-1-1 0-3 2-3h1a3 3 0 0 0 3-3c0-4-4-7-9-7Z"/><path d="M7 9h.01M11 6h.01M16 7h.01M6 14h.01" stroke-width="3"/></symbol>
+    <symbol id="i-community" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m2-16a3 3 0 0 1 0 6m1 4a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-sport" viewBox="0 0 24 24"><circle cx="15" cy="4" r="2"/><path d="m12 8-4 4-4 1m8-5 4 4 4 1m-8-5-2 8-5 5m5-5 5 1 2 5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 5h12M9 12h12M9 19h12M3 5h.01M3 12h.01M3 19h.01"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  </defs></svg>
+  <a class="skip-link" href="#discover">Үндсэн хэсэг рүү</a>
+  <header class="site-header">
+    <div class="header-inner container">
+      <a href="#explore" class="brand" aria-label="Social Event нүүр хуудас"><span class="brand-mark"><i></i><i></i><i></i><i></i></span><span>social<span class="brand-light">event</span><span class="brand-dot">.</span></span></a>
+      <nav class="main-nav" aria-label="Үндсэн цэс">
+        <a href="#explore" data-route="explore" class="active">Нээж үзэх</a>
+        <a href="#calendar" data-route="calendar">Календарь</a>
+        <a href="#saved" data-route="saved">Хадгалсан <span id="saved-count" class="nav-count" hidden>0</span></a>
+        <a href="#mine" data-route="mine">Миний ивент</a>
+      </nav>
+      <div class="header-actions"><span class="header-location"><svg class="icon"><use href="#i-pin"/></svg>Улаанбаатар</span><button type="button" class="button button-dark create-trigger"><svg class="icon"><use href="#i-plus"/></svg><span>Ивент үүсгэх</span></button><button type="button" id="menu-toggle" class="icon-button menu-toggle" aria-label="Цэс нээх" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button></div>
+    </div>
+  </header>
+  <main class="container" id="main">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="/images/concert.jpg" alt="Гэрэлт тайзны өмнө хамтдаа хөгжмөө мэдрэх хүмүүс" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content"><p class="eyebrow"><span class="tiny-star">✦</span> НЭГ СОНИРХОЛ. ШИНЭ ТАНИЛУУД.</p><h1 id="hero-title">Хамтдаа бүтээх<br>дараагийн <em>дурсамж.</em></h1><p class="hero-description">Дуртай зүйлээ хий. Өөртэйгөө адил хүмүүстэй танилц.<br class="desktop-break"> Хотын амьдралд өөрийн өнгөө нэмээрэй.</p><button type="button" class="button button-mint" id="explore-button"><svg class="icon"><use href="#i-search"/></svg>Өөрийн ивентээ олох</button><div class="hero-note"><span class="orbit-mark">✳</span><span>Сайхан дурсамж <strong>хамтдаа</strong> эхэлдэг.</span></div></div>
+      <button type="button" class="hero-feature" id="hero-feature" hidden><span class="feature-icon"><svg class="icon"><use href="#i-music"/></svg></span><span><small>ОНЦЛОХ ИВЕНТ</small><strong id="feature-title"></strong><span id="feature-date"></span></span><span class="feature-plus">+</span></button>
+      <span class="hero-corner">MAKE ROOM FOR REAL CONNECTIONS</span>
+    </section>
+    <section id="discover" class="discover-section" aria-labelledby="section-title">
+      <div class="section-heading"><div><p class="overline" id="section-kicker">ТАВТАЙ МОРИЛ, ШИНЭ ТУРШЛАГА</p><h2 id="section-title">Өөрийн хэмнэлийг олоорой<span>.</span></h2><p id="section-description">Сонирхлоосоо эхэл. Дараагийн сайхан мөч тань энд бий.</p></div><span class="section-note" id="section-note"><svg class="icon"><use href="#i-pin"/></svg>Улаанбаатар, Монгол</span></div>
+      <div id="categories" class="categories" aria-label="Ивентийн ангилал"></div>
+      <div class="toolbar">
+        <label class="search-field"><svg class="icon"><use href="#i-search"/></svg><input id="search" type="search" placeholder="Ивент, сонирхол, байршлаар хайх..." aria-label="Ивент хайх"><kbd>/</kbd></label>
+        <label class="select-field date-filter"><svg class="icon"><use href="#i-calendar"/></svg><select id="date-filter" aria-label="Хугацаагаар шүүх"><option value="upcoming">Бүх хугацаа</option><option value="today">Өнөөдөр</option><option value="week">Ирэх 7 хоног</option><option value="month">Ирэх 30 хоног</option><option value="all">Өнгөрсөн ивенттэй</option></select><svg class="icon chevron"><use href="#i-chevron"/></svg></label>
+        <div class="view-toggle" aria-label="Харагдац"><button type="button" id="grid-view" class="icon-button selected" aria-label="Картаар харах" aria-pressed="true"><svg class="icon"><use href="#i-grid"/></svg></button><button type="button" id="list-view" class="icon-button" aria-label="Жагсаалтаар харах" aria-pressed="false"><svg class="icon"><use href="#i-list"/></svg></button></div>
+      </div>
+      <div class="results-heading"><p id="results-count" role="status">Ивентүүдийг ачаалж байна…</p><label class="sort-label">Эрэмбэ:<select id="sort" aria-label="Ивент эрэмбэлэх"><option value="date">Ойрын огноогоор</option><option value="latest">Сүүлд нэмэгдсэн</option><option value="popular">Оролцогчийн тоогоор</option></select><svg class="icon"><use href="#i-chevron"/></svg></label></div>
+      <div class="demo-note" id="demo-note" hidden><svg class="icon"><use href="#i-spark"/></svg><span>Танилцах жишээ ивентүүд. Өөрийн арга хэмжээг үүсгээд хамтдаа эхлээрэй.</span></div>
+      <div id="calendar-panel" class="calendar-panel" hidden></div>
+      <div id="events-grid" class="events-grid" aria-live="polite"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+      <div id="empty-state" class="empty-state" hidden></div>
+      <div class="show-more-wrap"><button type="button" class="button button-outline" id="show-more" hidden>Илүү олон ивент үзэх</button></div>
+    </section>
+    <section class="organizer-banner" aria-labelledby="organizer-title"><div class="banner-symbol" aria-hidden="true">✳</div><div class="banner-copy"><p class="overline">САЙХАН САНААГАА ХАМТДАА БОДИТ БОЛГОЁ</p><h2 id="organizer-title">Өөрийн хүрээллийг бүтээгээрэй.</h2><p>Жижиг уулзалтаас том дурсамж эхэлдэг. Эхний ивентээ үүсгэ.</p></div><button type="button" class="button button-dark create-trigger"><svg class="icon"><use href="#i-plus"/></svg>Ивент үүсгэх</button></section>
+    <section class="how-section" aria-label="Хэрхэн оролцох вэ"><div><span class="how-icon"><svg class="icon"><use href="#i-search"/></svg></span><h3>Сонирхлоо дага</h3><p>Өөрт тохирох уулзалт, шинэ туршлагаа ол.</p></div><div><span class="how-icon"><svg class="icon"><use href="#i-bookmark"/></svg></span><h3>Төлөвлөгөөндөө нэм</h3><p>Таалагдсан ивентээ хадгалж, оролцоогоо бүртгүүл.</p></div><div><span class="how-icon"><svg class="icon"><use href="#i-community"/></svg></span><h3>Бодитоор холбогд</h3><p>Шинэ хүмүүстэй танилц. Дурсамжаа хамтдаа бүтээ.</p></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><a href="#explore" class="brand"><span class="brand-mark"><i></i><i></i><i></i><i></i></span><span>social<span class="brand-light">event</span><span class="brand-dot">.</span></span></a><p>Онлайнаар ол. Бодитоор холбогд.</p><div class="footer-links"><button type="button" data-info="about">Бидний тухай</button><button type="button" data-info="help">Тусламж</button><button type="button" data-info="privacy">Нууцлал</button></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Social Event</span><span>Улаанбаатарт, хамтдаа бүтээв <span class="footer-star">✦</span></span><span>Монгол</span></div></footer>
+  <dialog id="create-dialog" class="modal create-modal" aria-labelledby="create-title">
+    <div class="modal-heading"><div><p class="overline">САНААНААС УУЛЗАЛТ РУУ</p><h2 id="create-title">Шинэ ивент үүсгэх</h2><p>Хүмүүсийг нэгтгэх дараагийн шалтгаан.</p></div><button type="button" class="icon-button close-dialog" aria-label="Цонх хаах"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <form id="event-form">
+      <label class="form-label">Ивентийн нэр <span>*</span><input name="title" required maxlength="120" placeholder="Жишээ нь: Бямба гарагийн номын клуб"></label>
+      <div class="form-row"><label class="form-label">Ангилал <span>*</span><select name="category" required><option value="community">Хамт олон</option><option value="music">Хөгжим</option><option value="outdoor">Аялал, алхалт</option><option value="technology">Технологи</option><option value="art">Урлаг, соёл</option><option value="sport">Спорт</option></select></label><label class="form-label">Огноо, цаг <span>*</span><input name="date" type="datetime-local" required></label></div>
+      <label class="form-label">Байршил <span>*</span><input name="location" required maxlength="180" placeholder="Улаанбаатар · Уулзах газрын нэр, хаяг"></label>
+      <div class="form-row"><label class="form-label">Зохион байгуулагч <span>*</span><input name="organizer" required maxlength="80" placeholder="Таны эсвэл клубын нэр"></label><label class="form-label">Оролцогчийн хязгаар <span>*</span><input name="capacity" type="number" min="1" max="10000" value="30" required></label></div>
+      <label class="form-label">Танилцуулга<textarea name="description" rows="3" maxlength="1000" placeholder="Юу хийх, хэнд зориулагдсан, юу бэлдэх талаар..." aria-describedby="description-count"></textarea><span class="field-hint" id="description-count">0 / 1000</span></label>
+      <fieldset class="cover-fieldset"><legend>Нүүр зураг сонгох</legend><div class="cover-picker" id="cover-picker"></div></fieldset>
+      <div class="form-error" id="form-error" role="alert" hidden></div>
+      <div class="form-bottom"><span>Нээлттэй, үнэгүй арга хэмжээ</span><button class="button button-dark" type="submit" id="create-submit"><svg class="icon"><use href="#i-plus"/></svg>Ивент нийтлэх</button></div>
+    </form>
+  </dialog>
+  <dialog id="detail-dialog" class="modal detail-modal" aria-label="Ивентийн дэлгэрэнгүй"><div id="detail-content"></div></dialog>
+  <dialog id="info-dialog" class="modal info-modal" aria-labelledby="info-title"><div class="modal-heading"><h2 id="info-title"></h2><button type="button" class="icon-button close-dialog" aria-label="Цонх хаах"><svg class="icon"><use href="#i-close"/></svg></button></div><div id="info-content"></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript><p class="noscript">Ивентүүдийг үзэж, бүртгүүлэхийн тулд JavaScript-ийг идэвхжүүлнэ үү.</p></noscript>
+</body>
+</html>

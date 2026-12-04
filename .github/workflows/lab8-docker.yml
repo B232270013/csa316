@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [Dockerfile, .dockerignore, docker-compose.yml, package-lock.json, lab8/verify.sh, tools/**, .github/workflows/lab8-docker.yml]
+    paths: [Dockerfile, .dockerignore, docker-compose.yml, package.json, package-lock.json, src/**, public/**, lab8/verify.sh, tools/**, .github/workflows/lab8-docker.yml]
 permissions:
   contents: read
 defaults:
@@ -28,5 +28,5 @@ jobs:
         uses: actions/upload-artifact@v7.0.2
         with:
           name: lab8-evidence-${{ github.run_id }}
-          path: lab8/evidence/
+          path: lab8/evidence/runs/
           retention-days: 30

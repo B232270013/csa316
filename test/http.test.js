@@ -82,3 +82,28 @@ test('HTTP: malformed JSON returns 400 and the server remains available', async 
   assert.deepEqual(await response.json(), {error:'Request failed'});
   assert.equal((await request('/health')).status, 200);
 });
+
+test('HTTP: registration enforces capacity, isolates visitors, and supports cancellation', async () => {
+  const {randomUUID} = require('node:crypto');
+  const created = await (await post({title:'One seat', date:'2030-06-01T10:00:00Z', category:'community', location:'Улаанбаатар', capacity:1})).json();
+  const first = randomUUID();
+  const second = randomUUID();
+  const register = visitor => request(`/events/${created.id}/registrations`, {method:'POST', headers:{'X-Visitor-Id':visitor}});
+  assert.equal((await register(first)).status, 201);
+  assert.equal((await register(first)).status, 201);
+  assert.equal((await register(second)).status, 409);
+  assert.deepEqual(await (await request('/me/registrations', {headers:{'X-Visitor-Id':second}})).json(), []);
+  assert.deepEqual(await (await request('/me/registrations', {headers:{'X-Visitor-Id':first}})).json(), [created.id]);
+  assert.equal((await request(`/events/${created.id}/registrations`, {method:'DELETE', headers:{'X-Visitor-Id':first}})).status, 204);
+  assert.equal((await register(second)).status, 201);
+  const events = await (await request('/events')).json();
+  assert.equal(events.find(event => event.id === created.id).participants, 1);
+  assert.ok(events.every(event => !('visitor' in event)));
+});
+
+test('HTTP: registration rejects missing visitor identifiers and unknown events', async () => {
+  const {randomUUID} = require('node:crypto');
+  assert.equal((await request('/me/registrations')).status, 400);
+  assert.equal((await request('/events/invalid/registrations', {method:'POST'})).status, 404);
+  assert.equal((await request(`/events/${randomUUID()}/registrations`, {method:'POST', headers:{'X-Visitor-Id':randomUUID()}})).status, 404);
+});

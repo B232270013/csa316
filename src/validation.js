@@ -44,7 +44,29 @@ function validateEvent(input, now = Date.now()) {
   if (milliseconds <= now) {
     throw new ValidationError('Invalid date');
   }
-  return {title, description, date:new Date(milliseconds).toISOString()};
+  const event = {title, description, date:new Date(milliseconds).toISOString()};
+  const categories = ['music', 'outdoor', 'technology', 'art', 'community', 'sport'];
+  for (const [key, limit] of [['location', 180], ['organizer', 80]]) {
+    if (input[key] !== undefined) {
+      if (typeof input[key] !== 'string' || !input[key].trim() || input[key].trim().length > limit) {
+        throw new ValidationError('Invalid ' + key);
+      }
+      event[key] = input[key].trim();
+    }
+  }
+  if (input.category !== undefined) {
+    if (!categories.includes(input.category)) {throw new ValidationError('Invalid category');}
+    event.category = input.category;
+  }
+  if (input.cover !== undefined) {
+    if (!['concert', 'hiking', 'workshop', 'art', 'coffee', 'running'].includes(input.cover)) {throw new ValidationError('Invalid cover');}
+    event.cover = input.cover;
+  }
+  if (input.capacity !== undefined) {
+    if (!Number.isInteger(input.capacity) || input.capacity < 1 || input.capacity > 10000) {throw new ValidationError('Invalid capacity');}
+    event.capacity = input.capacity;
+  }
+  return event;
 }
 
 async function createEvent(repo, input, now) {

@@ -1,0 +1,28 @@
+{
+  "git_commit": "28a3df973709ad5669534b9d587c915a98d0873e",
+  "source_files_sha256": {
+    "Dockerfile": "0803b13fcb2417f89950ca8908db8800d51e1c601e45c014a09720fafe970d8e",
+    ".dockerignore": "6c3df7daee3a8abe1ab46a72edf0954d8859f37e80672445b6739372842c8333",
+    "package.json": "fbd95d43d9e123e86d401ae56ad2829822d39592fa0bd5018fb1ce8c0c43bb95",
+    "package-lock.json": "b35f411a19851448a2f8cb804962adbdf53b3b508a566fa1374ba80d3c6794d2",
+    "docker-compose.yml": "1c0d2344140081e19db4b1716824292f797f9a75e6d4ce16045bbefd3566bc68",
+    "lab8/verify.sh": "a2c6921f62439b8a63f1e33d6428dee00f4de298aa7df363304cf5f82aa54fe5",
+    "public/app.js": "28c5361ae8ece2df726803c99be86b8fc44e76b33a8c9b32b23c9a735ce7e6d8",
+    "public/favicon.svg": "623b37162581920692a7b902c5b5d75e51049a0080f98c611677242894629f37",
+    "public/fonts/Manrope-Variable.ttf": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+    "public/fonts/OFL.txt": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+    "public/images/SOURCES.md": "79148e840f814b6536b8d07882e4f51977b7050eeb5ac850aa00723461eddb12",
+    "public/images/art.jpg": "59f241fcc13b6505e081421fffd6ef41855cdf26631df41b00fefc2a35c2ff3e",
+    "public/images/coffee.jpg": "fdc2512561034f45fd60d051dbe649064f236d47e7c49b185513a46d91791833",
+    "public/images/concert.jpg": "20046c5d3691678b2aa1bd682d4c6c1ee109b6ac0ad573481b4175b8ec4071d3",
+    "public/images/hiking.jpg": "76533936bd34ed3050054c8da53388a4256cc4839614d97a4e6398a51185b90f",
+    "public/images/running.jpg": "9e4332928ee4a51344f7c49a59e92a7c19edbeacaf7eca2376d3484380777427",
+    "public/images/workshop.jpg": "ccff98c28130245f0c1889feddb7f45464824049b66c82fc70a663b40ab586d4",
+    "public/index.html": "7929f58b2a15fd14c3e3a722bc53465cd6fb86dcc98c352ee1311c3e9306e938",
+    "public/styles.css": "767dead96c92d0498db72bc5614b5808c49b612e1da7f061228d960b084c7690",
+    "src/catalogue.js": "3119baa81d3e51b3c80adf7db5905cab5b1b0c26cf9e6dc84b486fd91e876dad",
+    "src/repository.js": "1dab247a443a91073e86131ec9b5ffbd86630c1d8d705e63c11e1e99b61205e1",
+    "src/server.js": "47c73c63a499d1fead0e205b9e462ac379d11b055b9a5ae6438dc76372fdb8b7",
+    "src/validation.js": "2e27f10fed00542d6ef0888613f922bfbc6a555c9a2cb4587a4c7e00f54f4123"
+  }
+}

@@ -4,7 +4,9 @@
 
 ## Ажиллаж буй app
 
-Event үүсгэх/жагсаах MVP, calendar/ISO/timezone/title/description validation, PostgreSQL эсвэл in-memory repository. 26 unit + 5 HTTP = **31 тест**. Auth, бүлэг, гишүүнчлэл, оролцооны бүрэн FR нь backlog/архитектурын дараагийн хүрээ.
+Монгол интерфейстэй event сайт: ангилал, хайлт/огнооны шүүлтүүр, grid/list харагдац, дэлгэрэнгүй, хадгалсан ивент, календарь, оролцооны бүртгэл/цуцлалт, ивент үүсгэх form. Desktop/mobile загвартай. **38 тест** (26 validation + 5 repository + 7 HTTP), мөн Chromium UI шалгалттай. [Интерфейс ба ажиллуулах дэлгэрэнгүй](INTERFACE.md), [desktop зураг](audit/interface-desktop.png), [mobile зураг](audit/interface-mobile.png).
+
+Энгийн горим өгөгдлөө `data/events.json`-д хадгална; PostgreSQL нь Compose-оор ажиллана. Хадгалсан жагсаалт болон оролцооны таних түлхүүр тухайн хөтөчтэй холбогдоно. Auth, бүлэг, гишүүнчлэлийн бүрэн FR нь backlog/архитектурын дараагийн хүрээ.
 
 ```bash
 npm ci
@@ -15,6 +17,8 @@ DATABASE_URL='' HOST=127.0.0.1 PORT=3000 npm start
 ```
 
 http://localhost:3000. CI болон Docker нь Node.js 24 ашиглана. PostgreSQL: `docker compose up --build --wait`. Энэ ажлын Docker/Minikube/Grafana шалгалтууд GitHub Ubuntu runner дээр бодитоор ажилласан, runner-ийн stack cleanup болсон; локал localhost service нь дээрх командаар өөрөө эхлүүлсний дараа ажиллана.
+
+Анхны ажиллуулалтад 6 жишээ ивент харагдана; тэдгээр нь бодит арга хэмжээний зар биш. Хоосноос эхлэх бол анхны ажиллуулалтад `SEED_DEMO=false npm start` хэрэглэнэ. `DATA_FILE='' SEED_DEMO=false npm start` нь зөвхөн тухайн процессийн түр сан ашиглана. UI шалгах: `npm run test:ui` (Playwright Chromium шаардлагатай; системийн Chromium ашиглах бол `SCREENSHOT_BROWSER=/usr/bin/chromium npm run test:ui`).
 
 ## Хоёр аккаунтын ажил
 
@@ -35,7 +39,7 @@ http://localhost:3000. CI болон Docker нь Node.js 24 ашиглана. Po
 | [6](lab6/README.md) | Хоёр branch/PR, 4 review comment, бодит merge conflict |
 | [7](lab7/README.md) | Locked CI, ногоон/зориудын улаан run, screenshot/log |
 | [8а](lab8a/README.md) | 5 минутын семинарын script, 8 action item, feedback маягт |
-| [8](lab8/README.md) | Бодит Docker cache, standalone, Compose/PostgreSQL persistence |
+| [8](lab8/README.md) | Шинэ кодын бодит local Docker/Compose, cache, SQL, restart/recreate persistence; [багшид үзүүлэх](lab8/LOCAL-RUN.md) |
 | [9](lab9/README.md) | 3 Ready Pod, delete/replacement UID, self-healing |
 | [10](lab10/README.md) | 16 тестийн baseline, дараа нь 29 хүртэлх regression |
 | [11](lab11/README.md) | Lint 14→0, npm audit 0 advisory, CI proof |

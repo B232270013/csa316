@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-04T01:44:52.610Z",
+  "browser": "156.0.8078.79",
+  "scope": "Isolated Chromium UI and file-backed API; sample data",
+  "checks": [
+    "Desktop: all 6 events and local images render, hero and navigation visible",
+    "Search, category/date filters, empty state reset, and grid/list toggle work",
+    "Saved events survive reload; registration, My events, cancellation and ICS export work",
+    "Calendar: month navigation and event-day filters work",
+    "Create event: metadata persists in real storage, deep links survive reload, user HTML is escaped, Escape closes dialog",
+    "Tablet/mobile: no horizontal overflow, mobile menu and form work; help dialog works",
+    "Network failure: meaningful error and working retry",
+    "No browser JavaScript errors"
+  ],
+  "screenshots": [
+    "interface-desktop.png",
+    "interface-mobile.png"
+  ]
+}

@@ -1,0 +1,1 @@
+Incomplete local run. Build, dependency cache, standalone HTTP/browser and PostgreSQL insert/query succeeded. The script continued to use the pre-restart dynamic host port after app restart, so subsequent curl checks failed. No verification.json was produced. This run is not a successful Lab 8 verification. The restart-port refresh was added before the next run.

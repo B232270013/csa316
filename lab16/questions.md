@@ -14,4 +14,4 @@ Calendar overflow, locale date, description truncation, trim-ийн дараал
 
 ## Бүх шаардлага болон DORA-ийн багийн түвшин батлагдсан уу?
 
-Event create/list, validation, CI/container/monitoring demo баталгаажсан. Auth/group/registration-ийн бүрэн FR нь backlog-д байгаа. DORA-ийн 10 deploy нь simulation, 2024 түүхэн profile-тэй сургалтын харьцуулалт; бодит production багийн ангилал, SLA гэж үзэхгүй.
+Event create/list, хайлт, календарь, хадгалалт, browser-specific бүртгэл болон validation шалгагдсан; CI/container/monitoring-ийн өмнөх commit-уудын demo нотолгоо хадгалагдсан. Auth/group/registration-ийн бүрэн FR нь backlog-д байгаа. DORA-ийн 10 deploy нь simulation, 2024 түүхэн profile-тэй сургалтын харьцуулалт; бодит production багийн ангилал, SLA гэж үзэхгүй.

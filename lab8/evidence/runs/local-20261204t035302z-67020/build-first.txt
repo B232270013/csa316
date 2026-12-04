@@ -1,0 +1,49 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 518B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:24-alpine
+#2 DONE 1.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 156B done
+#3 DONE 0.0s
+
+#4 [1/7] FROM docker.io/library/node:24-alpine@sha256:da569d43a16b0fb87cfd57abdbf55e8bf7175a19683ebca4328bbddb68061a4c
+#4 resolve docker.io/library/node:24-alpine@sha256:da569d43a16b0fb87cfd57abdbf55e8bf7175a19683ebca4328bbddb68061a4c 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 1.91MB 0.0s done
+#5 DONE 0.0s
+
+#6 [3/7] COPY package.json package-lock.json ./
+#6 CACHED
+
+#7 [5/7] COPY --chown=node:node src ./src
+#7 CACHED
+
+#8 [6/7] COPY --chown=node:node public ./public
+#8 CACHED
+
+#9 [2/7] WORKDIR /app
+#9 CACHED
+
+#10 [4/7] RUN npm ci --omit=dev
+#10 CACHED
+
+#11 [7/7] RUN mkdir -p /app/data && chown node:node /app/data
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:eb5bb53e7bc23fe9f8eb032f2ea606fc15828a0e2c1fa4d1edff491d5945cfe0 done
+#12 exporting config sha256:c73e93bb6b7dda820bca17aa23d7b330efe2929c0e4c253c632cb76ccbb853c9
+#12 exporting config sha256:c73e93bb6b7dda820bca17aa23d7b330efe2929c0e4c253c632cb76ccbb853c9 done
+#12 exporting attestation manifest sha256:e6e5c8e74526a615bb54e64dc7aaf1ae608a65180d4b7af0780e4be7a05d0f6a done
+#12 exporting manifest list sha256:216361603784993eecfa31f7d58dab49d3d293822b8b12780cac36728f1710df done
+#12 naming to docker.io/library/social-event:lab8-local-20261204t035302z-67020 done
+#12 unpacking to docker.io/library/social-event:lab8-local-20261204t035302z-67020 done
+#12 DONE 0.1s

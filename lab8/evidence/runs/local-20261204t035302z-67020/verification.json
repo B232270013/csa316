@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-04T03:54:02.190693+00:00",
+  "origin": "local",
+  "run_id": "local-20261204t035302z-67020",
+  "project": "csa316-lab8-local-20261204t035302z-67020",
+  "image": "social-event:lab8-local-20261204t035302z-67020",
+  "standalone_container": "csa316-lab8-local-20261204t035302z-67020-standalone",
+  "standalone_url": "http://127.0.0.1:32771",
+  "postgres_url": "http://127.0.0.1:32774",
+  "dependency_layer_cached": true,
+  "ui_layer_rebuilt": true,
+  "standalone_health": "ok",
+  "postgres_query_verified": true,
+  "postgres_persistence": true,
+  "volume_survives_recreate": true,
+  "source_manifest": "source.json"
+}

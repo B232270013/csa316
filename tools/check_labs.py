@@ -59,7 +59,7 @@ def check():
         if not path.is_file():
             continue
         if path.suffix == '.json':
-            if str(relative) == 'lab8/evidence/compose-ps.json':
+            if relative.parts[:2] == ('lab8', 'evidence') and path.name == 'compose-ps.json':
                 # Docker Compose emits one JSON object per service.
                 for line in path.read_text().splitlines():
                     if line.strip():
@@ -147,6 +147,21 @@ def check():
     require(any(map(is_down, firing)) and not any(map(is_down, recovered)), 'lab13: alert/recovery mismatch')
     require(len(read_json('lab13/dashboard.json')['panels']) >= 3, 'lab13: missing dashboard panels')
     checks.append('lab2/6/8/9/13: saved board, review, cache/persistence, pod replacement and alert evidence checked')
+    for verification in sorted((ROOT / 'lab8/evidence/runs').glob('*/verification.json')):
+        evidence = verification.parent
+        facts = json.loads(verification.read_text())
+        require(all(facts[key] is True for key in ('dependency_layer_cached', 'ui_layer_rebuilt', 'postgres_query_verified', 'postgres_persistence', 'volume_survives_recreate')), f'lab8: incomplete successful run: {evidence.name}')
+        created = json.loads((evidence / 'created-event.json').read_text())
+        for filename in ('events-after-restart.json', 'events-after-recreate.json'):
+            events = json.loads((evidence / filename).read_text())
+            require(any(event['id'] == created['id'] and event['title'] == created['title'] for event in events), f'lab8: event lost: {filename}')
+        require(created['id'] in (evidence / 'postgres-query.txt').read_text(), 'lab8: missing SQL proof')
+        image = json.loads((evidence / 'image-inspect.json').read_text())[0]
+        require(image['Config']['User'] == 'node', 'lab8: image must use the node user')
+        for screenshot in ('app-standalone.png', 'app-postgres.png'):
+            metadata = json.loads((evidence / (screenshot + '.json')).read_text())
+            require(metadata['http_status'] == 200, f'lab8: invalid screenshot response: {screenshot}')
+        checks.append(f'lab8: {facts["origin"]} run {evidence.name}: SQL, restart/recreate persistence, non-root image and screenshots verified')
     return checks
 
 

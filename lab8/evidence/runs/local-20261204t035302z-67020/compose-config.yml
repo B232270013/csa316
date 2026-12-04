@@ -1,0 +1,46 @@
+name: csa316-lab8-local-20261204t035302z-67020
+services:
+  app:
+    environment:
+      DATABASE_URL: postgres://event:localdev@db:5432/events
+    networks:
+      default: null
+    build:
+      context: /home/sha/Documents/F.CSA316/lab/csa316
+      dockerfile: Dockerfile
+    depends_on:
+      db:
+        condition: service_healthy
+        required: true
+    ports:
+      - mode: ingress
+        host_ip: 127.0.0.1
+        target: 3000
+        published: "0"
+        protocol: tcp
+  db:
+    environment:
+      POSTGRES_DB: events
+      POSTGRES_PASSWORD: localdev
+      POSTGRES_USER: event
+    image: postgres:16-alpine
+    networks:
+      default: null
+    volumes:
+      - type: volume
+        source: eventdata
+        target: /var/lib/postgresql/data
+        volume: {}
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U event -d events
+      timeout: 3s
+      interval: 5s
+      retries: 10
+networks:
+  default:
+    name: csa316-lab8-local-20261204t035302z-67020_default
+volumes:
+  eventdata:
+    name: csa316-lab8-local-20261204t035302z-67020_eventdata

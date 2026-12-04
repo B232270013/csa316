@@ -2,7 +2,7 @@
 
 Код/тайлан/экспорт бэлэн. Доорх нь бодит ажиллуулалт, source материал, шошголсон simulation болон хүний оролцоотой үлдсэн алхмыг тодорхой заана.
 
-2026-12-04-ний [нэгдсэн шалгалт](audit/README.md): одоогийн код 26 unit + 5 HTTP = 31 тесттэй. Доорх CI-ийн тестийн тоонууд тухайн run-ийн түүхэн дүн. `npm run labs:check` нь хадгалсан файлуудыг давтан шалгана.
+2026-12-04-ний [нэгдсэн шалгалт](audit/README.md)-ын дараа [шинэ интерфейс](INTERFACE.md) нэмсэн: одоогийн код 26 validation + 5 repository + 7 HTTP = 38 тесттэй, [Chromium UI үр дүн](audit/interface-verification.json)-тэй. Доорх CI-ийн тестийн тоонууд тухайн run-ийн түүхэн дүн. `npm run labs:check` нь хадгалсан файлуудыг давтан шалгана.
 
 | Лаб | Үндсэн баримт | Баталгаажуулалт |
 |---|---|---|
@@ -14,7 +14,7 @@
 | 6 | [PR/review report](lab6/README.md), [4 comment](lab6/evidence/reviews.json), [conflict](lab6/evidence/merge-conflict.txt) | PR #18/#19 merged; хоёр аккаунт, review |
 | 7 | [Ногоон screenshot](lab7/evidence/ci-success.png), [улаан](lab7/evidence/ci-failure.png), [run IDs](lab7/evidence/runs.json) | Green 47155864042, intentional failure 47155989397; failing branch main-д ороогүй |
 | 8а | [Семинарын script/checklist](lab8a/README.md) | Бэлтгэл 5 минут, 8 action item; бодит classroom feedback хүлээгдэж буй |
-| 8 | [Facts](lab8/evidence/verification.json), [app](lab8/evidence/app-postgres.png), [cache](lab8/evidence/cache-output.png) | [47157394867](https://github.com/B232270013/csa316/actions/runs/47157394867), ed9b04c, Docker/PG persistence |
+| 8 | [Шинэ local facts](lab8/evidence/runs/local-20261204t035302z-67020/verification.json), [app](lab8/evidence/runs/local-20261204t035302z-67020/app-postgres.png), [SQL](lab8/evidence/runs/local-20261204t035302z-67020/postgres-query.txt), [local demo](lab8/LOCAL-RUN.md) | Энэ компьютер дээр local run амжилттай: cache, 3 healthy container, PostgreSQL query, app restart, DB volume-той recreate persistence; өмнөх [CI 47157394867](https://github.com/B232270013/csa316/actions/runs/47157394867) snapshot тусдаа |
 | 9 | [Facts](lab9/evidence/verification.json), [before](lab9/evidence/pods-before.json), [after](lab9/evidence/pods-after.json) | [47160025919](https://github.com/B232270013/csa316/actions/runs/47160025919), c43bb55, 3 Ready → delete → шинэ UID, 3 Ready |
 | 10 | [16 тестийн CI](lab10/evidence/ci-tests.txt), [screenshot](lab10/evidence/ci-success.png) | [47158930239](https://github.com/B232270013/csa316/actions/runs/47158930239), d89b6e7, 16/16 pass; Лаб 12-д 29 болсон |
 | 11 | [Before](lab11/evidence/lint-before.json), [after](lab11/evidence/lint-after.json), [audit](lab11/evidence/ci-audit.json) | [47160130627](https://github.com/B232270013/csa316/actions/runs/47160130627), c1dc80a, 14→0 lint, advisory 0 |

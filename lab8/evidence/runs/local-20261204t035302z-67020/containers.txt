@@ -1,0 +1,4 @@
+CONTAINER ID   IMAGE                                            COMMAND                  CREATED          STATUS                    PORTS                       NAMES
+54e4692a1c39   csa316-lab8-local-20261204t035302z-67020-app     "docker-entrypoint.s…"   15 seconds ago   Up 8 seconds (healthy)    127.0.0.1:32774->3000/tcp   csa316-lab8-local-20261204t035302z-67020-app-1
+6cea8cb5a4b7   postgres:16-alpine                               "docker-entrypoint.s…"   15 seconds ago   Up 14 seconds (healthy)   5432/tcp                    csa316-lab8-local-20261204t035302z-67020-db-1
+6847695c5511   social-event:lab8-local-20261204t035302z-67020   "docker-entrypoint.s…"   54 seconds ago   Up 54 seconds (healthy)   127.0.0.1:32771->3000/tcp   csa316-lab8-local-20261204t035302z-67020-standalone

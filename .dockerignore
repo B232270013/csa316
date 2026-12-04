@@ -11,3 +11,5 @@ test/
 *.docx
 *.log
 .~lock.*
+data/
+audit/

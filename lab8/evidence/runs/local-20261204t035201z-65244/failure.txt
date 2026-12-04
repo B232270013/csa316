@@ -1,0 +1,1 @@
+Incomplete local run: the cache assertion rejected a modified HTML layer that BuildKit had already cached from the previous run. No containers were started and no verification.json was produced. Subsequent runs include their unique run ID in the temporary HTML comment so the changed public layer is new each time.
